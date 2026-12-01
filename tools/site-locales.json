@@ -1510,5 +1510,61 @@
     "fr": "Manager recherche les mises à jour au démarrage, en proposant d’abord celles du Manager. Le téléchargement et l’installation nécessitent une confirmation. Vous pouvez aussi utiliser Welcome → Check Game Updates ou Check Manager Updates. Désactivez la recherche au démarrage dans Extended → Advanced ; les paquets hors ligne restent pris en charge.",
     "es": "Manager busca actualizaciones al iniciarse y ofrece primero las del propio Manager. La descarga y la instalación requieren confirmación. También puedes usar Welcome → Check Game Updates o Check Manager Updates. Las comprobaciones iniciales se pueden desactivar en Extended → Advanced; los paquetes sin conexión siguen siendo compatibles.",
     "tr": "Manager başlangıçta güncellemeleri denetler ve önce Manager güncellemelerini sunar. İndirme ve kurulum için onay gerekir. Welcome → Check Game Updates veya Check Manager Updates seçeneklerini de kullanabilirsiniz. Başlangıç denetimleri Extended → Advanced bölümünden kapatılabilir; çevrim dışı paket desteği devam eder."
+  },
+  "Get Manager 1.35.17": {
+    "pl": "Pobierz Manager 1.35.17",
+    "de": "Manager 1.35.17 herunterladen",
+    "fr": "Télécharger Manager 1.35.17",
+    "es": "Descargar Manager 1.35.17",
+    "tr": "Manager 1.35.17’yı indir"
+  },
+  "Manager downloads and release notes.": {
+    "pl": "Pliki Managera i informacje o wydaniu.",
+    "de": "Manager-Downloads und Versionshinweise.",
+    "fr": "Téléchargements du Manager et notes de version.",
+    "es": "Descargas de Manager y notas de la versión.",
+    "tr": "Manager indirmeleri ve sürüm notları."
+  },
+  "Open the ZIP with Local Update in Manager.": {
+    "pl": "Otwórz ZIP w opcji aktualizacji lokalnej w Managerze.",
+    "de": "Öffne die ZIP-Datei über „Lokales Update“ im Manager.",
+    "fr": "Ouvrez le ZIP via la mise à jour locale dans le Manager.",
+    "es": "Abre el ZIP con la opción de actualización local de Manager.",
+    "tr": "ZIP dosyasını Manager’daki Yerel Güncelleme seçeneğiyle açın."
+  },
+  "Game Update 9.2 ZIP": {
+    "pl": "Aktualizacja gry Update 9.2 ZIP",
+    "de": "Spiel-Update 9.2 ZIP",
+    "fr": "Mise à jour du jeu Update 9.2 ZIP",
+    "es": "Actualización del juego Update 9.2 ZIP",
+    "tr": "Oyun Güncellemesi 9.2 ZIP"
+  },
+  "Requires Update 9.1 and Manager 1.35.17.": {
+    "pl": "Wymaga Update 9.1 i Managera 1.35.17.",
+    "de": "Erfordert Update 9.1 und Manager 1.35.17.",
+    "fr": "Nécessite Update 9.1 et Manager 1.35.17.",
+    "es": "Requiere Update 9.1 y Manager 1.35.17.",
+    "tr": "Güncelleme 9.1 ve Manager 1.35.17 gerektirir."
+  },
+  "The bootstrap starts with Manager 1.35.16. Update Manager first, then use Check Game Updates.": {
+    "pl": "Bootstrap zawiera Managera 1.35.16. Najpierw zaktualizuj Managera, a potem sprawdź aktualizacje gry.",
+    "de": "Das Bootstrap-Paket enthält Manager 1.35.16. Aktualisiere zuerst den Manager und prüfe dann auf Spielupdates.",
+    "fr": "Le kit de démarrage contient le Manager 1.35.16. Mettez-le à jour, puis recherchez les mises à jour du jeu.",
+    "es": "El paquete inicial incluye Manager 1.35.16. Actualiza primero Manager y luego busca actualizaciones del juego.",
+    "tr": "Başlangıç paketi Manager 1.35.16 içerir. Önce Manager’ı güncelleyin, ardından oyun güncellemelerini denetleyin."
+  },
+  "After conversion, use Check Game Updates in Manager to install the remaining updates. Launch using Direct3D 11 or choose a compatibility renderer.": {
+    "pl": "Po konwersji sprawdź aktualizacje gry w Managerze, aby zainstalować pozostałe aktualizacje. Uruchom grę w Direct3D 11 lub wybierz renderer zgodności.",
+    "de": "Suche nach der Konvertierung im Manager nach Spielupdates, um die verbleibenden Updates zu installieren. Starte das Spiel mit Direct3D 11 oder wähle einen Kompatibilitätsrenderer.",
+    "fr": "Après la conversion, recherchez les mises à jour du jeu dans le Manager pour installer les mises à jour restantes. Lancez le jeu avec Direct3D 11 ou choisissez un moteur de rendu compatible.",
+    "es": "Después de la conversión, busca actualizaciones del juego en Manager para instalar las que falten. Inicia el juego con Direct3D 11 o elige un renderizador de compatibilidad.",
+    "tr": "Dönüştürmeden sonra kalan güncellemeleri yüklemek için Manager’da oyun güncellemelerini denetleyin. Oyunu Direct3D 11 ile başlatın veya bir uyumluluk işleyicisi seçin."
+  },
+  "No. reVCS is an actively developed alpha fan project. There are known limitations and ongoing community tests. You can download Manager 1.35.17 and Game Update 9.2 separately.": {
+    "pl": "Nie. reVCS to aktywnie rozwijany projekt fanowski w fazie alpha. Trwają testy społeczności, a projekt ma znane ograniczenia. Managera 1.35.17 i Update 9.2 można pobrać osobno.",
+    "de": "Nein. reVCS ist ein aktiv entwickeltes Fanprojekt in der Alphaphase. Es gibt bekannte Einschränkungen und laufende Community-Tests. Manager 1.35.17 und Spielupdate 9.2 sind separat verfügbar.",
+    "fr": "Non. reVCS est un projet de fans en phase alpha et en développement actif. Des limitations sont connues et la communauté poursuit ses tests. Le Manager 1.35.17 et la mise à jour 9.2 du jeu sont disponibles séparément.",
+    "es": "No. reVCS es un proyecto de fans en fase alfa y en desarrollo activo. Hay limitaciones conocidas y la comunidad sigue haciendo pruebas. Manager 1.35.17 y la actualización 9.2 se pueden descargar por separado.",
+    "tr": "Hayır. reVCS etkin olarak geliştirilen bir alfa hayran projesidir. Bilinen sınırlamalar vardır ve topluluk testleri sürmektedir. Manager 1.35.17 ve oyun Güncellemesi 9.2 ayrı ayrı indirilebilir."
   }
 }

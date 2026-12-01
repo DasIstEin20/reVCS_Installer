@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <reVCSFeed schema="2" channel="alpha" id="revcs-bullet-update8">
-  <game version="0.55 Alpha Update 9.2" layout="pc-v2-rvarch">
+  <game version="0.55 Alpha Update 9.2.1" layout="pc-v2-rvarch">
     <packages>
       <package id="animations" version="1.35.13" file="reVCS-animations-1.35.13.bin" bytes="1325206" sha256="fba50ac52f2375a418abbdfc84e2b7f3287ce4c82a5d84c92aca2b008933824e">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-animations-1.35.13.bin" />
@@ -59,6 +59,10 @@
       <update id="Update9.2" version="9.2.0" file="reVCS-Update-9.2.zip" bytes="22454739" sha256="2d377176d77cf7e4186f862db73f50be490dc632105609396a052baca9d70e2d" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2/CHANGELOG_UPDATE_9_2_EN.txt" from="0.55 Alpha Update 9.1" to="0.55 Alpha Update 9.2">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2/reVCS-Update-9.2.zip" />
         <requires-update id="Update9.1" />
+      </update>
+      <update id="Update9.2.1" version="9.2.1" file="reVCS-Update-9.2.1.zip" bytes="9265373" sha256="298df62d63b8a307c53b8d3de97df5be87c582e53ed5cc0a27d86cd3bf3a7766" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2.1/CHANGELOG_UPDATE_9_2_1_EN.txt" from="0.55 Alpha Update 9.2" to="0.55 Alpha Update 9.2.1">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2.1/reVCS-Update-9.2.1.zip" />
+        <requires-update id="Update9.2" />
       </update>
     </updates>
   </game>

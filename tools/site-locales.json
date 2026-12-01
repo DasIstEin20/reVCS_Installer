@@ -1566,5 +1566,19 @@
     "fr": "Non. reVCS est un projet de fans en phase alpha et en développement actif. Des limitations sont connues et la communauté poursuit ses tests. Le Manager 1.35.17 et la mise à jour 9.2 du jeu sont disponibles séparément.",
     "es": "No. reVCS es un proyecto de fans en fase alfa y en desarrollo activo. Hay limitaciones conocidas y la comunidad sigue haciendo pruebas. Manager 1.35.17 y la actualización 9.2 se pueden descargar por separado.",
     "tr": "Hayır. reVCS etkin olarak geliştirilen bir alfa hayran projesidir. Bilinen sınırlamalar vardır ve topluluk testleri sürmektedir. Manager 1.35.17 ve oyun Güncellemesi 9.2 ayrı ayrı indirilebilir."
+  },
+  "Game Update 9.2.1 ZIP": {
+    "pl": "Aktualizacja gry Update 9.2.1 ZIP",
+    "de": "Spiel-Update 9.2.1 ZIP",
+    "fr": "Mise à jour du jeu Update 9.2.1 ZIP",
+    "es": "Actualización del juego Update 9.2.1 ZIP",
+    "tr": "Oyun Güncellemesi 9.2.1 ZIP"
+  },
+  "Requires Update 9.2 and Manager 1.35.17. Includes a native Linux x86-64 executable.": {
+    "pl": "Wymaga Update 9.2 i Managera 1.35.17. Zawiera natywny plik wykonywalny Linux x86-64.",
+    "de": "Erfordert Update 9.2 und Manager 1.35.17. Enthält eine native Linux-x86-64-Programmdatei.",
+    "fr": "Nécessite la mise à jour 9.2 et le Manager 1.35.17. Inclut un exécutable Linux x86-64 natif.",
+    "es": "Requiere Update 9.2 y Manager 1.35.17. Incluye un ejecutable nativo para Linux x86-64.",
+    "tr": "Güncelleme 9.2 ve Manager 1.35.17 gerektirir. Yerel bir Linux x86-64 çalıştırılabilir dosyası içerir."
   }
 }

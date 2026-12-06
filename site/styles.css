@@ -121,3 +121,8 @@ html{overflow-x:clip}
 }
 
 .release-notes pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}
+.release-note-body ul{margin:12px 0;padding-inline-start:18px;font-size:12px;line-height:1.75}
+.release-note-body li+li{margin-top:7px}
+.release-note-body strong{color:var(--text,#f4eef6)}
+.release-note-body a{text-decoration:underline;text-underline-offset:2px}
+.release-note-body{padding-bottom:12px}

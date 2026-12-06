@@ -170,7 +170,39 @@
         <p id="download-size" class="download-meta">Includes Manager, its configuration and download tools.</p>
         <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.18"><span>All files and offline updates<small>Manager downloads and release notes.</small></span><span aria-hidden="true">↗</span></a>
         <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/SHA256SUMS-1.35.18.txt"><span>Checksums<small>SHA256 values for the published artifacts.</small></span><span aria-hidden="true">↗</span></a>
-        <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-Manager-1.35.18-Update.zip"><span>Manager offline update ZIP<small>Open the ZIP with Local Update in Manager.</small></span><span aria-hidden="true">↗</span></a><a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip"><span>Game Update 9.3 ZIP<small>Cumulative game update for Manager 1.35.18. Includes a native Linux x86-64 executable.</small></span><span aria-hidden="true">↗</span></a><p class="download-help">For an existing installation, update Manager first, then apply the cumulative game ZIP. No intermediate downloads are needed.</p><details class="release-notes" lang="en"><summary>What changed in Update 9.3?</summary><p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/CHANGELOG-9.3.md">Read the full game changelog.</a></p></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.18?</summary><p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/CHANGELOG-1.35.18.md">Read the full Manager changelog.</a></p></details><details class="release-notes" lang="en"><summary>What changed in Update 9.2.1?</summary><pre>reVCS 0.55 Alpha Update 9.2.1
+        <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-Manager-1.35.18-Update.zip"><span>Manager offline update ZIP<small>Open the ZIP with Local Update in Manager.</small></span><span aria-hidden="true">↗</span></a><a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip"><span>Game Update 9.3 ZIP<small>Cumulative game update for Manager 1.35.18. Includes a native Linux x86-64 executable.</small></span><span aria-hidden="true">↗</span></a><p class="download-help">For an existing installation, update Manager first, then apply the cumulative game ZIP. No intermediate downloads are needed.</p><details class="release-notes" lang="en"><summary>What changed in Update 9.3?</summary>
+<div class="release-note-body">
+<p>Changes since the public <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update9.2.1">Update 9.2.1</a>.</p>
+<ul>
+  <li>Added <strong>Classic</strong>, a front end based on the original PS2 pause menu, alongside <strong>Modern</strong>. Classic keeps the original tab layout and loading artwork. Tabs that require an active game are disabled before entering gameplay. Changing styles takes effect after a restart.</li>
+  <li>Restored the Classic map crosshair and brought over the higher-resolution map artwork without replacing the Classic map interface.</li>
+  <li>Added keyboard and Xbox control legends in Classic, with separate layouts for driving and on-foot controls. Added a third controller preset with trigger-based throttle and braking, and an Exit Game option on the Game tab.</li>
+  <li>Added a <strong>None</strong> option for main menu, pause and loading music in Modern. Menu music volume is separate from in-game music volume.</li>
+  <li>Added a replay screen with control instructions and an option to enable shaders during replays in Extras.</li>
+  <li>Added an <strong>Attacked Empire</strong> legend entry when attack highlighting is enabled, so the affected business is easier to locate and mark on the map.</li>
+  <li>Added support for an experimental worker-count override. Updated the new menu and control labels across the supported game languages.</li>
+  <li>Fixed loading saves through the Classic menu and corrected the Windows game title to <strong>reVCS</strong>.</li>
+  <li>Removed the Nissan 350Z add-on. The cumulative updater also removes its old managed files, archive entries and traffic registrations where present.</li>
+  <li>The update bundle includes the earlier patches and does not require separate intermediate downloads. It contains Direct3D 9 and Direct3D 11 builds for Windows x86 and x64, plus a native Linux x64 build.</li>
+</ul>
+<p><strong>Known issue.</strong> Some GPS waypoints may still fail to produce a route. GPS route calculation was investigated but was not changed in this update.</p>
+<p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/CHANGELOG-9.3.md">Read the full game changelog.</a></p>
+</div>
+</details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.18?</summary>
+<div class="release-note-body">
+<p>Changes since the public <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.17">Manager 1.35.17</a>.</p>
+<ul>
+  <li>Added a first-run language chooser that cycles through greetings in all seven supported interface languages. Manager remembers the choice, and the language setup can be reopened in Settings.</li>
+  <li>Replaced the inline Install page with an <strong>Open Install Wizard</strong> entry. The wizard runs in its own window and guides users through choosing their PS2 source, installation folder and options.</li>
+  <li>Added <strong>Classic</strong> and <strong>Modern</strong> to Game Preferences. The selected style takes effect when the game restarts.</li>
+  <li>Made the Launch Options and Advanced layouts more compact. Added an experimental custom worker count with a warning that non-default values can affect game behavior.</li>
+  <li>Added a localized <strong>Mods Manager</strong> placeholder in Extended mode. It displays <strong>Coming Soon</strong> and does not install mods yet.</li>
+  <li>Updated the welcome artwork and Manager branding. The portrait moved out of the welcome card and replaced the motorcycle illustration in the sidebar.</li>
+  <li>Added support for the cumulative offline game update. Existing installations can go directly to 9.3, and the complete offline kit installs 9.3 from a supported PS2 source without separate patch downloads. The standard AppData working folder remains the default. The offline component BINs stay with the installation kit and are not copied into a fresh game folder.</li>
+</ul>
+<p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/CHANGELOG-1.35.18.md">Read the full Manager changelog.</a></p>
+</div>
+</details><details class="release-notes" lang="en"><summary>What changed in Update 9.2.1?</summary><pre>reVCS 0.55 Alpha Update 9.2.1
 Changes since public Update 9.2.
 
 - Added four new loading-screen illustrations with their own rotation and artwork logos.

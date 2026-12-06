@@ -1,0 +1,22 @@
+reVCS 0.55 Alpha Update 9.3 + reVCS Manager 1.35.18
+
+Fresh Windows installation
+1. Extract the entire Offline-Full ZIP to one folder. Keep the BINs, tools,
+   and reVCS-Update-9.3.zip beside reVCS Manager.exe.
+2. Open reVCS Manager and choose Install, then Open Install Wizard.
+3. Use your own Vice City Stories PS2 ISO or extracted disc as the source
+   and select an empty destination. The wizard installs Update 9.3 offline.
+
+Update an existing Windows installation
+1. In Manager 1.35.17, select Local Update and open the included
+   reVCS-Manager-1.35.18-Update.zip (or extract it from the separate download).
+2. In Manager 1.35.18, select your installed game and open
+   reVCS-Update-9.3.zip using Local Update. There are no separate intermediate
+   downloads. When asked, point to your PS2 source to generate Classic art.
+3. Start the game or use the included Direct3D 9/11 x86/x64 launchers.
+
+Linux x64
+Convert/update your game using the Manager on Windows, then use START_LINUX.sh
+in the resulting game directory on Linux. See the included README_LINUX.txt.
+
+The kits do not contain a PS2 ISO, original game scripts, saves or profiles.

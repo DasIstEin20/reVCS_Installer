@@ -1,0 +1,2 @@
+f3c29b72bce9baeef88a9a25cc6f9866da7d15b3ac7a1935bd519b2d2442da47  reVCS-Update-9.3.zip
+2f2c9cf077c3ef35bf81f0cc14dda5c0537349b8df5887c8cf2eb4704af98a97  CHANGELOG-9.3.md

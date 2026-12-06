@@ -119,9 +119,9 @@
   // Optional size metadata is local to Pages; a network/API failure never hides
   // the fixed, versioned release link or replaces it with untrusted markup.
   fetch(releaseURL).then(response => response.ok ? response.json() : null).then(release => {
-    if (release && Number.isSafeInteger(release.bootstrap_bytes) && release.bootstrap_bytes > 0) {
+    if (release && Number.isSafeInteger(release.full_installer_bytes) && release.full_installer_bytes > 0) {
       const size = document.querySelector('#download-size');
-      size.textContent = `${(release.bootstrap_bytes / 1048576).toFixed(1)} MiB · ${size.textContent}`;
+      size.textContent = `${(release.full_installer_bytes / 1048576).toFixed(1)} MiB · ${size.textContent}`;
     }
   }).catch(() => {});
 })();

@@ -1657,5 +1657,26 @@
     "fr": "Non. reVCS est un projet de fans en phase alpha et en développement actif. Des limitations sont connues et la communauté poursuit ses tests. Le Manager 1.35.18 et la mise à jour 9.3 du jeu sont disponibles séparément.",
     "es": "No. reVCS es un proyecto de fans en fase alfa y en desarrollo activo. Hay limitaciones conocidas y la comunidad sigue haciendo pruebas. Manager 1.35.18 y la actualización 9.3 se pueden descargar por separado.",
     "tr": "Hayır. reVCS etkin olarak geliştirilen bir alfa hayran projesidir. Bilinen sınırlamalar vardır ve topluluk testleri sürmektedir. Manager 1.35.18 ve oyun Güncellemesi 9.3 ayrı ayrı indirilebilir."
+  },
+  "Game Update 9.4 ZIP": {
+    "pl": "ZIP aktualizacji 9.4",
+    "de": "Spiel-Update 9.4 (ZIP)",
+    "fr": "Mise à jour 9.4 (ZIP)",
+    "es": "Actualización 9.4 (ZIP)",
+    "tr": "Oyun güncellemesi 9.4 (ZIP)"
+  },
+  "Requires Update 9.3. Apply through Choose local ZIP update in Manager 1.35.18.": {
+    "pl": "Wymaga aktualizacji 9.3. W Managerze 1.35.18 wybierz lokalny ZIP aktualizacji.",
+    "de": "Erfordert Update 9.3. Wähle die lokale ZIP-Aktualisierung in Manager 1.35.18.",
+    "fr": "Nécessite la mise à jour 9.3. Sélectionnez le ZIP de mise à jour locale dans Manager 1.35.18.",
+    "es": "Requiere la actualización 9.3. Selecciona el ZIP de actualización local en Manager 1.35.18.",
+    "tr": "9.3 güncellemesi gerekir. Manager 1.35.18 ile yerel ZIP güncellemesini seçin."
+  },
+  "What changed in Update 9.4?": {
+    "pl": "Co zmieniło się w aktualizacji 9.4?",
+    "de": "Was ist neu in Update 9.4?",
+    "fr": "Quoi de neuf dans la mise à jour 9.4 ?",
+    "es": "¿Qué cambió en la actualización 9.4?",
+    "tr": "9.4 güncellemesinde neler değişti?"
   }
 }

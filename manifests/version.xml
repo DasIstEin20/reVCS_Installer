@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <reVCSFeed schema="2" channel="alpha" id="revcs-bullet-update8">
-  <game version="0.55 Alpha Update 9.3" layout="pc-v2-rvarch">
+  <game version="0.55 Alpha Update 9.4" layout="pc-v2-rvarch">
     <packages>
       <package id="animations" version="1.35.13" file="reVCS-animations-1.35.13.bin" bytes="1325206" sha256="fba50ac52f2375a418abbdfc84e2b7f3287ce4c82a5d84c92aca2b008933824e">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-animations-1.35.13.bin" />
@@ -66,6 +66,13 @@
       </update>
       <update id="Update9.3" version="9.3.0" file="reVCS-Update-9.3.zip" to="0.55 Alpha Update 9.3" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/CHANGELOG-9.3.md" bytes="224919865" sha256="f3c29b72bce9baeef88a9a25cc6f9866da7d15b3ac7a1935bd519b2d2442da47" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip" />
+        <replace package="tools" to="1.35.18" />
+      </update>
+      <update id="Update9.4" version="9.4.0" file="reVCS-Update-9.4.zip" from="0.55 Alpha Update 9.3" to="0.55 Alpha Update 9.4" bytes="32226360" sha256="64f9d53dbbda02be21098672fccb956f7e42ee6fc1e9e89c89c204f9bb446c45" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/CHANGELOG-9.4.md">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip" />
+      </update>
+      <update id="Update9.4Cumulative" version="9.4.0" file="reVCS-Update-9.4-Cumulative.zip" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1" to="0.55 Alpha Update 9.4" bytes="257141468" sha256="4513aeed6585e19d71d9c0ab780d488a92a6557fe03a21272dba89a433a78cf3" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/CHANGELOG-9.4.md">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip" />
         <replace package="tools" to="1.35.18" />
       </update>
     </updates>

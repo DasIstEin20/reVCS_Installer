@@ -10,7 +10,7 @@ Install **reVCS Alpha 0.55 Update 9.3** using your own Vice City Stories PS2 ISO
 
 **Update 9.4** — [Download](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip) · [Release notes](releases/CHANGELOG-9.4.md) · [Checksums](releases/SHA256SUMS-9.4.txt)
 
-Apply 9.4 to an existing Update 9.3 installation using **Choose local ZIP update** in Manager 1.35.18. The offline installer below still installs 9.3.
+In Manager 1.35.18, select **Check Game Updates**. Installations already on 9.3 receive the small 9.4 ZIP. Older supported versions receive the [cumulative ZIP](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip), which applies 9.3 before 9.4. Both options are also available through **Choose local ZIP update**. The full offline installer still installs 9.3.
 
 **Update 9.3** — [Release notes](releases/CHANGELOG-9.3.md)
 

@@ -1678,5 +1678,19 @@
     "fr": "Quoi de neuf dans la mise à jour 9.4 ?",
     "es": "¿Qué cambió en la actualización 9.4?",
     "tr": "9.4 güncellemesinde neler değişti?"
+  },
+  "Game Update 9.4 cumulative ZIP": {
+    "pl": "Zbiorczy ZIP aktualizacji 9.4",
+    "de": "Kumulatives Spiel-Update 9.4 (ZIP)",
+    "fr": "Mise à jour cumulative 9.4 (ZIP)",
+    "es": "Actualización acumulativa 9.4 (ZIP)",
+    "tr": "Toplu oyun güncellemesi 9.4 (ZIP)"
+  },
+  "For older supported versions. Installs Update 9.3 before 9.4.": {
+    "pl": "Dla starszych wspieranych wersji. Instaluje aktualizację 9.3 przed 9.4.",
+    "de": "Für ältere unterstützte Versionen. Installiert Update 9.3 vor 9.4.",
+    "fr": "Pour les anciennes versions prises en charge. Installe la mise à jour 9.3 avant la 9.4.",
+    "es": "Para versiones anteriores compatibles. Instala la actualización 9.3 antes de la 9.4.",
+    "tr": "Desteklenen eski sürümler için. 9.4 öncesinde 9.3 güncellemesini yükler."
   }
 }

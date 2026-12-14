@@ -1,184 +1,373 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c101b">
-  <meta name="description" content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2.">
-  <meta property="og:title" content="reVCS — GTA Vice City Stories: natywny port na PC">
-  <meta property="og:description" content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://dasistein20.github.io/reVCS_Installer/pl/">
-  <meta property="og:site_name" content="reVCS">
-  <meta property="og:image" content="https://dasistein20.github.io/reVCS_Installer/assets/revcs-logo.png">
-  <meta property="og:image:alt" content="reVCS — logo projektu Vice City Stories">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="reVCS — GTA Vice City Stories: natywny port na PC">
-  <meta name="twitter:description" content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2.">
-  <meta name="twitter:image" content="https://dasistein20.github.io/reVCS_Installer/assets/revcs-logo.png">
-  <meta name="twitter:image:alt" content="reVCS — logo projektu Vice City Stories">
-  <title>reVCS — GTA Vice City Stories: natywny port na PC</title>
-  <link rel="canonical" href="https://dasistein20.github.io/reVCS_Installer/pl/">
-  <link rel="alternate" hreflang="en" href="https://dasistein20.github.io/reVCS_Installer/">
-  <link rel="alternate" hreflang="pl" href="https://dasistein20.github.io/reVCS_Installer/pl/">
-  <link rel="alternate" hreflang="de" href="https://dasistein20.github.io/reVCS_Installer/de/">
-  <link rel="alternate" hreflang="fr" href="https://dasistein20.github.io/reVCS_Installer/fr/">
-  <link rel="alternate" hreflang="es" href="https://dasistein20.github.io/reVCS_Installer/es/">
-  <link rel="alternate" hreflang="tr" href="https://dasistein20.github.io/reVCS_Installer/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://dasistein20.github.io/reVCS_Installer/">
-  <link rel="icon" href="../assets/setup-icon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css?v=20261118-portrait-2">
-  <script src="../app.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">Przejdź do treści</a>
-  <header class="header">
-    <a class="wordmark" href="#" aria-label="reVCS — strona główna"><img src="../assets/revcs-logo.png" alt="reVCS - Vice City Stories" width="140" height="78"></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
-    <nav id="navigation" aria-label="Nawigacja główna">
-      <a href="#project">Projekt</a><a href="#videos">Filmy</a><a href="#how">Jak zacząć</a><a href="#questions">FAQ</a>
-      <a class="nav-download" href="#download">Pobierz Manager <span aria-hidden="true">↗</span></a>
-    </nav>
-    <details class="language-switch">
-      <summary aria-label="Język strony">PL <span aria-hidden="true">⌄</span></summary>
-      <ul aria-label="Dostępne języki">
-        <li><a href="../" lang="en" hreflang="en" data-locale="en">English</a></li>
-        <li><a href="../pl/" lang="pl" hreflang="pl" data-locale="pl" aria-current="page">Polski</a></li>
-        <li><a href="../de/" lang="de" hreflang="de" data-locale="de">Deutsch</a></li>
-        <li><a href="../fr/" lang="fr" hreflang="fr" data-locale="fr">Français</a></li>
-        <li><a href="../es/" lang="es" hreflang="es" data-locale="es">Español</a></li>
-        <li><a href="../tr/" lang="tr" hreflang="tr" data-locale="tr">Türkçe</a></li>
-      </ul>
-    </details>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> DARMOWY · NIEOFICJALNY · WCZESNA ALPHA</p>
-        <h1 id="hero-title">To samo Vice City.<br><em>Nowe możliwości.</em></h1>
-        <p class="hero-identity">Grand Theft Auto: Vice City Stories — natywny port na PC</p>
-        <p class="hero-description">Odkryj Vice City Stories na PC dzięki reVCS — niezależnemu, natywnemu portowi opartemu na reVC i librw. Przygotuj własne pliki gry z PS2, zainstaluj je przez reVCS Manager i śledź dalszy rozwój projektu.</p>
-        <div class="hero-actions"><a class="button primary" href="#download">Wróć do Vice City <span aria-hidden="true">↓</span></a><a class="text-link" href="#how">Jak to działa <span aria-hidden="true">↗</span></a></div>
-        <p class="hero-note">Windows 10 / 11 (64-bit) · Wymagana własna kopia gry na PS2</p>
-      </div>
-      <div class="hero-art" data-parallax>
-        <div class="orbit" aria-hidden="true"></div>
-        <figure class="postcard"><img class="menu-character" src="../assets/menu-character.png" alt="Vice City artwork: a woman in sunglasses and a red jacket against pink palms." width="1086" height="1448" fetchpriority="high"><figcaption><span>WITAJ Z POWROTEM W</span><strong>Vice City, 1984.</strong><span class="postcard-arrow" aria-hidden="true">↗</span></figcaption></figure>
-        <span class="art-label" aria-hidden="true">SŁOŃCE. HISTORIE. DRUGIE SZANSE.</span>
-        <span class="art-stamp" aria-hidden="true">reVCS<br><small>PROJEKT NA PC</small></span>
-      </div>
-      <a class="scroll-cue" href="#project"><span aria-hidden="true">↓</span> TA HISTORIA MA CIĄG DALSZY</a>
-    </section>
-    <div class="edition-strip"><div class="wrap"><span>OBECNY ROZDZIAŁ</span><strong>ALPHA 0.55 <i>/</i> UPDATE 9.3</strong><span>WERSJA Z BULLET PHYSICS</span></div></div>
-    <section class="section wrap project" id="project" aria-labelledby="project-title">
-      <div class="section-heading reveal"><p class="eyebrow">01 / PROJEKT</p><h2 id="project-title">Vice City Stories,<br><span>odtworzone na PC.</span></h2></div>
-      <div class="project-copy reveal"><p class="lead">Znajome ulice. Natywny projekt na Windows.</p><p>reVCS przenosi Grand Theft Auto: Vice City Stories na Windows, korzystając z reVC i <a href="https://github.com/aap/librw">librw</a>. Projekt odtwarza systemy rozgrywki charakterystyczne dla VCS i uruchamia oryginalne skrypty PS2 we własnej maszynie wirtualnej SCM.</p><p>Obecna wersja korzysta z <a href="https://github.com/bulletphysics/bullet3">Bullet Physics</a> i zawiera natywne pliki wykonywalne x86 i x64. Projekt nadal jest we wczesnej fazie alpha: rozgrywka, grafika, fizyka, zgodność i wydajność rozwijają się wraz z kolejnymi aktualizacjami.</p><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer" target="_blank" rel="noopener">Wydania Manager i aktualności projektu <span aria-hidden="true">↗</span></a></div>
-      <div class="project-facts reveal"><div><span>01</span><h3>Natywny projekt na PC</h3><p>Oparty na reVC / librw, z plikami wykonywalnymi gry dla Windows x86 i x64.</p></div><div><span>02</span><h3>Twoja gra po konwersji</h3><p>Oryginalne dane pochodzą z Twoich plików gry na PS2. Obraz płyty nie jest dołączony.</p></div><div><span>03</span><h3>Wciąż w rozwoju</h3><p>To wersja alpha. Spodziewaj się niedociągnięć, przesyłaj przydatne zgłoszenia i pomóż kształtować kolejne aktualizacje.</p></div></div>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="#0e0b1b" name="theme-color">
+<meta content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2." name="description">
+<meta content="reVCS — GTA Vice City Stories: natywny port na PC" property="og:title">
+<meta content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://dasistein20.github.io/reVCS_Installer/pl/" property="og:url">
+<meta content="reVCS" property="og:site_name">
+<meta content="https://dasistein20.github.io/reVCS_Installer/assets/logo.webp" property="og:image">
+<meta content="reVCS — logo projektu Vice City Stories" property="og:image:alt">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="reVCS — GTA Vice City Stories: natywny port na PC" name="twitter:title">
+<meta content="reVCS to darmowy, nieoficjalny natywny port GTA Vice City Stories na PC, oparty na reVC i librw. Zainstaluj go przez reVCS Manager, używając własnych plików gry na PS2." name="twitter:description">
+<meta content="https://dasistein20.github.io/reVCS_Installer/assets/logo.webp" name="twitter:image">
+<meta content="reVCS — logo projektu Vice City Stories" name="twitter:image:alt">
+<title>reVCS — GTA Vice City Stories: natywny port na PC</title>
+<link href="https://dasistein20.github.io/reVCS_Installer/pl/" rel="canonical">
+<link href="https://dasistein20.github.io/reVCS_Installer/" hreflang="en" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/pl/" hreflang="pl" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/de/" hreflang="de" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/fr/" hreflang="fr" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/es/" hreflang="es" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/tr/" hreflang="tr" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/pt-br/" hreflang="pt-BR" rel="alternate">
+<link href="https://dasistein20.github.io/reVCS_Installer/" hreflang="x-default" rel="alternate">
+<link href="../assets/setup-icon.png" rel="icon" type="image/png">
+<link href="../styles.css" rel="stylesheet">
+<script defer="" src="../app.js"></script>
+<link as="image" href="../assets/shots/01-11-03-sunset.webp" rel="preload"></head>
+<body id="top">
+<dialog id="intro" aria-label="reVCS"><video playsinline muted preload="none" data-mp4="../assets/intro.mp4" data-webm="../assets/intro.webm"></video><button type="button">Pomiń intro　›</button></dialog>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="header"><div class="wrap head-inner"><a aria-label="reVCS — strona główna" class="wordmark" href="#top"><img alt="reVCS - Vice City Stories" height="682" src="../assets/logo.webp" width="1230"></a><nav aria-label="Nawigacja główna" id="navigation"><a href="#gallery">Galeria</a><a href="#project">Projekt</a><a href="#videos">Filmy</a><a href="#how">Instalacja</a><a href="#download">Pobieranie</a><a href="#questions">FAQ</a></nav>
+<div class="head-links"><details class="language-switch">
+<summary aria-label="Język strony"><svg aria-hidden="true" class="icon i-globe" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c5 5.5 5 14.5 0 20C7 16.5 7 7.5 12 2Z"></path></svg> PL <svg aria-hidden="true" class="icon i-down" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<ul aria-label="Dostępne języki">
+<li><a data-locale="en" href="../index.html" hreflang="en" lang="en">English</a></li>
+<li><a data-locale="pl" href="../pl/index.html" hreflang="pl" lang="pl" aria-current="page">Polski</a></li>
+<li><a data-locale="de" href="../de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+<li><a data-locale="fr" href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li>
+<li><a data-locale="es" href="../es/index.html" hreflang="es" lang="es">Español</a></li>
+<li><a data-locale="tr" href="../tr/index.html" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a data-locale="pt-BR" href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+</ul>
+</details><a aria-label="GitHub" class="github" href="https://github.com/DasIstEin20/reVCS_Installer" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon i-github" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.57.11.79-.25.79-.56l-.02-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.11-.3-.51-1.48.11-3.06 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.76.11 3.06a4.5 4.5 0 0 1 1.19 3.1c0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14v3.15c0 .31.2.68.8.56A11.5 11.5 0 0 0 12 .7Z"></path></svg><span>GitHub</span><svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a><button aria-controls="navigation" aria-expanded="false" aria-label="Menu" class="menu-toggle" hidden="" type="button"><svg aria-hidden="true" class="icon i-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div></div></header>
+<main id="main">
+<section aria-labelledby="hero-title" class="hero">
+<div class="backdrop"><img alt="Pościg o zachodzie" class="feature" fetchpriority="high" height="900" src="../assets/shots/01-11-03-sunset.webp" width="1600"></div>
+<div class="wrap hero-inner">
+<div class="intro">
+<p class="kicker"><span aria-hidden="true" class="slashes"><i></i><i></i><i></i></span>Natywny port na PC</p>
+<h1 aria-label="reVCS – Grand Theft Auto: Vice City Stories" id="hero-title" lang="en"><img alt="reVCS – Vice City Stories" fetchpriority="high" height="682" src="../assets/logo.webp" width="1230"></h1>
+<p class="pitch">Zagraj w Grand Theft Auto: Vice City Stories natywnie na PC. Ten darmowy, nieoficjalny port korzysta z Twoich plików gry na PS2.</p>
+<div class="actions"><a class="cta primary" href="#download"><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg>Pobierz reVCS Manager</a><a class="cta watch" href="#videos"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg>Zobacz rozgrywkę</a></div>
+<p class="spec"><svg aria-hidden="true" class="icon i-win" fill="currentColor" viewBox="0 0 24 24"><path d="M2 5 10.5 3.8v7.4H2V5Zm10.2-1.4L22 2v9.2h-9.8V3.6ZM2 12.8h8.5v7.5L2 19v-6.2Zm10.2 0H22V22l-9.8-1.5v-7.7Z"></path></svg>Windows 10 / 11 x64 <b aria-hidden="true"></b><span lang="en">0.55 Alpha · Update 9.45</span></p>
+</div>
+<div class="scene-controls" hidden="">
+<div class="scenes"><button aria-label="Pościg o zachodzie" aria-pressed="true" class="scene" data-scene="1" data-src="../assets/shots/01-11-03-sunset.webp" type="button"><img alt="" height="72" src="../assets/thumbs/01-11-03-sunset.webp" width="128"></button><button aria-label="Kanał wśród palm" aria-pressed="false" class="scene" data-scene="2" data-src="../assets/shots/02-20-24-lagoon.webp" type="button"><img alt="" height="72" src="../assets/thumbs/02-20-24-lagoon.webp" width="128"></button><button aria-label="Nad dachami" aria-pressed="false" class="scene" data-scene="3" data-src="../assets/shots/03-22-51-skyline.webp" type="button"><img alt="" height="72" src="../assets/thumbs/03-22-51-skyline.webp" width="128"></button></div>
+<div class="film-steps"><button aria-label="Poprzednie zdjęcie" class="round prev" type="button"><svg aria-hidden="true" class="icon i-left" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"></path></svg></button><span class="pos"><strong>01</strong> <i></i> 03</span><button aria-label="Następne zdjęcie" class="round next" type="button"><svg aria-hidden="true" class="icon i-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></button></div>
+<span aria-live="polite" class="sr-only"></span>
+</div>
+</div></section><section aria-labelledby="gallery-title" class="wrap gallery" id="gallery">
+<div class="gallery-head"><h2 id="gallery-title"><span aria-hidden="true" class="slashes"><i></i><i></i><i></i></span>Zrzuty z gry</h2><button aria-controls="photos" aria-expanded="false" class="all" data-close="Pokaż mniej" data-open="Pokaż wszystkie (15)" hidden="" type="button"><span>Pokaż wszystkie (15)</span><svg aria-hidden="true" class="icon i-arrow" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></button></div>
+<div class="photos" id="photos"><a aria-label="Pełny rozmiar · Nocne neony" class="photo" data-title="Nocne neony" href="../assets/shots/05-14-24-neon.webp"><img alt="Nocne neony" decoding="async" height="360" loading="lazy" src="../assets/thumbs/05-14-24-neon.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Kanał wśród palm" class="photo" data-title="Kanał wśród palm" href="../assets/shots/02-20-24-lagoon.webp"><img alt="Kanał wśród palm" decoding="async" height="360" loading="lazy" src="../assets/thumbs/02-20-24-lagoon.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Rozkazy o zmierzchu" class="photo" data-title="Rozkazy o zmierzchu" href="../assets/shots/04-09-42-orders.webp"><img alt="Rozkazy o zmierzchu" decoding="async" height="360" loading="lazy" src="../assets/thumbs/04-09-42-orders.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Nad dachami" class="photo" data-title="Nad dachami" href="../assets/shots/03-22-51-skyline.webp"><img alt="Nad dachami" decoding="async" height="360" loading="lazy" src="../assets/thumbs/03-22-51-skyline.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Aleja palm" class="photo" data-title="Aleja palm" href="../assets/shots/08-07-21-avenue.webp"><img alt="Aleja palm" decoding="async" height="360" loading="lazy" src="../assets/thumbs/08-07-21-avenue.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Na płycie lotniska" class="photo" data-title="Na płycie lotniska" href="../assets/shots/07-03-33-runway.webp"><img alt="Na płycie lotniska" decoding="async" height="360" loading="lazy" src="../assets/thumbs/07-03-33-runway.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Otwarte morze" class="photo" data-title="Otwarte morze" href="../assets/shots/09-20-48-open-sea.webp"><img alt="Otwarte morze" decoding="async" height="360" loading="lazy" src="../assets/thumbs/09-20-48-open-sea.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Bokiem przez zakręt" class="photo" data-title="Bokiem przez zakręt" href="../assets/shots/10-18-54-drift.webp"><img alt="Bokiem przez zakręt" decoding="async" height="360" loading="lazy" src="../assets/thumbs/10-18-54-drift.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Wyjazd z bazy" class="photo" data-title="Wyjazd z bazy" href="../assets/shots/06-02-18-gate.webp"><img alt="Wyjazd z bazy" decoding="async" height="360" loading="lazy" src="../assets/thumbs/06-02-18-gate.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Lot nad zatoką" class="photo" data-title="Lot nad zatoką" href="../assets/shots/11-23-09-bridge.webp"><img alt="Lot nad zatoką" decoding="async" height="360" loading="lazy" src="../assets/thumbs/11-23-09-bridge.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Pościg o zachodzie" class="photo" data-title="Pościg o zachodzie" href="../assets/shots/01-11-03-sunset.webp"><img alt="Pościg o zachodzie" decoding="async" height="360" loading="lazy" src="../assets/thumbs/01-11-03-sunset.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Bulwar o świcie" class="photo" data-title="Bulwar o świcie" href="../assets/shots/15-18-36-boulevard.webp"><img alt="Bulwar o świcie" decoding="async" height="360" loading="lazy" src="../assets/thumbs/15-18-36-boulevard.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Pod palmami" class="photo" data-title="Pod palmami" href="../assets/shots/12-00-21-canopy.webp"><img alt="Pod palmami" decoding="async" height="360" loading="lazy" src="../assets/thumbs/12-00-21-canopy.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · W drodze do bazy" class="photo" data-title="W drodze do bazy" href="../assets/shots/13-00-30-arrival.webp"><img alt="W drodze do bazy" decoding="async" height="360" loading="lazy" src="../assets/thumbs/13-00-30-arrival.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+<a aria-label="Pełny rozmiar · Nocna trasa" class="photo" data-title="Nocna trasa" href="../assets/shots/14-13-33-midnight.webp"><img alt="Nocna trasa" decoding="async" height="360" loading="lazy" src="../assets/thumbs/14-13-33-midnight.webp" width="640"><span><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></span></a>
+</div></section>
+<dialog aria-labelledby="view-title" id="viewer"><div class="view-head"><span class="counter"></span><h2 aria-live="polite" id="view-title"></h2><a aria-label="Pełny rozmiar" class="original" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon i-expand" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"></path></svg></a><button aria-label="Zamknij" class="dismiss" type="button"><svg aria-hidden="true" class="icon i-close" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"></path></svg></button></div>
+<div class="display"><img alt=""><button aria-label="Poprzednie zdjęcie" class="round prev" type="button"><svg aria-hidden="true" class="icon i-left" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"></path></svg></button><button aria-label="Następne zdjęcie" class="round next" type="button"><svg aria-hidden="true" class="icon i-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></button></div></dialog>
+<section aria-labelledby="project-title" class="section wrap project" id="project"><img alt="" class="portrait" height="880" loading="lazy" src="../assets/portrait.webp" width="660">
+<div class="section-heading reveal"><p class="eyebrow">Projekt</p><h2 id="project-title">Vice City Stories,<br><span>odtworzone na PC.</span></h2></div>
+<div class="project-copy reveal"><p class="lead">Znajome ulice. Natywny projekt na Windows.</p><p>reVCS przenosi Grand Theft Auto: Vice City Stories na Windows, korzystając z reVC i <a href="https://github.com/aap/librw">librw</a>. Projekt odtwarza systemy rozgrywki charakterystyczne dla VCS i uruchamia oryginalne skrypty PS2 we własnej maszynie wirtualnej SCM.</p><p>Obecna wersja korzysta z <a href="https://github.com/bulletphysics/bullet3">Bullet Physics</a> i zawiera natywne pliki wykonywalne x86 i x64. Projekt nadal jest we wczesnej fazie alpha: rozgrywka, grafika, fizyka, zgodność i wydajność rozwijają się wraz z kolejnymi aktualizacjami.</p><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer" rel="noopener" target="_blank">Wydania Manager i aktualności projektu <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></div>
+<div class="project-facts reveal"><div><span>01</span><h3>Natywny projekt na PC</h3><p>Oparty na reVC / librw, z plikami wykonywalnymi gry dla Windows x86 i x64.</p></div><div><span>02</span><h3>Twoja gra po konwersji</h3><p>Oryginalne dane pochodzą z Twoich plików gry na PS2. Obraz płyty nie jest dołączony.</p></div><div><span>03</span><h3>Wciąż w rozwoju</h3><p>To wersja alpha. Spodziewaj się niedociągnięć, przesyłaj przydatne zgłoszenia i pomóż kształtować kolejne aktualizacje.</p></div></div>
+</section>
+<section aria-labelledby="videos-title" class="section wrap videos-section" id="videos">
+<div class="section-heading reveal"><p class="eyebrow">Filmy</p><h2 id="videos-title">Zobacz reVCS <em>w akcji</em></h2></div>
+<div class="video-intro reveal"><p class="lead">Vice City Stories. Natywnie na PC.</p><p>Zobacz rozgrywkę, prezentacje kolejnych wersji i postępy reVCS — od pierwszych publicznych pokazów po najnowsze usprawnienia.</p><a class="text-link" href="#community-showcases">Filmy społeczności ↓</a></div>
+<!-- Published titles verified with YouTube oEmbed. No players load before interaction. -->
+<div class="video-gallery reveal">
+<article aria-labelledby="video-5toqN-IyHSU-title" class="video-card video-featured">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City Stories on PC – Testing Custom PCSX2 Texture Packs | reVCS Gameplay" class="video-preview" data-play-label="Odtwórz film" data-video-id="5toqN-IyHSU" href="https://www.youtube.com/watch?v=5toqN-IyHSU" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/5toqN-IyHSU.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<p class="video-kicker">WYRÓŻNIONY FILM</p>
+<h3 id="video-5toqN-IyHSU-title" lang="en">GTA Vice City Stories on PC – Testing Custom PCSX2 Texture Packs | reVCS Gameplay</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=5toqN-IyHSU" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: GTA Vice City Stories on PC – Testing Custom PCSX2 Texture Packs | reVCS Gameplay</span></a>
+</div>
+</article><article aria-labelledby="video-e-title" class="video-card video-featured">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay" class="video-preview" data-play-label="Odtwórz film" data-video-id="iG8VuPN4ooM" href="https://www.youtube.com/watch?v=iG8VuPN4ooM" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="450" loading="lazy" src="../assets/videos/iG8VuPN4ooM.webp" width="800">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<p class="video-kicker">WYRÓŻNIONY FILM</p>
+<h3 id="video-e-title" lang="en">reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=iG8VuPN4ooM" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay</span></a>
+</div>
+</article>
+<article aria-labelledby="video-2K-Y32fjh0g-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City Stories on PC – In the Air Tonight (Phil Collins) | reVCS" class="video-preview" data-play-label="Odtwórz film" data-video-id="2K-Y32fjh0g" href="https://www.youtube.com/watch?v=2K-Y32fjh0g" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/2K-Y32fjh0g.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-2K-Y32fjh0g-title" lang="en">GTA Vice City Stories on PC – In the Air Tonight (Phil Collins) | reVCS</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=2K-Y32fjh0g" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: GTA Vice City Stories on PC – In the Air Tonight (Phil Collins) | reVCS</span></a>
+</div>
+</article><article aria-labelledby="video-OxcL9JMnOKU-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: reVCS Current Dev Status [Old video based on update 9.1]" class="video-preview" data-play-label="Odtwórz film" data-video-id="OxcL9JMnOKU" href="https://www.youtube.com/watch?v=OxcL9JMnOKU" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/OxcL9JMnOKU.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-OxcL9JMnOKU-title" lang="en">reVCS Current Dev Status [Old video based on update 9.1]</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=OxcL9JMnOKU" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: reVCS Current Dev Status [Old video based on update 9.1]</span></a>
+</div>
+</article><article aria-labelledby="video-a-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)" class="video-preview" data-play-label="Odtwórz film" data-video-id="7A0bkP0os_w" href="https://www.youtube.com/watch?v=7A0bkP0os_w" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="450" loading="lazy" src="../assets/videos/7A0bkP0os_w.webp" width="800">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-a-title" lang="en">GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=7A0bkP0os_w" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)</span></a>
+</div>
+</article>
+<article aria-labelledby="video-b-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026" class="video-preview" data-play-label="Odtwórz film" data-video-id="fprE8-MXTbM" href="https://www.youtube.com/watch?v=fprE8-MXTbM" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="450" loading="lazy" src="../assets/videos/fprE8-MXTbM.webp" width="800">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-b-title" lang="en">GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=fprE8-MXTbM" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026</span></a>
+</div>
+</article>
+<article aria-labelledby="video-c-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC" class="video-preview" data-play-label="Odtwórz film" data-video-id="FTR0Kt9196M" href="https://www.youtube.com/watch?v=FTR0Kt9196M" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="450" loading="lazy" src="../assets/videos/FTR0Kt9196M.webp" width="800">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-c-title" lang="en">reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=FTR0Kt9196M" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC</span></a>
+</div>
+</article>
+<article aria-labelledby="video-d-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City stories - completely normal gameplay no commentary" class="video-preview" data-play-label="Odtwórz film" data-video-id="5DyMZ7SNvMU" href="https://www.youtube.com/watch?v=5DyMZ7SNvMU" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="450" loading="lazy" src="../assets/videos/5DyMZ7SNvMU.webp" width="800">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<h3 id="video-d-title" lang="en">GTA Vice City stories - completely normal gameplay no commentary</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=5DyMZ7SNvMU" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: GTA Vice City stories - completely normal gameplay no commentary</span></a>
+</div>
+</article>
+</div>
+<section id="community-showcases" aria-labelledby="showcases-title">
+<div class="section-heading"><p class="eyebrow">Filmy społeczności</p><h2 id="showcases-title" lang="en">Community <em>Showcases</em></h2></div>
+<div class="video-gallery"><article aria-labelledby="video-tb1hGoocSwE-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: reVCS PC Native Port – GTA Vice City Stories Gameplay Test!" class="video-preview" data-play-label="Odtwórz film" data-video-id="tb1hGoocSwE" href="https://www.youtube.com/watch?v=tb1hGoocSwE" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/tb1hGoocSwE.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@TheTymlex">Tymlex</a>
+<h3 id="video-tb1hGoocSwE-title" lang="en">reVCS PC Native Port – GTA Vice City Stories Gameplay Test!</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=tb1hGoocSwE" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: reVCS PC Native Port – GTA Vice City Stories Gameplay Test!</span></a>
+</div>
+</article>
+<article aria-labelledby="video-nXkRqisRArA-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: ReVCS Gta Vice City Stories Bölüm  4 Boomshine Patlaması" class="video-preview" data-play-label="Odtwórz film" data-video-id="nXkRqisRArA" href="https://www.youtube.com/watch?v=nXkRqisRArA" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/nXkRqisRArA.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@AlexanderTR35">Alexander</a>
+<h3 id="video-nXkRqisRArA-title" lang="tr">ReVCS Gta Vice City Stories Bölüm  4 Boomshine Patlaması</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=nXkRqisRArA" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="tr">: ReVCS Gta Vice City Stories Bölüm  4 Boomshine Patlaması</span></a>
+</div>
+</article>
+<article aria-labelledby="video-oaIGzZBH5DI-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: GTA Vice City Stories reVCS PC Port Bölüm 4 Cholo Zaferi" class="video-preview" data-play-label="Odtwórz film" data-video-id="oaIGzZBH5DI" href="https://www.youtube.com/watch?v=oaIGzZBH5DI" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/oaIGzZBH5DI.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@AlexanderTR35">Alexander</a>
+<h3 id="video-oaIGzZBH5DI-title" lang="tr">GTA Vice City Stories reVCS PC Port Bölüm 4 Cholo Zaferi</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=oaIGzZBH5DI" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="tr">: GTA Vice City Stories reVCS PC Port Bölüm 4 Cholo Zaferi</span></a>
+</div>
+</article>
+<article aria-labelledby="video-2bdV_rvTumc-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: Redneck jerk claims he not scared of Vic | GTA reVCS (Outdated Build) gameplay" class="video-preview" data-play-label="Odtwórz film" data-video-id="2bdV_rvTumc" href="https://www.youtube.com/watch?v=2bdV_rvTumc" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/2bdV_rvTumc.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@nassydostuff">Nassy</a>
+<h3 id="video-2bdV_rvTumc-title" lang="en">Redneck jerk claims he not scared of Vic | GTA reVCS (Outdated Build) gameplay</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=2bdV_rvTumc" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: Redneck jerk claims he not scared of Vic | GTA reVCS (Outdated Build) gameplay</span></a>
+</div>
+</article>
+<article aria-labelledby="video-5qLGVr2p6zw-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: Vic Helps Louise Get Her Baby&#x27;s Stuff from Marty&#x27;s Place | GTA reVCS (Outdated Build)" class="video-preview" data-play-label="Odtwórz film" data-video-id="5qLGVr2p6zw" href="https://www.youtube.com/watch?v=5qLGVr2p6zw" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/5qLGVr2p6zw.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@nassydostuff">Nassy</a>
+<h3 id="video-5qLGVr2p6zw-title" lang="en">Vic Helps Louise Get Her Baby's Stuff from Marty's Place | GTA reVCS (Outdated Build)</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=5qLGVr2p6zw" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: Vic Helps Louise Get Her Baby's Stuff from Marty's Place | GTA reVCS (Outdated Build)</span></a>
+</div>
+</article>
+<article aria-labelledby="video-a0kr1Ph5gm0-title" class="video-card">
+<div class="video-media">
+<a aria-label="Obejrzyj na YouTube: &quot;Taking a place UP YONDER, Yessiree, boy!&quot;" class="video-preview" data-play-label="Odtwórz film" data-video-id="a0kr1Ph5gm0" href="https://www.youtube.com/watch?v=a0kr1Ph5gm0" rel="noopener" target="_blank">
+<img alt="" decoding="async" height="720" loading="lazy" src="../assets/videos/a0kr1Ph5gm0.jpg" width="1280">
+<span aria-hidden="true" class="video-play"><svg aria-hidden="true" class="icon i-play" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-width="1.6"></circle><path d="M10 7.5v9l7-4.5-7-4.5Z"></path></svg></span>
+<span aria-hidden="true" class="video-preview-label">Obejrzyj film</span>
+</a>
+</div>
+<div class="video-info">
+<a class="creator" target="_blank" rel="noopener" href="https://www.youtube.com/@nassydostuff">Nassy</a>
+<h3 id="video-a0kr1Ph5gm0-title" lang="en">"Taking a place UP YONDER, Yessiree, boy!"</h3>
+<a class="text-link" href="https://www.youtube.com/watch?v=a0kr1Ph5gm0" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg><span class="sr-only" lang="en">: "Taking a place UP YONDER, Yessiree, boy!"</span></a>
+</div>
+</article>
+</div></section>
+<p class="video-help">Wszystkie filmy są dostępne na YouTube. Jeśli odtwarzacz na stronie nie działa, wybierz „Obejrzyj na YouTube”.</p>
+</section>
+<section aria-labelledby="setup-title" class="setup-section" id="manager"><div class="wrap setup-layout">
+<div class="setup-copy reveal"><p class="eyebrow">MNIEJ INSTALOWANIA. WIĘCEJ VICE CITY.</p><h2 id="setup-title">reVCS Manager</h2><p>Jedno miejsce do instalacji, aktualizacji, tworzenia kopii zapisów i uruchamiania gry.</p><ul class="check-list"><li>Tryb Quick — najważniejsze funkcje</li><li>Tryb Extended — więcej kontroli</li><li>Pakiety lokalne i instalacja offline</li><li>Opcjonalny import paczek tekstur PCSX2</li></ul><a class="text-link" href="#download">Pobierz Manager 1.35.20 <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></div>
+<figure class="setup-preview reveal"><div class="preview-caption"><span aria-hidden="true" class="status-dot"></span> TAK WYGLĄDA APLIKACJA NA WINDOWS </div><div class="manager-screen"><img alt="reVCS Manager z trybami Quick i Extended, opcjami instalacji i informacjami o wersji." height="943" loading="lazy" src="../assets/setup-preview.png" width="1414"></div><figcaption>reVCS Manager 1.35.18 · Wersja testowa 9.45</figcaption></figure>
+</div></section>
+<section aria-labelledby="how-title" class="section wrap" id="how">
+<div class="section-heading reveal"><p class="eyebrow">reVCS Manager</p><h2 id="how-title">Instalacja</h2></div>
+<ol class="steps"><li class="reveal"><span class="step-number">01</span><h3>Przygotuj swoją kopię na PS2.</h3><p>Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Zachowaj oryginalną strukturę katalogów.</p></li><li class="reveal"><span class="step-number">02</span><h3>Resztą zajmie się Manager.</h3><p>Rozpakuj cały ZIP do folderu z prawem zapisu. Zostaw folder Tools i pliki BIN obok reVCS Manager.exe. W kreatorze wybierz źródło PS2 i pusty folder docelowy.</p></li><li class="reveal"><span class="step-number">03</span><h3>Zagraj w 9.45</h3><p>Obie paczki instalują od razu 9.45. Po konwersji wybierz Graj w Managerze. Ikona na przycisku otwiera opcje uruchamiania.</p></li></ol>
+<p class="source-note reveal"> Pliki źródłowe są odczytywane lokalnie i pozostają niezmienione. Zgodność konwersji jest sprawdzana osobno dla każdego zasobu; inny plik językowy nie oznacza automatycznego odrzucenia całej płyty.</p>
+</section>
+<section aria-labelledby="download-title" class="download-section" id="download"><div class="wrap"><p class="kicker"><span aria-hidden="true" class="slashes"><i></i><i></i><i></i></span>reVCS Manager 1.35.20</p><h2 id="download-title">Pobieranie</h2>
+<div class="paths"><div class="new"><h3>Nowa instalacja</h3>
+<p>Lekka paczka pobiera brakujące pliki po rozpoczęciu instalacji. Pełna paczka offline zawiera wszystkie 13 składników konwertera i aktualizację zbiorczą.</p>
+<div class="installer-kits"><a class="cta primary" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Lightweight.zip" id="lightweight-link"><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg>Lekki ZIP <strong>12.6 MiB</strong></a>
+<a class="cta secondary" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Full-Offline.zip" id="bootstrap-link"><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg>Pełny ZIP offline <strong>568.3 MiB</strong></a></div>
+<p class="file-meta">Windows 10 / 11 x64 · Manager 1.35.20 + Update 9.45</p>
+<a class="text-link" href="#how">Instalacja <svg aria-hidden="true" class="icon i-up" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg></a>
+</div><div class="existing"><h3>Masz już grę?</h3><p>Wybierz ZIP dla swojej wersji gry i otwórz go w Managerze. Obie aktualizacje gry zawierają Managera 1.35.20. Ostatni plik aktualizuje tylko Managera.</p>
+<a class="file" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45.zip"><span>9.4 → 9.45</span><small>91.2 MiB</small><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg></a><a class="file" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45-Cumulative.zip"><span>Zbiorcza · 8 do 9.3 → 9.45</span><small>336.4 MiB</small><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg></a>
+<a class="file" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-Manager-1.35.20-Update.zip"><span>Tylko Manager · 1.35.20</span><small>12.6 MiB</small><svg aria-hidden="true" class="icon i-download" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg></a></div></div>
+<details class="checksums"><summary>Pliki i sumy kontrolne</summary><div>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/SHA256SUMS-1.35.20.txt">SHA-256 · Manager 1.35.20</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/SHA256SUMS-9.45.txt">SHA-256 · 9.4 → 9.45</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/SHA256SUMS-9.45-Cumulative.txt">SHA-256 · Zbiorcza · 8 do 9.3 → 9.45</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.20">Manager 1.35.20</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update9.45">Update 9.45</a>
+</div></details>
+<aside aria-label="Darmowa dystrybucja" class="free-notice"><strong>reVCS jest całkowicie darmowe.</strong><p>reVCS to darmowy, nieoficjalny projekt fanowski. Jeśli ktoś pobrał od Ciebie opłatę za grę lub jej instalator, nie była to oficjalna dystrybucja reVCS.</p><p>Musisz dostarczyć własne pliki gry na PS2.</p></aside>
+<div id="changes"><h3>Historia zmian <small>EN</small></h3><details class="release-notes" lang="en"><summary>What changed in Update 9.45?</summary>
+<div class="release-note-body">
+<p>Changes since public Update 9.4. This desktop release pairs the Bullet runtime with reVCS Manager 1.35.20.</p>
+<h4>Choosing a package</h4>
+<p>For a new installation, extract the entire kit and select your own compatible game source in Manager. Keep the signed catalog alongside the application. For an existing 9.4 game, select the combined update ZIP in Manager. Back up your saves before transferring between formats.</p>
+<h4>Missions and world streaming</h4>
+<ul><li><strong>O, Brothel, Where Art Thou?</strong> Marty stays at ground level beside the trailer in the opening conversation. The first collision lookup can now distinguish the floor beneath a character from a roof directly above them.</li><li><strong>Empire interiors.</strong> Room selection considers overlapping exterior sectors. The game finishes loading the active room before drawing its first frame, so the furniture and characters no longer appear before the walls in the affected business interiors.</li><li><strong>Got Protection?</strong> The approach to the pink marker now takes the extent of the building into account when switching detail levels. The ramp at the base of the yellow building should appear on the drive in, before the cutscene. A cold arrival can request the nearest missing sector immediately.</li><li><strong>Just Drive.</strong> Lance maintains his speed through intermediate route points and carries more momentum onto both ramps. Chasing drivers take account of an obstacle's height, orientation and movement, including trucks crossing their route. The route still observes scripted limits and slows for corners.</li><li><strong>Turismo.</strong> Fixed a crash when paying to enter Escobar Run-Way on a bike. The script handler now accepts the car-only flag on a motorcycle without applying car behavior.</li><li><strong>Concert sequence.</strong> Phil keeps his staged pose on the stairs.</li><li>Mission changes are handled in the runtime. The update preserves the installed regional MAIN.SCM and does not require every region to share a single script checksum.</li></ul>
+<h4>Driving, passengers and world objects</h4>
+<ul><li>Quad race opponents plan around the end of a trailer and account for nearby vehicles when approaching a gate. This addresses the pile-up that stopped all three rivals on the trailer park section.</li><li>The quad passenger uses the mount animation for the side they approach from. Interrupting the animation releases the seat for another passenger.</li><li>The passenger rides on the rear seat with the correct height, orientation and pose during acceleration, steering and braking. The driver keeps the front seat.</li><li>Fixed left and right quad exits and the transition into a moving dismount. Rear-seat occupancy and vehicle tilt still matter.</li><li>Fixed sideways boarding at the left rear ambulance door and right-side motorcycle mounting that carried the rider past the saddle.</li><li>Pedalling on a BMX no longer triggers a horn or cancels an overlapping upper-body action.</li><li>Adjusted vaulting over thin fences so the player is less likely to land back on the approach side.</li><li>The two red airport parking arms can break free on a sufficiently strong impact. A detached arm remains visible, rotates and collides with the ground. Light contact leaves it in place.</li><li>Added four debris variants to particle conversion, with a fallback for existing installations that use the older particle set.</li><li>Vehicle impacts can damage the blue postbox. Corrected the street props near Malibu and the second police station so the original building collision does not remain in the way.</li></ul>
+<h4>Movement and animation</h4>
+<ul><li>Free melee follow-ups respond to the player's movement input. Releasing the key or stick stops the animation from carrying Vic forward through another step. Changing direction gives control back without waiting for a stale combat state to clear.</li><li>Close to intact mission furniture, Vic can use an upper-body animation while keeping clearance from the object. This also covers the last part of the movement blend. Walking sideways or away remains possible, and the space opens up after the bed breaks.</li><li>A quick second press during a free unarmed attack can queue the next action. Holding the button is handled separately.</li><li>Aiming with a two-handed stance preserves the player's walking animation and horizontal movement.</li></ul>
+<h4>Camera, HUD and sound</h4>
+<ul><li>The standard camera blends position, angle, distance, height and field of view when moving between on-foot and vehicle views.</li><li>Skipping a movie now covers the camera change with a fade while leaving the scripted audio and fade state intact.</li><li>All shared MM:SS counters reserve space for four digits, the separator and a gap. The TIME label no longer covers the minutes or shifts across a minute boundary. Race position and lap stay on their own rows.</li><li>Adjusted font transparency and glyph sampling to reduce stray pixels around mission subtitles, including text with accented characters.</li><li>The police helicopter uses the police radio policy. Menu-only music stays out of the custom radio library.</li></ul>
+<h4>Graphics, loading and frame pacing</h4>
+<ul><li>Added Borderless Fullscreen alongside Windowed mode. The game positions the borderless window to cover the display.</li><li>PS2 Corrected Lighting defaults to on for a new settings file. Previously saved choices are respected, including the legacy fallback for an older file with no lighting entry.</li><li>Texture Quality, Texture Streaming Budget and Anisotropic Filtering use adjustable tracks. Adaptive Texture Streaming remains a separate switch. The active display tab is easier to distinguish and the slider track remains visible at lower resolutions.</li><li>The Modern menu uses 12 new loading screens from the v4 set without a second logo over the artwork. Classic loading artwork remains separate.</li><li>Added moving, depth-tested rain droplets and reduced the prominence of vertical ground splashes.</li><li>Reused visible-sector references, level-of-detail work buffers and lookup indices. Streaming now prioritizes the next sectors before sorting outstanding work.</li><li>On DX11 x64, compatible texture reads can reuse decoded data from the same archive and physical blocks. The game checks the header and requested detail level before sharing a resource.</li><li>Shared texture levels count once against the adaptive budget and retain the highest detail needed by an owner. Editing a shared copy detaches it. Other formats still use the standard reader.</li><li>These changes reduce repeated work without lowering the selected draw distance, simulation range or texture settings. Frame times still depend on the scene, hardware and settings.</li></ul>
+<h4>Languages and saves</h4>
+<ul><li>Added Brazilian Portuguese to the game language choices, including the two menu styles. The upgrade can register the translation as a separate pack while leaving existing language files in place.</li><li>Expanded PS2 transfer handling for raw slots, supported save containers, memory card images and ZIP archives. A multi-slot source can be opened by selecting a specific save.</li><li>Fixed a transfer failure involving a missing native-scene.log entry in a diagnostic archive. The transfer worker now carries the matching native runtime and diagnostic module.</li><li>Improved handling of saved map waypoints, stored vehicle paint and radio metadata. Corrected the conversion startup sequence so it does not add income or elapsed play time to the incoming game.</li><li>Native saves can be exported to a raw PS2 slot. Import and export are separate operations. Compatibility can vary by save, region and container.</li></ul>
+<h4>Desktop LAN multiplayer</h4>
+<ul><li>Open Extras → Multiplayer to host or join a local game for two to six players. Desktop builds include ENet and the course data. Use the same game build and port on each computer.</li><li>All ten game types are available. They are Vice City Survivor, The Hit List, Street Rage, Taken for a Ride, Grand Theft Auto, Protection Racket, Might of the Hunter, Empire Takedown, VIP RIP and Tanks for the Memories.</li><li>Both islands are available. Street Rage includes 12 circuits in both directions for 24 normal route choices, plus four Quadathlon courses. The arena catalog covers 92 embedded layouts.</li><li>Hosts can choose a local network address, location and rules. Automatic Join follows the selected host's game type and race style.</li><li>Team rooms assign newcomers to the smaller side and retain manual team changes. Corrected the opposing boat objectives on Starfish Island and added selectable Protection Racket scenarios.</li><li>Swimming, drowning and respawn state are synchronized across the nine on-foot modes.</li></ul>
+<h4>Manager 1.35.20</h4>
+<ul><li>Refreshed Welcome, Quick and Extended views while retaining the existing setup and maintenance tools. The launch settings button sits over the right edge of Play and has its own click target.</li><li>Choose a working folder on another drive under Advanced. You can also open the current installation in Explorer directly from Manager.</li><li>Added Brazilian Portuguese as an interface language. The game and Manager can use different languages.</li><li>The new Cheats page is available in both modes and in all eight interface languages. It includes 32 long codes and their 32 short aliases. Search by effect or code, filter among five categories and click an entry to copy it. The list includes the five weather choices and two custom PC extras.</li><li>Fixed the texture pack editor restoring old selections during inspection. Applying a selection with no active PCSX2 packs now keeps those packs disabled when the editor is reopened. The retained source images remain available for later use.</li><li>New installations can retrieve the matching cumulative game update during setup. The Manager checks the package size and SHA-256 against its signed release catalog before applying the update to the conversion directory.</li><li>Main and pause menus can show a localized notice with the Manager download address if the companion application is missing or fails the release check. The check verifies the signed Manager and supports non-ASCII folder names.</li></ul>
+<p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/CHANGELOG-9.45.md">Download the full changelog.</a></p></div></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.20?</summary>
+<div class="release-note-body">
+<p>Changes since Manager 1.35.18, supplied with public Update 9.4</p>
+<h4>Welcome and navigation</h4>
+<ul><li>The home page puts the actions for the current installation together. The launch settings icon overlaps the right edge of Play and opens a separate control. Pressing the main button still starts the game.</li><li>The Quick and Extended views share the refreshed artwork, page headings and primary controls. Extended mode keeps the detailed installation, update, texture, save and launch tools.</li><li>Advanced settings can select a working directory on another drive for setup jobs and downloads. The game folder stays where it is. Open installation folder opens the current game directory in Explorer.</li></ul>
+<h4>Languages and Cheats</h4>
+<ul><li>Added Português (Brasil) to the interface language picker. The Manager and game languages can be chosen independently.</li><li>Both interface modes now include a searchable Cheats page. It shows 32 long codes and 32 short aliases with descriptions in English, French, German, Italian, Spanish, Polish, Turkish and Brazilian Portuguese.</li><li>Search by name, alias or effect, filter by category and copy a code. Reading or copying an entry leaves the running game untouched.</li></ul>
+<h4>Installation, updates and integrity</h4>
+<ul><li>The Lightweight kit gets missing conversion components and the cumulative 9.45 game package when setup starts. Verified local files and cached downloads can be reused. The Full Offline kit includes these files and starts with online downloads disabled.</li><li>A fresh conversion applies the complete update before the finished installation is moved into place. Both kits still require your own supported game source. Extract the entire ZIP so Manager can find its signed catalog.</li><li>The combined 9.4 to 9.45 update includes the new Manager. The older Manager can process the game update before changing over to the new executable.</li><li>The signed release catalog identifies the Manager, the game executables and the installation package. Missing, damaged or mismatched installation data is reported before setup publishes the converted game.</li><li>Fixed handling of non-ASCII installation paths when checking the companion Manager and game.</li></ul>
+<h4>Saves, settings and texture packs</h4>
+<ul><li>The PS2 save tools present a choice when a supported container contains several slots. The conversion worker, its matching diagnostics library and the transfer files travel with the tools package.</li><li>Native-to-PS2 export can write a 98,304-byte slot. Keep an independent backup and confirm compatibility with the destination emulator or console before replacing any existing data.</li><li>The texture pack editor retains pending selections through inspection. Applying an empty enabled list can now disable all custom replacements. Source images and per-image choices remain available for reuse.</li><li>PS2 Corrected Lighting starts enabled on a fresh game profile. Existing settings keep their previous behavior.</li></ul>
+<p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/CHANGELOG-1.35.20.md">Download the full changelog.</a></p></div></details>
+<details class="past"><summary>Starsze wydania (17)</summary>
+<div class="checksums archive-files">
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-9.3-Manager-1.35.18-Offline-Full.zip">9.3 · <span>Pełny ZIP offline</span></a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip">9.3 → 9.4</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip">8–9.2.1 → 9.4</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-Manager-1.35.18-Update.zip">Manager 1.35.18 · ZIP</a>
 
-    </section>
-    <section class="section wrap videos-section" id="videos" aria-labelledby="videos-title">
-      <div class="section-heading reveal"><p class="eyebrow">02 / FILMY Z ROZWOJU</p><h2 id="videos-title">Zobacz reVCS <em>w akcji</em></h2></div>
-      <div class="video-intro reveal"><p class="lead">Vice City Stories. Natywnie na PC.</p><p>Zobacz rozgrywkę, prezentacje kolejnych wersji i postępy reVCS — od pierwszych publicznych pokazów po najnowsze usprawnienia.</p></div>
-      <!-- Published titles verified with YouTube oEmbed. No players load before interaction. -->
-      <div class="video-gallery reveal">
-        <article class="video-card video-featured" aria-labelledby="video-e-title">
-          <div class="video-media">
-            <a class="video-preview" href="https://www.youtube.com/watch?v=iG8VuPN4ooM" data-play-label="Odtwórz film" data-video-id="iG8VuPN4ooM" aria-label="Obejrzyj na YouTube: reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay">
-              <img src="https://i.ytimg.com/vi/iG8VuPN4ooM/hqdefault.jpg" srcset="https://i.ytimg.com/vi/iG8VuPN4ooM/mqdefault.jpg 320w, https://i.ytimg.com/vi/iG8VuPN4ooM/hqdefault.jpg 480w" sizes="(max-width: 1000px) calc(100vw - 64px), 700px" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="video-play" aria-hidden="true">▶</span>
-              <span class="video-preview-label" aria-hidden="true">Obejrzyj film</span>
-            </a>
-          </div>
-          <div class="video-info">
-            <p class="video-kicker">WYRÓŻNIONY FILM</p>
-            <h3 id="video-e-title" lang="en">reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay</h3>
-            <a class="text-link" href="https://www.youtube.com/watch?v=iG8VuPN4ooM">Obejrzyj na YouTube <span aria-hidden="true">↗</span><span class="sr-only" lang="en">: reVCS | GTA Vice City Stories on PC — 2 Missions, Bugs &amp; Real Progress | reVCS Alpha Gameplay</span></a>
-          </div>
-        </article>
-<article class="video-card" aria-labelledby="video-a-title">
-          <div class="video-media">
-            <a class="video-preview" href="https://www.youtube.com/watch?v=7A0bkP0os_w" data-play-label="Odtwórz film" data-video-id="7A0bkP0os_w" aria-label="Obejrzyj na YouTube: GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)">
-              <img src="https://i.ytimg.com/vi/7A0bkP0os_w/maxresdefault.jpg" srcset="https://i.ytimg.com/vi/7A0bkP0os_w/mqdefault.jpg 320w, https://i.ytimg.com/vi/7A0bkP0os_w/maxresdefault.jpg 1280w" sizes="(max-width: 1000px) calc(100vw - 64px), 700px" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="video-play" aria-hidden="true">▶</span>
-              <span class="video-preview-label" aria-hidden="true">Obejrzyj film</span>
-            </a>
-          </div>
-          <div class="video-info">
-            <h3 id="video-a-title" lang="en">GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)</h3>
-            <a class="text-link" href="https://www.youtube.com/watch?v=7A0bkP0os_w">Obejrzyj na YouTube <span aria-hidden="true">↗</span><span class="sr-only" lang="en">: GTA Vice City Stories – From Zero to Hero | reVCS Native PC Port (Development Showcase #2)</span></a>
-          </div>
-        </article>
-        <article class="video-card" aria-labelledby="video-b-title">
-          <div class="video-media">
-            <a class="video-preview" href="https://www.youtube.com/watch?v=fprE8-MXTbM" data-play-label="Odtwórz film" data-video-id="fprE8-MXTbM" aria-label="Obejrzyj na YouTube: GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026">
-              <img src="https://i.ytimg.com/vi/fprE8-MXTbM/maxresdefault.jpg" srcset="https://i.ytimg.com/vi/fprE8-MXTbM/mqdefault.jpg 320w, https://i.ytimg.com/vi/fprE8-MXTbM/maxresdefault.jpg 1280w" sizes="(max-width: 680px) 120px, (max-width: 1000px) 30vw, 180px" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="video-play" aria-hidden="true">▶</span>
-              <span class="video-preview-label" aria-hidden="true">Obejrzyj film</span>
-            </a>
-          </div>
-          <div class="video-info">
-
-            <h3 id="video-b-title" lang="en">GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026</h3>
-            <a class="text-link" href="https://www.youtube.com/watch?v=fprE8-MXTbM">Obejrzyj na YouTube <span aria-hidden="true">↗</span><span class="sr-only" lang="en">: GTA Vice City Stories — Native PC Port (reVCS) | Development Showcase 2026</span></a>
-          </div>
-        </article>
-        <article class="video-card" aria-labelledby="video-c-title">
-          <div class="video-media">
-            <a class="video-preview" href="https://www.youtube.com/watch?v=FTR0Kt9196M" data-play-label="Odtwórz film" data-video-id="FTR0Kt9196M" aria-label="Obejrzyj na YouTube: reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC">
-              <img src="https://i.ytimg.com/vi/FTR0Kt9196M/maxresdefault.jpg" srcset="https://i.ytimg.com/vi/FTR0Kt9196M/mqdefault.jpg 320w, https://i.ytimg.com/vi/FTR0Kt9196M/maxresdefault.jpg 1280w" sizes="(max-width: 680px) 120px, (max-width: 1000px) 30vw, 180px" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="video-play" aria-hidden="true">▶</span>
-              <span class="video-preview-label" aria-hidden="true">Obejrzyj film</span>
-            </a>
-          </div>
-          <div class="video-info">
-
-            <h3 id="video-c-title" lang="en">reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC</h3>
-            <a class="text-link" href="https://www.youtube.com/watch?v=FTR0Kt9196M">Obejrzyj na YouTube <span aria-hidden="true">↗</span><span class="sr-only" lang="en">: reVCS — Progress Showcase &amp; Goofing Around | GTA Vice City Stories on PC</span></a>
-          </div>
-        </article>
-        <article class="video-card" aria-labelledby="video-d-title">
-          <div class="video-media">
-            <a class="video-preview" href="https://www.youtube.com/watch?v=5DyMZ7SNvMU" data-play-label="Odtwórz film" data-video-id="5DyMZ7SNvMU" aria-label="Obejrzyj na YouTube: GTA Vice City stories - completely normal gameplay no commentary">
-              <img src="https://i.ytimg.com/vi/5DyMZ7SNvMU/maxresdefault.jpg" srcset="https://i.ytimg.com/vi/5DyMZ7SNvMU/mqdefault.jpg 320w, https://i.ytimg.com/vi/5DyMZ7SNvMU/maxresdefault.jpg 1280w" sizes="(max-width: 680px) 120px, (max-width: 1000px) 30vw, 180px" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="video-play" aria-hidden="true">▶</span>
-              <span class="video-preview-label" aria-hidden="true">Obejrzyj film</span>
-            </a>
-          </div>
-          <div class="video-info">
-
-            <h3 id="video-d-title" lang="en">GTA Vice City stories - completely normal gameplay no commentary</h3>
-            <a class="text-link" href="https://www.youtube.com/watch?v=5DyMZ7SNvMU">Obejrzyj na YouTube <span aria-hidden="true">↗</span><span class="sr-only" lang="en">: GTA Vice City stories - completely normal gameplay no commentary</span></a>
-          </div>
-        </article>
-      </div>
-      <p class="video-help">Wszystkie filmy są dostępne na YouTube. Jeśli odtwarzacz na stronie nie działa, wybierz „Obejrzyj na YouTube”.</p>
-    </section>
-    <section class="setup-section" aria-labelledby="setup-title"><div class="wrap setup-layout">
-      <div class="setup-copy reveal"><p class="eyebrow">MNIEJ INSTALOWANIA. WIĘCEJ VICE CITY.</p><h2 id="setup-title">Poznaj swoją<br><em>drogę powrotną.</em></h2><p>Jedno miejsce do instalacji, aktualizacji, tworzenia kopii zapisów i uruchamiania gry.</p><ul class="check-list"><li>Tryb Quick — najważniejsze funkcje</li><li>Tryb Extended — więcej kontroli</li><li>Pakiety lokalne i instalacja offline</li><li>Opcjonalny import paczek tekstur PCSX2</li></ul><a class="text-link" href="#download">Pobierz Manager 1.35.18 <span aria-hidden="true">↗</span></a></div>
-      <figure class="setup-preview reveal"><div class="preview-caption"><span class="status-dot" aria-hidden="true"></span> TAK WYGLĄDA APLIKACJA NA WINDOWS <span>1.35.1</span></div><img src="../assets/setup-preview.png" alt="reVCS Manager z trybami Quick i Extended, opcjami instalacji i informacjami o wersji." width="1346" height="886" loading="lazy"><figcaption>Natywny interfejs Managera dla Windows.</figcaption></figure>
-    </div></section>
-    <section class="section wrap" id="how" aria-labelledby="how-title">
-      <div class="section-heading reveal"><p class="eyebrow">03 / Z PŁYTY NA PULPIT</p><h2 id="how-title">Trzy kroki.<br><span>I jesteś w domu.</span></h2></div>
-      <ol class="steps"><li class="reveal"><span class="step-number">01<span aria-hidden="true">↗</span></span><h3>Przygotuj swoją kopię na PS2.</h3><p>Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Zachowaj oryginalną strukturę katalogów.</p></li><li class="reveal"><span class="step-number">02<span aria-hidden="true">↗</span></span><h3>Resztą zajmie się Manager.</h3><p>Rozpakuj pełny ZIP offline, otwórz kreator i wybierz źródło PS2 oraz pusty folder docelowy.</p></li><li class="reveal"><span class="step-number">03<span aria-hidden="true">↗</span></span><h3>Urządź się w Vice City.</h3><p>Kreator instaluje bezpośrednio aktualizację 9.3. Uruchom grę w Direct3D 11 lub wybierz tryb zgodności.</p></li></ol>
-      <p class="source-note reveal"><span aria-hidden="true">ⓘ</span> Pliki źródłowe są odczytywane lokalnie i pozostają niezmienione. Zgodność konwersji jest sprawdzana osobno dla każdego zasobu; inny plik językowy nie oznacza automatycznego odrzucenia całej płyty.</p>
-    </section>
-    <section class="download-section" id="download" aria-labelledby="download-title"><div class="wrap download-layout">
-      <div class="reveal"><p class="eyebrow">04 / TWÓJ BILET POWROTNY</p><h2 id="download-title">Miasto<br><em>czeka.</em></h2><p>Pełny zestaw offline zawiera konwerter i aktualizację 9.3.</p><p class="download-version">MANAGER 1.35.18 <span>·</span> ALPHA 0.55 UPDATE 9.3</p>
-        <aside class="free-notice" aria-label="Darmowa dystrybucja"><strong>reVCS jest całkowicie darmowe.</strong><p>reVCS to darmowy, nieoficjalny projekt fanowski. Jeśli ktoś pobrał od Ciebie opłatę za grę lub jej instalator, nie była to oficjalna dystrybucja reVCS.</p><p>Musisz dostarczyć własne pliki gry na PS2.</p></aside></div>
-      <div class="download-card reveal"><div class="download-card-top"><span class="download-icon" aria-hidden="true">↓</span><div><h3>reVCS Manager</h3><p>Windows 10 / 11 · Instalator 64-bitowy</p></div><span class="badge">BETA</span></div>
-        <a class="button primary download-button" id="bootstrap-link" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-9.3-Manager-1.35.18-Offline-Full.zip">Pobierz pełny instalator offline <span aria-hidden="true">↗</span></a>
-        <p id="download-size" class="download-meta">Zawiera Manager, jego konfigurację i narzędzia pobierania.</p>
-        <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.18"><span>Wszystkie pliki i aktualizacje offline<small>Pliki Managera i informacje o wydaniu.</small></span><span aria-hidden="true">↗</span></a>
-        <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/SHA256SUMS-1.35.18.txt"><span>Sumy kontrolne<small>Wartości SHA256 opublikowanych plików.</small></span><span aria-hidden="true">↗</span></a>
-        <a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-Manager-1.35.18-Update.zip"><span>Aktualizacja Managera offline ZIP<small>Otwórz ZIP w opcji aktualizacji lokalnej w Managerze.</small></span><span aria-hidden="true">↗</span></a><a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip"><span>ZIP aktualizacji 9.4<small>Wymaga aktualizacji 9.3. W Managerze 1.35.18 wybierz lokalny ZIP aktualizacji.</small></span><span aria-hidden="true">↗</span></a><a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip"><span>Zbiorczy ZIP aktualizacji 9.4<small>Dla starszych wspieranych wersji. Instaluje aktualizację 9.3 przed 9.4.</small></span><span aria-hidden="true">↗</span></a><a class="download-row" href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip"><span>Aktualizacja gry Update 9.3 ZIP<small>Skumulowana aktualizacja dla Managera 1.35.18 z natywnym plikiem wykonywalnym Linux x86-64.</small></span><span aria-hidden="true">↗</span></a><p class="download-help">Istniejąca instalacja wymaga najpierw aktualizacji Managera, a potem skumulowanego ZIP-a gry. Nie trzeba pobierać poprawek pośrednich.</p><details class="release-notes" lang="en"><summary>Co zmieniło się w aktualizacji 9.4?</summary>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/SHA256SUMS-1.35.18.txt">SHA-256 · Manager 1.35.18</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/SHA256SUMS-9.4.txt">SHA-256 · 9.3 → 9.4</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/SHA256SUMS-9.4-Cumulative.txt">SHA-256 · Older supported versions → 9.4</a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip">9.3 ZIP</a><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.18">Manager 1.35.18 <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a>
+<a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update9.4">Update 9.4 <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></div>
+<details class="release-notes" lang="en"><summary>What changed in Update 9.4?</summary>
 <div class="release-note-body">
 <ul>
-  <li>Added experimental native LAN multiplayer based on the original PSP modes. Some scenarios require course data generated from an owned PSP copy. Connecting to PSP or PPSSPP sessions is not supported.</li>
-  <li>Streaming and asset-processing workers now scale from two to six under sustained load. The manual override remains available.</li>
-  <li>Fixed a black screen when car radio was disabled in the <em>In the Air Tonight</em> stadium sequence. Fixed Phil's horizontal movement between his scripted stage marks.</li>
-  <li>Fixed the NPC driver's animation during regular left-door carjacking.</li>
-  <li>Fixed idle scripted guards starting fights too early, including during Reni's rescue.</li>
-  <li>Optional PCSX2 texture packs no longer affect release verification.</li>
+<li>Added experimental native LAN multiplayer based on the original PSP modes. Some scenarios require course data generated from an owned PSP copy. Connecting to PSP or PPSSPP sessions is not supported.</li>
+<li>Streaming and asset-processing workers now scale from two to six under sustained load. The manual override remains available.</li>
+<li>Fixed a black screen when car radio was disabled in the <em>In the Air Tonight</em> stadium sequence. Fixed Phil's horizontal movement between his scripted stage marks.</li>
+<li>Fixed the NPC driver's animation during regular left-door carjacking.</li>
+<li>Fixed idle scripted guards starting fights too early, including during Reni's rescue.</li>
+<li>Optional PCSX2 texture packs no longer affect release verification.</li>
 </ul>
 <p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/CHANGELOG-9.4.md">Read the full game changelog.</a></p>
 </div>
@@ -186,16 +375,16 @@
 <div class="release-note-body">
 <p>Changes since the public <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update9.2.1">Update 9.2.1</a>.</p>
 <ul>
-  <li>Added <strong>Classic</strong>, a front end based on the original PS2 pause menu, alongside <strong>Modern</strong>. Classic keeps the original tab layout and loading artwork. Tabs that require an active game are disabled before entering gameplay. Changing styles takes effect after a restart.</li>
-  <li>Restored the Classic map crosshair and brought over the higher-resolution map artwork without replacing the Classic map interface.</li>
-  <li>Added keyboard and Xbox control legends in Classic, with separate layouts for driving and on-foot controls. Added a third controller preset with trigger-based throttle and braking, and an Exit Game option on the Game tab.</li>
-  <li>Added a <strong>None</strong> option for main menu, pause and loading music in Modern. Menu music volume is separate from in-game music volume.</li>
-  <li>Added a replay screen with control instructions and an option to enable shaders during replays in Extras.</li>
-  <li>Added an <strong>Attacked Empire</strong> legend entry when attack highlighting is enabled, so the affected business is easier to locate and mark on the map.</li>
-  <li>Added support for an experimental worker-count override. Updated the new menu and control labels across the supported game languages.</li>
-  <li>Fixed loading saves through the Classic menu and corrected the Windows game title to <strong>reVCS</strong>.</li>
-  <li>Removed the Nissan 350Z add-on. The cumulative updater also removes its old managed files, archive entries and traffic registrations where present.</li>
-  <li>The update bundle includes the earlier patches and does not require separate intermediate downloads. It contains Direct3D 9 and Direct3D 11 builds for Windows x86 and x64, plus a native Linux x64 build.</li>
+<li>Added <strong>Classic</strong>, a front end based on the original PS2 pause menu, alongside <strong>Modern</strong>. Classic keeps the original tab layout and loading artwork. Tabs that require an active game are disabled before entering gameplay. Changing styles takes effect after a restart.</li>
+<li>Restored the Classic map crosshair and brought over the higher-resolution map artwork without replacing the Classic map interface.</li>
+<li>Added keyboard and Xbox control legends in Classic, with separate layouts for driving and on-foot controls. Added a third controller preset with trigger-based throttle and braking, and an Exit Game option on the Game tab.</li>
+<li>Added a <strong>None</strong> option for main menu, pause and loading music in Modern. Menu music volume is separate from in-game music volume.</li>
+<li>Added a replay screen with control instructions and an option to enable shaders during replays in Extras.</li>
+<li>Added an <strong>Attacked Empire</strong> legend entry when attack highlighting is enabled, so the affected business is easier to locate and mark on the map.</li>
+<li>Added support for an experimental worker-count override. Updated the new menu and control labels across the supported game languages.</li>
+<li>Fixed loading saves through the Classic menu and corrected the Windows game title to <strong>reVCS</strong>.</li>
+<li>Removed the Nissan 350Z add-on. The cumulative updater also removes its old managed files, archive entries and traffic registrations where present.</li>
+<li>The update bundle includes the earlier patches and does not require separate intermediate downloads. It contains Direct3D 9 and Direct3D 11 builds for Windows x86 and x64, plus a native Linux x64 build.</li>
 </ul>
 <p><strong>Known issue.</strong> Some GPS waypoints may still fail to produce a route. GPS route calculation was investigated but was not changed in this update.</p>
 <p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/CHANGELOG-9.3.md">Read the full game changelog.</a></p>
@@ -204,13 +393,13 @@
 <div class="release-note-body">
 <p>Changes since the public <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.17">Manager 1.35.17</a>.</p>
 <ul>
-  <li>Added a first-run language chooser that cycles through greetings in all seven supported interface languages. Manager remembers the choice, and the language setup can be reopened in Settings.</li>
-  <li>Replaced the inline Install page with an <strong>Open Install Wizard</strong> entry. The wizard runs in its own window and guides users through choosing their PS2 source, installation folder and options.</li>
-  <li>Added <strong>Classic</strong> i <strong>Modern</strong> to Game Preferences. The selected style takes effect when the game restarts.</li>
-  <li>Made the Launch Options and Advanced layouts more compact. Added an experimental custom worker count with a warning that non-default values can affect game behavior.</li>
-  <li>Added a localized <strong>Mods Manager</strong> placeholder in Extended mode. It displays <strong>Coming Soon</strong> and does not install mods yet.</li>
-  <li>Updated the welcome artwork and Manager branding. The portrait moved out of the welcome card and replaced the motorcycle illustration in the sidebar.</li>
-  <li>Added support for the cumulative offline game update. Existing installations can go directly to 9.3, and the complete offline kit installs 9.3 from a supported PS2 source without separate patch downloads. The standard AppData working folder remains the default. The offline component BINs stay with the installation kit and are not copied into a fresh game folder.</li>
+<li>Added a first-run language chooser that cycles through greetings in all seven supported interface languages. Manager remembers the choice, and the language setup can be reopened in Settings.</li>
+<li>Replaced the inline Install page with an <strong>Open Install Wizard</strong> entry. The wizard runs in its own window and guides users through choosing their PS2 source, installation folder and options.</li>
+<li>Added <strong>Classic</strong> and <strong>Modern</strong> to Game Preferences. The selected style takes effect when the game restarts.</li>
+<li>Made the Launch Options and Advanced layouts more compact. Added an experimental custom worker count with a warning that non-default values can affect game behavior.</li>
+<li>Added a localized <strong>Mods Manager</strong> placeholder in Extended mode. It displays <strong>Coming Soon</strong> and does not install mods yet.</li>
+<li>Updated the welcome artwork and Manager branding. The portrait moved out of the welcome card and replaced the motorcycle illustration in the sidebar.</li>
+<li>Added support for the cumulative offline game update. Existing installations can go directly to 9.3, and the complete offline kit installs 9.3 from a supported PS2 source without separate patch downloads. The standard AppData working folder remains the default. The offline component BINs stay with the installation kit and are not copied into a fresh game folder.</li>
 </ul>
 <p><a href="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/CHANGELOG-1.35.18.md">Read the full Manager changelog.</a></p>
 </div>
@@ -387,103 +576,48 @@ Changes since public Manager 1.35.14
 - Vehicle final-pose shadows and cached-shadow capacity corrections.
 - Original queued vehicle-explosion delay and scoped NPC knife/fist follow-ups.
 - Existing Ferris floor/save, garage collisions, sniper audio and other fixes
-  already present in the verification demo are retained.</pre></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.14?</summary><p>Added support for installing and updating Turkish game localization.</p></details><details class="release-notes"><summary>Co nowego w Update 8.10?</summary><p>Poprawki awarii kierowców, zapisu głośności, kabin diabelskiego młyna, dźwięku snajperki, kolizji garaży i czasu efektów dymu oraz ognia. Wszystkie cztery renderery. Kontakt ciężarówki z autem w The Exchange nadal badamy. Najpierw zaktualizuj Managera. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.10">Co nowego w Update 8.10?</a></p></details><details class="release-notes"><summary>Co nowego w Managerze 1.35.13 (r2)?</summary><p>Poprawione wykrywanie aktualizacji tej samej wersji, import dużych tekstur HUD i przywrócony portret kobiety. Wersja pozostaje 1.35.13; nowa instalacja zawiera Update 8.10. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.13-r2">Co nowego w Managerze 1.35.13 (r2)?</a></p></details><details class="release-notes"><summary>Co nowego w Update 8.9?</summary><p>Mniej powtarzających się ataków na biznesy, kod EMPIRETRUCE, poprawione zabieranie prostytutek do auta i lokalne raporty awarii oraz zawieszeń. Aktualizacja od pierwszego installera 8/8.0 do 8.8. Najpierw zaktualizuj Managera. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.9">Informacje o wydaniu</a>.</p></details><details class="release-notes"><summary>Co nowego w Managerze 1.35.13?</summary><p>Import oryginalnych paczek tekstur, łączenie identycznych obrazów, wybór wariantów, edycja agresji i prowokacji gangów oraz opcje raportowania awarii. Świeża instalacja zawiera Update 8.9. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.13">Informacje o wydaniu</a>.</p></details><details class="release-notes"><summary>What changed in Update 8.8?</summary><p>Cumulative update from the first public Update 8 / 8.0 installer through 8.7. Improves Bullet driving and boats, garages, combat poses, menu controls, fonts and anti-aliasing. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.8">Informacje o wydaniu</a>.</p><p>For Update 8.8, update Manager to 1.35.12 first. Apply the cumulative ZIP through Manager; have your own PS2 ISO ready if new resources need conversion.</p></details><details class="release-notes" lang="en"><summary>What changed in Update 9?</summary><pre>reVCS 0.55 Alpha Update 9
-Changes since public Update 8.11
-
-Gameplay and vehicle behaviour
-- Improved NPC driving, traffic avoidance and recovery from blocked routes.
-- Improved vehicle steering, stopping behaviour and navigation, including boats.
-- Restored additional original VCS vehicle behaviour and wet-surface handling.
-- Corrected vehicle repair and protection cheats.
-- Improved unarmed combat, attack animations, footwork and hit reactions.
-- Improved weapon aiming, target selection and crosshair behaviour.
-
-HUD, map and interface
-- Reworked the HUD and added adjustable HUD scaling in reVCS Extras.
-- Improved health, armour, oxygen, wanted stars and ammunition displays.
-- Improved radar markers, GPS waypoints and pause-map navigation.
-- Added an optional map highlight for businesses under attack.
-- Restored the Domestobot camera and radar behaviour.
-- Improved menu navigation, statistics, fonts and interface artwork.
-
-Saves and controls
-- Added quicksave and quickload with customisable F5/F9 shortcuts.
-- Improved Continue and Load Game behaviour, including quicksave support.
-- Added the option to load the last quicksave after death or arrest.
-- Corrected time advancement when saving at safehouses.
-
-Audio and localisation
-- Added custom music selection for the main menu, loading screens and pause menu, including User Tracks.
-- Added Persian localisation and improved text rendering.
-- Added Vice City Stories trivia to loading screens.
-
-Graphics and effects
-- Improved HD texture-pack support and texture handling.
-- Restored additional blood, dirt, sand and water effects.
-- Improved headlights, shadows and motion blur.
-- Improved startup and initial cutscene loading.
-
-Settings and diagnostics
-- Consolidated game settings and input bindings into revcs.set.
-- Improved crash reporting and added compressed debug logs with system information.
-- Added automatic report rotation and privacy improvements. Reports are not uploaded automatically.
-- Added verification method.
-
-Release information
-- Updated Direct3D 9 and Direct3D 11 builds for x86 and x64. Direct3D 11 remains the default.
-- Requires Update 8.11 and reVCS Manager 1.35.15.
-- Game settings will be reset to defaults. Existing saves and progress are unaffected.
-- Original game resources are not included in this update.
-- Some vehicle physics, shadow and texture replacement issues remain. Experimental vehicle physics options remain opt-in.
-
-Persian localisation credits: Caspian Game, ChaKmePosHe and Mr.Security. PS2 and desktop adaptation by the reVCS project.
-</pre></details>0
-
-
-
-      </div>
-    </div></section>
-    <section class="section wrap faq-section" id="questions" aria-labelledby="faq-title"><div class="section-heading reveal"><p class="eyebrow">ZANIM WYJEDZIESZ NA ULICE</p><h2 id="faq-title">Kilka rzeczy,<br><span>które warto wiedzieć.</span></h2></div><div class="faq-list reveal">
-      <details><summary>Czy reVCS jest darmowe?</summary><p>Tak. reVCS i jego instalator są udostępniane za darmo. Musisz posiadać własną kopię Grand Theft Auto: Vice City Stories na PS2.</p></details>
-      <details><summary>Czy reVCS jest emulatorem?</summary><p>Nie. reVCS to natywny projekt na PC oparty na reVC i librw. Odtwarza systemy gry i korzysta z oryginalnych danych PS2 dostarczonych przez użytkownika.</p></details>
-      <details><summary>Czy potrzebuję oryginalnej gry?</summary><p>Tak. Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Manager konwertuje te pliki lokalnie. Ani ta strona, ani pakiet startowy nie zawierają obrazu płyty PS2.</p></details>
-      <details><summary>Z których wersji PS2 mogę korzystać?</summary><p>Testy konwersji obejmują źródła EU, US i zmodyfikowane polskie wydanie. Pełną instalację EU zweryfikowano z Setup 1.33; źródła US i polskie przeszły testy konwersji zasobów. Inne płyty są sprawdzane według zasobów, a nie stałej listy sum całych obrazów ISO. Nie gwarantuje to konwersji każdej zmodyfikowanej płyty.</p></details>
-      <details><summary>Czy mogę zainstalować grę bez internetu?</summary><p>Tak. Pełny ZIP offline zawiera wszystkie 13 składników konwertera i aktualizację gry. Rozpakuj go i wybierz lokalne źródło PS2 w Managerze.</p></details>
-      <details><summary>Jak działają aktualizacje gry i Manager?</summary><p>Manager sprawdza aktualizacje przy uruchomieniu, proponując najpierw aktualizację Managera. Pobieranie i instalacja wymagają potwierdzenia. Możesz też użyć Welcome → Check Game Updates lub Check Manager Updates. Sprawdzanie przy uruchomieniu można wyłączyć w Extended → Advanced; pakiety offline nadal działają.</p></details>
-      <details><summary>Czy paczki tekstur są dołączone?</summary><p>Nie. Opcjonalne tekstury zastępcze PCSX2 dostarcza użytkownik. W trybie Extended wybierz własną, zgodną paczkę ZIP lub 7z.</p></details>
-      <details><summary>Czy to ukończona gra?</summary><p>Nie. reVCS to aktywnie rozwijany projekt fanowski w fazie alpha. Trwają testy społeczności, a projekt ma znane ograniczenia. Managera 1.35.18 i Update 9.3 można pobrać osobno.</p></details>
-      <details><summary>Co podać w zgłoszeniu błędu?</summary><p>Opisz kroki, wersje gry i Manager, wydanie płyty źródłowej oraz oczekiwany rezultat. Dołącz odpowiedni log i krótkie nagranie, jeśli pomoże. Usuń dane osobowe przed udostępnieniem logów.</p><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer/issues">Zgłoś problem z instalatorem <span aria-hidden="true">↗</span></a></details>
-    </div></section>
-    <section class="section wrap credits-section" id="community" aria-labelledby="community-title">
-      <div class="community-note reveal">
-        <p class="eyebrow">OD SPOŁECZNOŚCI DLA SPOŁECZNOŚCI</p>
-        <h2 id="community-title">Z miłości do Vice City Stories.</h2>
-        <p>reVCS to niezależny projekt fanowski, który prowadzi <strong>DasIstEin20</strong>. Agenci programujący AI i asystent AI w przeglądarce wspierają badania, implementację, narzędzia i testy, korzystając z narzędzi, wiedzy i opinii społeczności.</p>
-        <p>Nic z tego nie powstałoby bez twórców Vice City Stories ani wieloletniej pracy społeczności, cierpliwej inżynierii wstecznej i swobodnego dzielenia się wiedzą. Z głęboką wdzięcznością dla:</p>
-        <ul class="community-credits">
-          <li><strong><a href="https://www.rockstargames.com/games/vicecitystories">Rockstar Games, Rockstar Leeds i Rockstar North</a></strong><span>Za stworzenie Grand Theft Auto: Vice City Stories — gry, którą kochamy i która zainspirowała ten projekt.</span></li>
-          <li><strong>Zespoły i współtwórcy re3 / reVC</strong><span>Za odtworzone podstawy GTA, dzięki którym ta praca była możliwa.</span></li>
-          <li><strong>aap oraz <a href="https://github.com/aap/librw">librw</a> / <a href="https://github.com/aap/librwgta">librwgta / StoriesConv</a> — współtwórcy</strong><span>Za renderowanie, poznanie formatów Stories i konwersję oryginalnych danych gry.</span></li>
-          <li><strong> <a href="https://github.com/gta-reversed/gta-reversed">GTA SA Reversed</a> — współtwórcy</strong><span>Za odtworzone systemy San Andreas i udostępnione badania silnika.</span></li>
-          <li><strong>jessicanataliagta oraz <a href="https://github.com/jessicanataliagta/PSPRecomp">PSPRecomp</a> — współtwórcy</strong><span>Za statyczną rekompilację PSP oraz badania i materiały referencyjne VCS.</span></li>
-          <li><strong>BlackLineInteractive oraz <a href="https://github.com/BlackLineInteractive/SHO-GTA-VCS-PS2Recomp">SHO-GTA-VCS-PS2Recomp</a> — współtwórcy</strong><span>Za badania nad rekompilacją PS2 i wspólny projekt referencyjny Silent Hill Origins / GTA VCS.</span></li>
-          <li><strong>gothamor oraz <a href="https://github.com/gothamor/gta-vcs-recomp">GTA VCS Recomp</a> — współtwórcy</strong><span>Za rekompilację VCS na PS2 i cenny punkt odniesienia dla zachowania oryginalnej gry.</span></li>
-          <li><strong><a href="https://github.com/Ogstra/reVC">Ogstra</a></strong><span>Za wspólne prace nad fizyką i czasem niezależnym od liczby klatek.</span></li>
-          <li><strong> <a href="https://github.com/bulletphysics/bullet3">Bullet Physics</a> — współtwórcy</strong><span>Za bibliotekę fizyki używaną w tej wersji.</span></li>
-          <li><strong> <a href="https://github.com/sannybuilder/library">Sanny Builder</a> — społeczność</strong><span>Za udostępnioną dokumentację skryptów i badania.</span></li>
-          <li><strong> <a href="https://github.com/PCSX2/pcsx2">PCSX2</a> — współtwórcy</strong><span>Za badania PS2 i narzędzia tekstur wspierające całą społeczność.</span></li>
-          <li><strong> <a href="https://github.com/kcat/openal-soft">OpenAL Soft</a> i <a href="https://github.com/meta/zstd">Zstandard</a> — współtwórcy</strong><span>Za biblioteki dźwięku i kompresji wykorzystywane w projekcie.</span></li>
-          <li><strong>Modderzy, badacze inżynierii wstecznej, twórcy paczek tekstur, testerzy i gracze</strong><span>Za dzielenie się odkryciami, zgłaszanie błędów i podtrzymywanie życia Vice City Stories.</span></li>
-        </ul>
-        <blockquote><p>„Do społeczności modderskiej i badaczy inżynierii wstecznej GTA: bez Waszej ciężkiej pracy, tworzonych narzędzi i dzielenia się wiedzą reVCS nie byłoby możliwe. Dziękuję Wam z całego serca. <span aria-label="miłość">❤️</span>”</p><footer>DasIstEin20</footer></blockquote>
-      </div>
-    </section>
-    <dialog class="video-dialog" aria-labelledby="player-title">
-      <div class="video-dialog-heading"><h2 id="player-title">Odtwarzacz filmów reVCS</h2><button class="player-close" type="button">Zamknij film <span aria-hidden="true">×</span></button></div>
-      <div class="video-player"></div>
-      <a class="text-link player-fallback" href="https://www.youtube.com/watch?v=7A0bkP0os_w">Obejrzyj na YouTube <span aria-hidden="true">↗</span></a>
-    </dialog>
-  </main>
-  <footer class="footer"><div class="wrap"><div class="footer-top"><a class="wordmark" href="#"><img src="../assets/revcs-logo.png" alt="reVCS - Vice City Stories" width="140" height="78"></a><p>Stworzone przez fanów.<br>Na kolejną rundę po mieście.</p><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="#community">Podziękowania</a><a class="to-top" href="#" aria-label="Wróć na górę">↑</a></div><ul class="project-tags" aria-label="Tematy projektu"><li>reVCS</li><li>GTA Vice City Stories</li><li>GTA VCS PC</li><li>Natywny port na PC</li><li>reVC</li><li>librw</li><li>Konwerter ISO PS2</li><li>Tekstury PCSX2</li><li>Modding GTA</li><li>Windows x86 / x64</li></ul><div class="footer-bottom"><p>NIEOFICJALNY PROJEKT FANOWSKI. Grand Theft Auto, Vice City Stories i oryginalne ilustracje z gry należą do Rockstar Games i Take-Two Interactive. Projekt nie jest z nimi powiązany, sponsorowany ani przez nie zatwierdzony.</p><span>VICE CITY NA TWOIM PC.</span></div></div></footer>
+  already present in the verification demo are retained.</pre></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.14?</summary><p>Added support for installing and updating Turkish game localization.</p></details><details class="release-notes" lang="en"><summary>What changed in Update 8.10?</summary><p>Fixes the road-driver crash, audio settings, Ferris cabins, sniper sound, garage collisions and smoke/fire timing. Includes all four renderers. Truck contact in The Exchange remains under investigation. Update Manager first. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.10">What changed in Update 8.10?</a></p></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.13 (r2)?</summary><p>Corrected same-version update checks, large HUD texture imports and the restored woman portrait. Product version stays 1.35.13; fresh conversion includes Update 8.10. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.13-r2">What changed in Manager 1.35.13 (r2)?</a></p></details><details class="release-notes" lang="en"><summary>What changed in Update 8.9?</summary><p>Fewer repeated business attacks, EMPIRETRUCE, restored prostitute car interactions and local crash/hang reports. Supports the first public 8/8.0 installer through 8.8. Update Manager first. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.9">Release notes</a>.</p></details><details class="release-notes" lang="en"><summary>What changed in Manager 1.35.13?</summary><p>Direct original texture-pack import, exact-image deduplication, explicit variant selection, gang aggression/provocation editing and crash-report launch options. Fresh installation includes Update 8.9. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v1.35.13">Release notes</a>.</p></details><details class="release-notes" lang="en"><summary>What changed in Update 8.8?</summary><p>Cumulative update from the first public Update 8 / 8.0 installer through 8.7. Improves Bullet driving and boats, garages, combat poses, menu controls, fonts and anti-aliasing. <a href="https://github.com/DasIstEin20/reVCS_Installer/releases/tag/v0.55-update8.8">Release notes</a>.</p><p>For Update 8.8, update Manager to 1.35.12 first. Apply the cumulative ZIP through Manager; have your own PS2 ISO ready if new resources need conversion.</p></details></details></div></div></section>
+<section aria-labelledby="faq-title" class="section wrap faq-section" id="questions"><div class="section-heading reveal"><p class="eyebrow">ZANIM WYJEDZIESZ NA ULICE</p><h2 id="faq-title">Kilka rzeczy,<br><span>które warto wiedzieć.</span></h2></div><div class="faq-list reveal">
+<details><summary>Czy reVCS jest darmowe?</summary><p>Tak. reVCS i jego instalator są udostępniane za darmo. Musisz posiadać własną kopię Grand Theft Auto: Vice City Stories na PS2.</p></details>
+<details><summary>Czy reVCS jest emulatorem?</summary><p>Nie. reVCS to natywny projekt na PC oparty na reVC i librw. Odtwarza systemy gry i korzysta z oryginalnych danych PS2 dostarczonych przez użytkownika.</p></details>
+<details><summary>Czy potrzebuję oryginalnej gry?</summary><p>Tak. Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Manager konwertuje te pliki lokalnie. Ani ta strona, ani pakiet startowy nie zawierają obrazu płyty PS2.</p></details>
+<details><summary>Z których wersji PS2 mogę korzystać?</summary><p>Testy konwersji obejmują źródła EU, US i zmodyfikowane polskie wydanie. Pełną instalację EU zweryfikowano z Setup 1.33; źródła US i polskie przeszły testy konwersji zasobów. Inne płyty są sprawdzane według zasobów, a nie stałej listy sum całych obrazów ISO. Nie gwarantuje to konwersji każdej zmodyfikowanej płyty.</p></details>
+<details><summary>Czy mogę zainstalować grę bez internetu?</summary><p>Tak. Pełny ZIP offline zawiera wszystkie 13 składników konwertera i aktualizację gry. Rozpakuj go i wybierz lokalne źródło PS2 w Managerze.</p></details>
+<details><summary>Jak działają aktualizacje gry i Manager?</summary><p>Na ekranie powitalnym sprawdź aktualizacje Managera i gry. Możesz też wybrać lokalny ZIP. Automatyczne sprawdzanie ustawisz w opcjach zaawansowanych trybu rozszerzonego.</p></details>
+<details><summary>Czy paczki tekstur są dołączone?</summary><p>Nie. Opcjonalne tekstury zastępcze PCSX2 dostarcza użytkownik. W trybie Extended wybierz własną, zgodną paczkę ZIP lub 7z.</p></details>
+<details><summary>Czy to ukończona gra?</summary><p>Nie. Projekt jest rozwijany przez fanów i jest na etapie alfa. Gra i Manager mają osobne aktualizacje, a społeczność testuje kolejne wydania.</p></details>
+<details><summary>Co podać w zgłoszeniu błędu?</summary><p>Opisz kroki, wersje gry i Manager, wydanie płyty źródłowej oraz oczekiwany rezultat. Dołącz odpowiedni log i krótkie nagranie, jeśli pomoże. Usuń dane osobowe przed udostępnieniem logów.</p><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer/issues">Zgłoś problem z instalatorem <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></details>
+</div></section>
+<section aria-labelledby="community-title" class="section wrap credits-section" id="community">
+<div class="community-note reveal">
+<p class="eyebrow">OD SPOŁECZNOŚCI DLA SPOŁECZNOŚCI</p>
+<h2 id="community-title">Z miłości do Vice City Stories.</h2>
+<p>reVCS to niezależny projekt fanowski, który prowadzi <strong>DasIstEin20</strong>. Agenci programujący AI i asystent AI w przeglądarce wspierają badania, implementację, narzędzia i testy, korzystając z narzędzi, wiedzy i opinii społeczności.</p>
+<p>Nic z tego nie powstałoby bez twórców Vice City Stories ani wieloletniej pracy społeczności, cierpliwej inżynierii wstecznej i swobodnego dzielenia się wiedzą. Z głęboką wdzięcznością dla:</p>
+<ul class="community-credits">
+<li><strong><a href="https://www.rockstargames.com/games/vicecitystories">Rockstar Games, Rockstar Leeds i Rockstar North</a></strong><span>Za stworzenie Grand Theft Auto: Vice City Stories — gry, którą kochamy i która zainspirowała ten projekt.</span></li>
+<li><strong>Zespoły i współtwórcy re3 / reVC</strong><span>Za odtworzone podstawy GTA, dzięki którym ta praca była możliwa.</span></li>
+<li><strong>aap oraz <a href="https://github.com/aap/librw">librw</a> / <a href="https://github.com/aap/librwgta">librwgta / StoriesConv</a> — współtwórcy</strong><span>Za renderowanie, poznanie formatów Stories i konwersję oryginalnych danych gry.</span></li>
+<li><strong> <a href="https://github.com/gta-reversed/gta-reversed">GTA SA Reversed</a> — współtwórcy</strong><span>Za odtworzone systemy San Andreas i udostępnione badania silnika.</span></li>
+<li><strong>jessicanataliagta oraz <a href="https://github.com/jessicanataliagta/PSPRecomp">PSPRecomp</a> — współtwórcy</strong><span>Za statyczną rekompilację PSP oraz badania i materiały referencyjne VCS.</span></li>
+<li><strong>BlackLineInteractive oraz <a href="https://github.com/BlackLineInteractive/SHO-GTA-VCS-PS2Recomp">SHO-GTA-VCS-PS2Recomp</a> — współtwórcy</strong><span>Za badania nad rekompilacją PS2 i wspólny projekt referencyjny Silent Hill Origins / GTA VCS.</span></li>
+<li><strong>gothamor oraz <a href="https://github.com/gothamor/gta-vcs-recomp">GTA VCS Recomp</a> — współtwórcy</strong><span>Za rekompilację VCS na PS2 i cenny punkt odniesienia dla zachowania oryginalnej gry.</span></li>
+<li><strong><a href="https://github.com/Ogstra/reVC">Ogstra</a></strong><span>Za wspólne prace nad fizyką i czasem niezależnym od liczby klatek.</span></li>
+<li><strong> <a href="https://github.com/bulletphysics/bullet3">Bullet Physics</a> — współtwórcy</strong><span>Za bibliotekę fizyki używaną w tej wersji.</span></li>
+<li><strong> <a href="https://github.com/sannybuilder/library">Sanny Builder</a> — społeczność</strong><span>Za udostępnioną dokumentację skryptów i badania.</span></li>
+<li><strong> <a href="https://github.com/PCSX2/pcsx2">PCSX2</a> — współtwórcy</strong><span>Za badania PS2 i narzędzia tekstur wspierające całą społeczność.</span></li>
+<li><strong> <a href="https://github.com/kcat/openal-soft">OpenAL Soft</a> i <a href="https://github.com/meta/zstd">Zstandard</a> — współtwórcy</strong><span>Za biblioteki dźwięku i kompresji wykorzystywane w projekcie.</span></li>
+<li><strong>Modderzy, badacze inżynierii wstecznej, twórcy paczek tekstur, testerzy i gracze</strong><span>Za dzielenie się odkryciami, zgłaszanie błędów i podtrzymywanie życia Vice City Stories.</span></li>
+</ul>
+<blockquote><p>„Do społeczności modderskiej i badaczy inżynierii wstecznej GTA: bez Waszej ciężkiej pracy, tworzonych narzędzi i dzielenia się wiedzą reVCS nie byłoby możliwe. Dziękuję Wam z całego serca. <span aria-label="miłość">❤️</span>”</p><footer>DasIstEin20</footer></blockquote>
+</div>
+</section>
+<dialog aria-labelledby="player-title" class="video-dialog">
+<div class="video-dialog-heading"><h2 id="player-title">Odtwarzacz filmów reVCS</h2><button class="player-close" type="button">Zamknij film <span aria-hidden="true">×</span></button></div>
+<div class="video-player"></div>
+<a class="text-link player-fallback" href="https://www.youtube.com/watch?v=7A0bkP0os_w" rel="noopener" target="_blank">Obejrzyj na YouTube <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a>
+</dialog>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-top"><a class="wordmark" href="#top"><img alt="reVCS - Vice City Stories" height="682" src="../assets/logo.webp" width="1230"></a><p>Stworzone przez fanów.<br>Na kolejną rundę po mieście.</p><button hidden class="text-link" id="replay-intro" type="button">▷ Odtwórz intro</button><a class="text-link" href="https://github.com/DasIstEin20/reVCS_Installer">GitHub <svg aria-hidden="true" class="icon i-exit" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></a><a class="text-link" href="#community">Podziękowania</a><a aria-label="Wróć na górę" class="to-top" href="#top"><svg aria-hidden="true" class="icon i-up" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"></path></svg></a></div><div class="footer-bottom"><p>NIEOFICJALNY PROJEKT FANOWSKI. Grand Theft Auto, Vice City Stories i oryginalne ilustracje z gry należą do Rockstar Games i Take-Two Interactive. Projekt nie jest z nimi powiązany, sponsorowany ani przez nie zatwierdzony.</p><span>VICE CITY NA TWOIM PC.</span></div></div></footer>
 </body>
 </html>

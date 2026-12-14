@@ -1,12 +1,44 @@
 {
-  "version": "1.35.18",
-  "package_tag": "v1.35.18",
-  "full_installer_bytes": 577463607,
+  "version": "1.35.20",
+  "package_tag": "v1.35.20",
+  "full_installer_bytes": 595904312,
   "components": 13,
-  "game_version": "0.55 Alpha Update 9.4",
-  "game_update_tag": "v0.55-update9.4",
-  "converter_base_game_version": "0.55 Alpha Update 9.3",
-  "full_installer_file": "reVCS-9.3-Manager-1.35.18-Offline-Full.zip",
-  "offline_update_file": "reVCS-Manager-1.35.18-Update.zip",
-  "required_game_update_chain": []
+  "game_version": "0.55 Alpha Update 9.45",
+  "game_update_tag": "v0.55-update9.45",
+  "converter_base_game_version": "0.55 Alpha Update 9.45",
+  "full_installer_file": "reVCS-9.45-Full-Offline.zip",
+  "offline_update_file": "reVCS-Manager-1.35.20-Update.zip",
+  "required_game_update_chain": [],
+  "lightweight_installer_file": "reVCS-9.45-Lightweight.zip",
+  "game_update_file": "reVCS-Update-9.45.zip",
+  "game_update_from": "0.55 Alpha Update 9.4",
+  "cumulative_update_file": "reVCS-Update-9.45-Cumulative.zip",
+  "notes_language": "en",
+  "downloads": {
+    "reVCS-9.45-Lightweight.zip": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Lightweight.zip",
+      "bytes": 13229942,
+      "sha256": "d8dabbfb65b4813d365e874125e2c2ff6465f289db290f2a911ec1f66450bf0e"
+    },
+    "reVCS-9.45-Full-Offline.zip": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Full-Offline.zip",
+      "bytes": 595904312,
+      "sha256": "02a8758a98c9f50945421ca09325ce8953d923764aec39a47dd73f0d49af0908"
+    },
+    "reVCS-Update-9.45.zip": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45.zip",
+      "bytes": 95655360,
+      "sha256": "154b8f8b651a61e762f75896e319f37be983ac7ceaaed6eead2a1963b36e9169"
+    },
+    "reVCS-Update-9.45-Cumulative.zip": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45-Cumulative.zip",
+      "bytes": 352790434,
+      "sha256": "1927da7b4641d035aed5dd00621d292009e140837499351c6aa46b2aa7097b2c"
+    },
+    "reVCS-Manager-1.35.20-Update.zip": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-Manager-1.35.20-Update.zip",
+      "bytes": 13224904,
+      "sha256": "1c92e3623401b223bc985ae13603fba498e4975991de97feaedf6f0d3fc903ee"
+    }
+  }
 }

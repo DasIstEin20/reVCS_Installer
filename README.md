@@ -2,21 +2,21 @@
 
 <img src="site/assets/revcs-logo.png" alt="reVCS - Vice City Stories" width="420">
 
-Install **reVCS Alpha 0.55 Update 9.3** using your own Vice City Stories PS2 ISO or extracted disc folder.
+Install **reVCS 0.55 Alpha Update 9.45** using your own Vice City Stories PS2 ISO or extracted disc folder.
 
-[Full offline installer](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-9.3-Manager-1.35.18-Offline-Full.zip) · [Manager update](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.18/reVCS-Manager-1.35.18-Update.zip) · [Game update](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip) · [Website](https://dasistein20.github.io/reVCS_Installer/)
+[Lightweight installer](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Lightweight.zip) · [Full offline installer](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-9.45-Full-Offline.zip) · [Website](https://dasistein20.github.io/reVCS_Installer/)
 
-**Manager 1.35.18** — [Release notes](releases/CHANGELOG-1.35.18.md)
+For a **new installation**, extract an entire kit into a writable folder and keep the Tools folder beside `reVCS Manager.exe`. Select your PS2 source and an empty destination in the wizard. Both kits install 9.45. Lightweight downloads missing components. Full Offline includes the converter and game update.
 
-**Update 9.4** — [Download](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip) · [Release notes](releases/CHANGELOG-9.4.md) · [Checksums](releases/SHA256SUMS-9.4.txt)
+For an **existing installation**, use Check Manager Updates and Check Game Updates, or select the appropriate ZIP in Local Update. Keep your original source available for older conversion steps.
 
-In Manager 1.35.18, select **Check Game Updates**. Installations already on 9.3 receive the small 9.4 ZIP. Older supported versions receive the [cumulative ZIP](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip), which applies 9.3 before 9.4. Both options are also available through **Choose local ZIP update**. The full offline installer still installs 9.3.
+| Installed version | Download | Notes |
+| --- | --- | --- |
+| Game 9.4 | [Update to 9.45](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45.zip) | [Game changelog](releases/CHANGELOG-9.45.md) |
+| Supported game versions from 8 through 9.3 | [Cumulative update to 9.45](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45-Cumulative.zip) | [Cumulative checksum](releases/SHA256SUMS-9.45-Cumulative.txt) |
+| Manager only | [Manager 1.35.20](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.20/reVCS-Manager-1.35.20-Update.zip) | [Manager changelog](releases/CHANGELOG-1.35.20.md) |
 
-**Update 9.3** — [Release notes](releases/CHANGELOG-9.3.md)
-
-For a **fresh installation**, extract the full offline ZIP to a writable folder. Keep the included BINs and game update ZIP beside `reVCS Manager.exe`. Open the Install Wizard, select your PS2 source and choose an empty game folder. The kit installs 9.3 without separate patch downloads.
-
-For an **existing installation**, use Check Manager Updates or apply the Manager ZIP in Local Update first. Then use Check Game Updates or open the cumulative game ZIP in Manager 1.35.18. Have your PS2 source available if newly installed assets need conversion.
+Previous releases include [9.4](releases/CHANGELOG-9.4.md), [9.3](releases/CHANGELOG-9.3.md) and [Manager 1.35.18](releases/CHANGELOG-1.35.18.md).
 
 The installer requires Windows 10 or 11, 64-bit. The game includes Windows x86 and x64 builds for Direct3D 9 and 11. To play on Linux x64, convert the game with Manager on Windows and use `START_LINUX.sh` from the resulting game folder.
 
@@ -24,6 +24,6 @@ Saves Manager now imports supported PS2 raw, PSU, CBS, MAX, NPO, PSV and ZIP sav
 
 Texture Packs accepts original ZIP/7z/RAR archives. Local crash reports are enabled by default; debug logging is independent. Reports are not uploaded automatically.
 
-[Installation guide](releases/INSTALLATION-9.3.txt) · [Manager checksums](releases/SHA256SUMS-1.35.18.txt) · [Game update checksums](releases/SHA256SUMS-9.3.txt) · [Report an issue](https://github.com/DasIstEin20/reVCS_Installer/issues)
+[Installation guide](releases/INSTALLATION-9.45.txt) · [Manager checksums](releases/SHA256SUMS-1.35.20.txt) · [Game update checksums](releases/SHA256SUMS-9.45.txt) · [Report an issue](https://github.com/DasIstEin20/reVCS_Installer/issues)
 
 No PS2 disc image, complete original game resources or third-party replacement pack is included. reVCS is an alpha fan project, free and unaffiliated with Rockstar Games or Take-Two Interactive. See [NOTICE.md](NOTICE.md).

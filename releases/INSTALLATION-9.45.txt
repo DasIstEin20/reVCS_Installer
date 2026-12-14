@@ -1,0 +1,21 @@
+reVCS Manager 1.35.20 and game Update 9.45
+
+New installation
+
+Choose one ZIP and extract the entire archive into a writable folder.
+Keep the Tools directory and its signature files next to reVCS Manager.exe.
+
+- reVCS-9.45-Lightweight.zip downloads missing installation components when you start the wizard.
+- reVCS-9.45-Full-Offline.zip includes the converter and cumulative game package. Leave its BIN files beside Manager.
+
+Open reVCS Manager.exe, choose Install and supply your own Vice City Stories PS2 ISO or intact extracted disc folder. Choose an empty game folder. Setup converts the source locally and applies Update 9.45 before finishing. If your system drive has limited space, choose a working folder on another drive under Advanced.
+
+Existing installation
+
+Back up your saves. Update Manager first when prompted. Select Check Game Updates or choose a local update ZIP in Manager.
+
+- From 9.4, use reVCS-Update-9.45.zip.
+- From the supported Update 8 through 9.3 versions, use reVCS-Update-9.45-Cumulative.zip. Keep your original PS2 source available for older conversion steps.
+- To update just the application, use reVCS-Manager-1.35.20-Update.zip. The Manager-only ZIP does not update the game.
+
+The release download pages provide SHA-256 files. Keep the installation kits intact. A raw Manager executable is meant for the built-in updater and needs the matching signed catalog for a new installation.

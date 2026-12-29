@@ -7,8 +7,12 @@
 | Download | Size | What it includes |
 | --- | ---: | --- |
 | [Lightweight](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-0.65-Alpha-Manager-1.36.1-Lightweight.zip) | 12.87 MB | Manager downloads the components you need from GitHub. |
-| [Full Offline](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-0.65-Alpha-Manager-1.36.1-Full-Offline.zip) | 704.46 MB | Manager, all 13 components and the cumulative update for offline use. |
-| [Cumulative Update](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip) | 703.55 MB | Manager and an offline upgrade for existing installations from Update 8.8 onwards. This kit omits both full conversion tools. |
+| [Full Offline](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-0.65-Alpha-Manager-1.36.1-Full-Offline.zip) | 704.98 MB | Manager, all 13 components and the cumulative update for offline use. |
+| [Cumulative Update](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip) | 703.55 MB | Manager and an offline upgrade for existing installations from Update 8.8 onwards. This kit omits the full conversion tools. |
+
+**PS2 marker conversion fix**
+
+If installation stopped with `The PS2 marker conversion tool is missing`, close Manager. Download [tools 1.36.1.5](https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-tools-1.36.1.5.bin) and place the BIN beside `reVCS Manager.exe`. Reopen Manager and retry with your PS2 source and an empty destination. Lightweight now downloads the fixed component. The current Full Offline ZIP includes it. You can keep your saves and cached downloads.
 
 ## Updating an existing installation
 
@@ -21,7 +25,7 @@ Choose **Play** in Windows and wait for the main menu before removing any recove
 Use Lightweight or Full Offline. Extract the whole ZIP, open **reVCS Manager.exe** and select your own Vice City Stories PS2 ISO or extracted disc folder. Choose an empty destination. Source files are read locally.
 
 **Known issue with full conversion**  
-Malwarebytes has reported `Malware.Heuristic.2062` for `reVcsPs2SectorWriter.exe` and `reVcsStoriesConv.exe`. Our review found no signs of malicious behavior. The detection is unresolved and can interrupt installation or a complete rebuild. The final clean installation has not been verified end to end. If either tool is blocked, stop and keep protection enabled. Report the detection name and file hash to the project. Existing players can use the separate Cumulative Update ZIP above.
+Malwarebytes has reported `Malware.Heuristic.2062` for `reVcsPs2SectorWriter.exe` and `reVcsStoriesConv.exe`. Our review found no signs of malicious behavior. The detection is unresolved and can interrupt installation or a complete rebuild. A clean installation from a US PS2 ISO completed with tools 1.36.1.5. If either tool is blocked, stop and keep protection enabled. Report the detection name and file hash to the project. Existing players can use the separate Cumulative Update ZIP above.
 
 ## Platforms and resources
 

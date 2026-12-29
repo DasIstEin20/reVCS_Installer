@@ -1,7 +1,7 @@
 {
   "version": "1.36.1",
   "package_tag": "v1.36.1",
-  "full_installer_bytes": 704460577,
+  "full_installer_bytes": 704982193,
   "components": 13,
   "game_version": "0.65 Alpha",
   "game_update_tag": "v0.65-alpha",
@@ -22,8 +22,8 @@
     },
     "reVCS-0.65-Alpha-Manager-1.36.1-Full-Offline.zip": {
       "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-0.65-Alpha-Manager-1.36.1-Full-Offline.zip",
-      "bytes": 704460577,
-      "sha256": "dd3e3e0e69cbf0e364231e680f1a6dd82a089403ed4f49d46351ae8e17fb26fb"
+      "bytes": 704982193,
+      "sha256": "443f119e042d9188576d6f3b39e0e2da5080ae448be4c2c1e5f4b6d11526ce2b"
     },
     "reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip": {
       "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip",

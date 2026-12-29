@@ -47,7 +47,7 @@
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-Install-Update065.bin" />
         <replace package="core" to="1.36.1" />
         <replace package="runtime" to="1.36.1.1" />
-        <replace package="tools" to="1.36.1.2" />
+        <replace package="tools" to="1.36.1.5" />
       </update>
     </updates>
   </game>

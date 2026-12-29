@@ -35,8 +35,8 @@
       <package id="textures" version="1.36.0" file="reVCS-textures-1.36.0.bin" bytes="10148400" sha256="60ea77ce680c985420ad150582705207e491ed9f8a60eb6501ec93f0aad173b5">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-textures-1.36.0.bin" />
       </package>
-      <package id="tools" version="1.36.1.4" file="reVCS-tools-1.36.1.4.bin" bytes="24740488" sha256="cb1f4bb8ba82a0a96050b2e983af6e5c9687e4df975847cae9bf77c8e3428fd0">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-tools-1.36.1.4.bin" />
+      <package id="tools" version="1.36.1.5" file="reVCS-tools-1.36.1.5.bin" bytes="25262104" sha256="5e3a8ddff5541140c3cc29abb010eb0760271ad7844c86fa99585fc643eb9b21">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-tools-1.36.1.5.bin" />
       </package>
       <package id="vehicles" version="1.36.0" file="reVCS-vehicles-1.36.0.bin" bytes="21848" sha256="da2e6f78fe34434fdf5e30cf1d636d22e854e9a7147dafa3061c2cf23a0fac92">
         <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-vehicles-1.36.0.bin" />

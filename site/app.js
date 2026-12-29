@@ -41,19 +41,84 @@
     if (!scheduled) { scheduled = true; requestAnimationFrame(highlight); }
   }, {passive:true});
   highlight();
-  // Images only change on user input.
-  const sceneButtons = all('.scene'), feature = one('.feature'), controls = one('.scene-controls');
-  let active = 0;
-  function choose(index) {
-    active = (index + sceneButtons.length) % sceneButtons.length;
-    const selected = sceneButtons[active];
-    feature.src = selected.dataset.src;
-    feature.alt = selected.getAttribute('aria-label');
-    one('.pos strong').textContent = pad(active+1);
-    one('.sr-only', controls).textContent = selected.getAttribute('aria-label');
-    sceneButtons.forEach(b => b.setAttribute('aria-pressed',String(b === selected)));
+  const hero = one('.hero'), controls = one('.scene-controls');
+  const sceneButtons = all('.scene', controls), rotation = one('.rotation', controls);
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const delay = 10000;
+  let feature = one('.feature', hero), active = 0, choice = 0, request = 0, timer;
+  let enabled = !reduceMotion.matches && !navigator.connection?.saveData;
+  let inView = !('IntersectionObserver' in window);
+  function canRotate() {
+    return enabled && inView && !document.hidden && !one('dialog[open]');
   }
-  sceneButtons.forEach((b,i) => b.addEventListener('click',()=>choose(i)));
+  function schedule() {
+    clearTimeout(timer);
+    if (canRotate()) timer = setTimeout(() => choose(active + 1, true), delay);
+  }
+  function setRotation(play) {
+    enabled = play;
+    rotation.dataset.playing = String(enabled);
+    const label = enabled ? rotation.dataset.pause : rotation.dataset.play;
+    rotation.setAttribute('aria-label', label);
+    rotation.title = label;
+    schedule();
+  }
+  function choose(index, automatic = false) {
+    clearTimeout(timer);
+    const id = ++request;
+    choice = (index + sceneButtons.length) % sceneButtons.length;
+    if (choice === active) return schedule();
+    const selected = sceneButtons[choice];
+    const next = new Image(feature.width, feature.height);
+    next.className = 'feature';
+    next.width = 1600;
+    next.height = 900;
+    next.alt = selected.getAttribute('aria-label');
+    next.onerror = () => {
+      if (id !== request) return;
+      choice = active;
+      schedule();
+    };
+    next.onload = () => {
+      if (id !== request) return;
+      if (automatic && !canRotate()) {
+        choice = active;
+        return schedule();
+      }
+      active = choice;
+      const previous = feature;
+      previous.alt = '';
+      previous.classList.add('outgoing');
+      previous.after(next);
+      feature = next;
+      if (reduceMotion.matches || !next.animate) previous.remove();
+      else {
+        const fade = next.animate([{opacity: 0}, {opacity: 1}], {duration: 550, easing: 'ease-out'});
+        fade.onfinish = fade.oncancel = () => previous.remove();
+      }
+      one('.pos strong', controls).textContent = pad(active + 1);
+      if (!automatic) one('.sr-only', controls).textContent = next.alt;
+      sceneButtons.forEach(b => b.setAttribute('aria-pressed', String(b === selected)));
+      schedule();
+    };
+    next.src = selected.dataset.src;
+  }
+  sceneButtons.forEach((b, i) => b.addEventListener('click', () => choose(i)));
+  rotation.addEventListener('click', () => setRotation(!enabled));
+  reduceMotion.addEventListener('change', e => { if (e.matches) setRotation(false); });
+  document.addEventListener('visibilitychange', schedule);
+  window.addEventListener('pageshow', schedule);
+  window.addEventListener('pagehide', () => clearTimeout(timer));
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      schedule();
+    }).observe(hero);
+  }
+  const dialogs = new MutationObserver(schedule);
+  all('dialog').forEach(el => dialogs.observe(el, {attributes: true, attributeFilter: ['open']}));
+  setRotation(enabled);
+
   function browse(el,select,current) {
     one('.prev',el).addEventListener('click',()=>select(current()-1));
     one('.next',el).addEventListener('click',()=>select(current()+1));
@@ -75,8 +140,8 @@
       point = null;
     }, {passive:true});
   }
-  browse(controls,choose,()=>active);
-  swipe(one('.hero'),choose,()=>active);
+  browse(controls,choose,()=>choice);
+  swipe(hero,choose,()=>choice);
   controls.hidden = false;
   const toggle = one('.all'), photos = all('.photo'), viewer = one('#viewer');
   function showAll(open) {

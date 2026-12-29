@@ -463,3 +463,35 @@ html:has(#intro[open]){overflow:hidden}
  .footer-top .text-link{justify-content:flex-start;text-align:left}
  .footer-top .to-top{justify-self:end}
 }
+
+/* Keep the existing thumbnail strip and arrow controls. */
+.rotation .resume-icon,.rotation[data-playing=false] .pause-icon{display:none}
+.rotation[data-playing=false] .resume-icon{display:block}
+.rotation .icon{width:18px;height:18px}
+.rotation[data-playing=false]{border-color:var(--cyan);color:var(--cyan)}
+.scene-controls .film-steps{gap:10px}
+.scene-controls .pos{gap:7px}
+.scene-controls .pos i{width:16px}
+.scene-controls .rotation{margin-left:3px}
+.hero .outgoing{pointer-events:none}
+@media(min-width:971px) and (max-width:1180px){
+  .scene-controls{flex-direction:column;gap:14px;align-items:flex-end}
+}
+@media(max-width:680px){
+  .scene-controls{flex-wrap:wrap;row-gap:14px}
+  .scene-controls .film-steps{gap:6px}
+}
+@media(max-width:480px){
+  .scene-controls{flex-direction:column;align-items:center}
+  .scene-controls .film-steps{gap:12px}
+  .scene-controls .scene{width:clamp(72px,23vw,96px)}
+  .scene-controls .pos{display:flex}
+}
+
+.alpha-note{margin-top:30px;border-left:3px solid var(--pink);border-radius:0 12px 12px 0;background:#211829;padding:22px 26px;overflow-wrap:anywhere}
+.alpha-note p{color:var(--muted);max-width:85ch;line-height:1.55;margin:.6em 0 0}
+.alpha-note strong{color:var(--ink);font-size:20px}
+.alpha-note code{font-size:.88em;color:#ffb5d7}
+.vcs-love{margin:34px 0 20px;max-width:70ch;font-size:1.16em;line-height:1.6;color:var(--ink)}
+.vcs-love a,.alpha-note a{font-weight:600;color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.vcs-love .signature{display:block;color:var(--muted);font-size:.86em;margin-top:8px}

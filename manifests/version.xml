@@ -1,99 +1,57 @@
 <?xml version='1.0' encoding='utf-8'?>
-<reVCSFeed schema="2" channel="alpha" id="revcs-bullet-update8">
-  <game version="0.55 Alpha Update 9.48" layout="pc-v2-rvarch">
+<reVCSFeed schema="2" channel="alpha" id="revcs">
+  <game layout="pc-v2-rvarch" version="0.65 Alpha">
     <packages>
-      <package id="animations" version="1.35.13" file="reVCS-animations-1.35.13.bin" bytes="1325206" sha256="fba50ac52f2375a418abbdfc84e2b7f3287ce4c82a5d84c92aca2b008933824e">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-animations-1.35.13.bin" />
+      <package id="animations" version="1.36.0" file="reVCS-animations-1.36.0.bin" bytes="1328568" sha256="7249e3e5cd91b13e4d7d2e53154e0157e20143009ce2873730930c394eb8eb9d">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-animations-1.36.0.bin" />
       </package>
-      <package id="audio" version="1.35.13" file="reVCS-audio-1.35.13.bin" bytes="10433801" sha256="90e49b2e17ef3f03a5244b51c3eb88e07453952315a0761bbc1d7614714cef64">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-audio-1.35.13.bin" />
+      <package id="audio" version="1.36.0" file="reVCS-audio-1.36.0.bin" bytes="10435816" sha256="816b95c8f843fcf5b8f3f8b5d6dcf1558472a19024331f837e0c93a2a74eaada">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-audio-1.36.0.bin" />
       </package>
-      <package id="core" version="1.35.14" file="reVCS-core-1.35.14.bin" bytes="18878318" sha256="6da7bfcb42c734f978656cc89e9383ebbea91d5d5b8f86b43d47f6cb760b6851">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.14/reVCS-core-1.35.14.bin" />
+      <package id="core" version="1.36.1" file="reVCS-core-1.36.1.bin" bytes="17793560" sha256="04390245a73e600435f8016016e143f429788d13e7d4f8dc8f7787d97e8d7a7c">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-core-1.36.1.bin" />
       </package>
-      <package id="interiors" version="1.35.13" file="reVCS-interiors-1.35.13.bin" bytes="55004" sha256="44d39531dffb2ee85da902d57b8404013bdedf1342f3a4e0ec398394950194aa">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-interiors-1.35.13.bin" />
+      <package id="interiors" version="1.36.0" file="reVCS-interiors-1.36.0.bin" bytes="56080" sha256="2063b4b9904bc79aa213076436dbf8e33fc2f90f955fa76ebc9e3be209aeabb5">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-interiors-1.36.0.bin" />
       </package>
-      <package id="maps" version="1.35.13" file="reVCS-maps-1.35.13.bin" bytes="12576834" sha256="413bb71ce5cb932ecb8735ceabd27b8edea959dfb98501542788864e5fccb6a2">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-maps-1.35.13.bin" />
+      <package id="maps" version="1.36.0" file="reVCS-maps-1.36.0.bin" bytes="12580416" sha256="a9580b9a358db1b245b86432039cee85bfec470305e56ec55682f6cdef902904">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-maps-1.36.0.bin" />
       </package>
-      <package id="misc" version="1.35.13" file="reVCS-misc-1.35.13.bin" bytes="13884413" sha256="45a8d3d8f6b46c6af0d94ed03cad86ff3d8551cef005014fc35412716d7388fe">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-misc-1.35.13.bin" />
+      <package id="misc" version="1.36.0" file="reVCS-misc-1.36.0.bin" bytes="13888704" sha256="9d8eed06ef903a1a30bbfe20950d5374332e8a34086ec00074e048b30804d49d">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-misc-1.36.0.bin" />
       </package>
-      <package id="models" version="1.35.13" file="reVCS-models-1.35.13.bin" bytes="2041308" sha256="e5b6ff8fc527af1fdcab89f29e16563e7d777d632d446deed5477374e231b45d">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-models-1.35.13.bin" />
+      <package id="models" version="1.36.0" file="reVCS-models-1.36.0.bin" bytes="2048680" sha256="cab470f92b4dbbdcb7d8d5c38a0032a40913749cd4e29f3f7dc06968e22d9f3d">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-models-1.36.0.bin" />
       </package>
-      <package id="pickups" version="1.35.13" file="reVCS-pickups-1.35.13.bin" bytes="5488" sha256="2e6e2946058db4ff76aab89eba304b69c835d2d322e327e2f1473df65c232190">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-pickups-1.35.13.bin" />
+      <package id="pickups" version="1.36.0" file="reVCS-pickups-1.36.0.bin" bytes="7112" sha256="b396b9f9b47a9f5f618ffd7c105ec99bb2e08f887df57a6ff0b13fc97b6d40ad">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-pickups-1.36.0.bin" />
       </package>
-      <package id="project" version="1.35.13" file="reVCS-project-1.35.13.bin" bytes="93457158" sha256="e798f554cd6974f3ef26b2e86b91e42eabd10697b9d8e9b5f58c7862e59216d3">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-project-1.35.13.bin" />
+      <package id="project" version="1.36.0" file="reVCS-project-1.36.0.bin" bytes="87703152" sha256="f496f76a27f5de853c1935d5e56700cc598dea3c46f136cfb536d909265d21e8">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-project-1.36.0.bin" />
       </package>
-      <package id="runtime" version="1.35.13" file="reVCS-runtime-1.35.13.bin" bytes="53394246" sha256="d8668b2e71630aef7c3a26f6e59cf14c727e6e186b1d21dab3e771d4e1315096">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-runtime-1.35.13.bin" />
+      <package id="runtime" version="1.36.1.1" file="reVCS-runtime-1.36.1.1.bin" bytes="59269736" sha256="c97d0ab58046b9a283d012f706662d068453278335cbdd9454cb7f1fcf3d5832">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-runtime-1.36.1.1.bin" />
       </package>
-      <package id="textures" version="1.35.13" file="reVCS-textures-1.35.13.bin" bytes="10147362" sha256="45f1b1eb5f76479139e69757acff75a1f5885999032fc29077e00744927a3596">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-textures-1.35.13.bin" />
+      <package id="textures" version="1.36.0" file="reVCS-textures-1.36.0.bin" bytes="10148400" sha256="60ea77ce680c985420ad150582705207e491ed9f8a60eb6501ec93f0aad173b5">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-textures-1.36.0.bin" />
       </package>
-      <package id="tools" version="1.35.21" file="reVCS-tools-1.35.21.bin" bytes="24572357" sha256="b06bafdf91abaea84e5bb8e860eb2778a3475194e18b6390d8957f3d87fdd5bd">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.21/reVCS-tools-1.35.21.bin" />
+      <package id="tools" version="1.36.1.4" file="reVCS-tools-1.36.1.4.bin" bytes="24740488" sha256="cb1f4bb8ba82a0a96050b2e983af6e5c9687e4df975847cae9bf77c8e3428fd0">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-tools-1.36.1.4.bin" />
       </package>
-      <package id="vehicles" version="1.35.13" file="reVCS-vehicles-1.35.13.bin" bytes="5127" sha256="28762f393bd1b8bcb289ed90bb19e91d50b8410b7c25ca76cdb541184f16597f">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.13-r2/reVCS-vehicles-1.35.13.bin" />
+      <package id="vehicles" version="1.36.0" file="reVCS-vehicles-1.36.0.bin" bytes="21848" sha256="da2e6f78fe34434fdf5e30cf1d636d22e854e9a7147dafa3061c2cf23a0fac92">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-vehicles-1.36.0.bin" />
       </package>
     </packages>
     <updates>
-      <update id="Update8.11" version="8.11.0" file="reVCS-Update-8.11-Full.zip" bytes="74781975" sha256="bf1a0b8aeb0a7b7a964743a0894b93131de6c4c6c02e154cb1888080efc96112" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update8.11/CHANGELOG_UPDATE_8_11_EN.txt" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10" to="0.55 Alpha Update 8.11">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update8.11/reVCS-Update-8.11-Full.zip" />
-        <replace package="core" to="1.35.14" />
-        <replace package="tools" to="1.35.14" />
-      </update>
-      <update id="Update9" version="9.0.0" file="reVCS-Update-9-Full.zip" bytes="24823009" sha256="a2411487bfd704923a915bee042b548e638e44a540c1164b564cb892336e0ceb" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9/CHANGELOG_UPDATE_9_EN.txt" from="0.55 Alpha Update 8.11" to="0.55 Alpha Update 9">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9/reVCS-Update-9-Full.zip" />
-        <requires-update id="Update8.11" />
-      </update>
-      <update id="Update9.1" version="9.1.0" file="reVCS-Update-9.1-Full.zip" bytes="64282228" sha256="57f4f4436d2bc796ab9311fc7ec254220ca2f7c1a286e9d69b511aa9c9878b46" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.1/CHANGELOG_UPDATE.txt" from="0.55 Alpha Update 9" to="0.55 Alpha Update 9.1">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.1/reVCS-Update-9.1-Full.zip" />
-        <requires-update id="Update9" />
-      </update>
-      <update id="Update9.2" version="9.2.0" file="reVCS-Update-9.2.zip" bytes="22454739" sha256="2d377176d77cf7e4186f862db73f50be490dc632105609396a052baca9d70e2d" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2/CHANGELOG_UPDATE_9_2_EN.txt" from="0.55 Alpha Update 9.1" to="0.55 Alpha Update 9.2">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2/reVCS-Update-9.2.zip" />
-        <requires-update id="Update9.1" />
-      </update>
-      <update id="Update9.2.1" version="9.2.1" file="reVCS-Update-9.2.1.zip" bytes="9265373" sha256="298df62d63b8a307c53b8d3de97df5be87c582e53ed5cc0a27d86cd3bf3a7766" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2.1/CHANGELOG_UPDATE_9_2_1_EN.txt" from="0.55 Alpha Update 9.2" to="0.55 Alpha Update 9.2.1">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.2.1/reVCS-Update-9.2.1.zip" />
-        <requires-update id="Update9.2" />
-      </update>
-      <update id="Update9.3" version="9.3.0" file="reVCS-Update-9.3.zip" to="0.55 Alpha Update 9.3" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/CHANGELOG-9.3.md" bytes="224919865" sha256="f3c29b72bce9baeef88a9a25cc6f9866da7d15b3ac7a1935bd519b2d2442da47" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.3/reVCS-Update-9.3.zip" />
-        <replace package="tools" to="1.35.18" />
-      </update>
-      <update id="Update9.4" version="9.4.0" file="reVCS-Update-9.4.zip" from="0.55 Alpha Update 9.3" to="0.55 Alpha Update 9.4" bytes="32226360" sha256="64f9d53dbbda02be21098672fccb956f7e42ee6fc1e9e89c89c204f9bb446c45" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/CHANGELOG-9.4.md">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4.zip" />
-      </update>
-      <update id="Update9.4Cumulative" version="9.4.0" file="reVCS-Update-9.4-Cumulative.zip" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1" to="0.55 Alpha Update 9.4" bytes="257141468" sha256="4513aeed6585e19d71d9c0ab780d488a92a6557fe03a21272dba89a433a78cf3" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/CHANGELOG-9.4.md">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.4/reVCS-Update-9.4-Cumulative.zip" />
-        <replace package="tools" to="1.35.18" />
-      </update>
-      <update id="Update9.45" version="9.45.0" from="0.55 Alpha Update 9.4" to="0.55 Alpha Update 9.45" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/CHANGELOG-9.45.md" file="reVCS-Update-9.45.zip" bytes="95655360" sha256="154b8f8b651a61e762f75896e319f37be983ac7ceaaed6eead2a1963b36e9169">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45.zip" />
-        <replace package="tools" to="1.35.20" />
-      </update>
-      <update id="Update9.45Cumulative" version="9.45.0" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1;0.55 Alpha Update 9.3" to="0.55 Alpha Update 9.45" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/CHANGELOG-9.45.md" file="reVCS-Update-9.45-Cumulative.zip" bytes="352790434" sha256="1927da7b4641d035aed5dd00621d292009e140837499351c6aa46b2aa7097b2c">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.45/reVCS-Update-9.45-Cumulative.zip" />
-        <replace package="tools" to="1.35.20" />
-      </update>
-      <update id="Update9.48" version="9.48.0" from="0.55 Alpha Update 9.45" to="0.55 Alpha Update 9.48" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.48/CHANGELOG-9.48.md" file="reVCS-Update-9.48.zip" bytes="99665578" sha256="6493faae057d5e2687e4daaaa95c7c251e21ed5581e468cf037a6c91f2d15659">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.48/reVCS-Update-9.48.zip" />
-        <replace package="tools" to="1.35.21" />
-      </update>
-      <update id="Update9.48Cumulative" version="9.48.0" from="0.55 Alpha Update 8;0.55 Alpha Update 8.0;0.55 Alpha Update 8.1;0.55 Alpha Update 8.2;0.55 Alpha Update 8.3;0.55 Alpha Update 8.4;0.55 Alpha Update 8.5;0.55 Alpha Update 8.6;0.55 Alpha Update 8.7;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1;0.55 Alpha Update 9.3;0.55 Alpha Update 9.4" to="0.55 Alpha Update 9.48" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.48/CHANGELOG-9.48.md" file="reVCS-Update-9.48-Cumulative.zip" bytes="437486368" sha256="e955b63eee9fe2295738b121d293be03d3dc4a12778d8b69246e67b52858947d">
-        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.55-update9.48/reVCS-Update-9.48-Cumulative.zip" />
-        <replace package="tools" to="1.35.21" />
+      <update id="Update065" version="0.65.0.0" to="0.65 Alpha" from="0.55 Alpha Update 9.48;0.65 Alpha Pre-Release;0.55 Alpha Update 8.2;0.55 Alpha Update 8.8;0.55 Alpha Update 8.9;0.55 Alpha Update 8.10;0.55 Alpha Update 8.11;0.55 Alpha Update 9;0.55 Alpha Update 9.1;0.55 Alpha Update 9.2;0.55 Alpha Update 9.2.1;0.55 Alpha Update 9.3;0.55 Alpha Update 9.4;0.55 Alpha Update 9.45" file="reVCS-Install-Update065.bin" bytes="451558424" sha256="c2aa6170b64dfd0a3df51c36d5d89d51be64e73e3dda8caf570f8aa5ac928747" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/CHANGELOG-0.65.md">
+        <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-Install-Update065.bin" />
+        <replace package="core" to="1.36.1" />
+        <replace package="runtime" to="1.36.1.1" />
+        <replace package="tools" to="1.36.1.2" />
       </update>
     </updates>
   </game>
-  <installer version="1.35.21" file="reVCS-Manager-1.35.21.exe" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.21/CHANGELOG-1.35.21.md" bytes="15337984" sha256="c209b4fb735f78970c09a0daceb64abd858c5e932d5f27fe6fd5754ea5ac40db">
-    <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.35.21/reVCS-Manager-1.35.21.exe" />
+  <installer version="1.36.1.2" file="reVCS-Manager-1.36.1.2.exe" bytes="13946672" sha256="d00e4879f80c6742659b3747e64d89bd48ab1fe7f1afaa110731172726b5f907" changelog="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/CHANGELOG-1.36.1.md">
+    <source url="https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1/reVCS-Manager-1.36.1.2.exe" />
   </installer>
 </reVCSFeed>

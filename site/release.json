@@ -1,18 +1,18 @@
 {
-  "version": "1.36.1",
-  "package_tag": "v1.36.1",
+  "version": "1.36.1.4",
+  "package_tag": "v1.36.1.4",
   "full_installer_bytes": 704982193,
   "components": 13,
-  "game_version": "0.65 Alpha",
-  "game_update_tag": "v0.65-alpha",
+  "game_version": "0.65 Alpha Update 2",
+  "game_update_tag": "v0.65-alpha-update-2",
   "converter_base_game_version": "0.65 Alpha",
   "full_installer_file": "reVCS-0.65-Alpha-Manager-1.36.1-Full-Offline.zip",
   "offline_update_file": "reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip",
   "required_game_update_chain": [],
   "lightweight_installer_file": "reVCS-0.65-Alpha-Manager-1.36.1-Lightweight.zip",
-  "game_update_file": "reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip",
+  "game_update_file": "reVCS-Install-Update065.2.bin",
   "game_update_from": "0.55 Alpha Update 8.8",
-  "cumulative_update_file": "reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip",
+  "cumulative_update_file": "reVCS-Install-Update065.2.bin",
   "notes_language": "en",
   "downloads": {
     "reVCS-0.65-Alpha-Manager-1.36.1-Lightweight.zip": {
@@ -29,6 +29,27 @@
       "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha/reVCS-0.65-Alpha-Manager-1.36.1-Cumulative-Update.zip",
       "bytes": 703554596,
       "sha256": "f21c526917e71d19c4ef38a4403be11bb11c2b8a98a6161afa3162848a2b36b3"
+    },
+    "reVCS-Install-Update065.2.bin": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v0.65-alpha-update-2/reVCS-Install-Update065.2.bin",
+      "bytes": 477539408,
+      "sha256": "5e34da503e0255e8d62e3867e5b6a59323c3fb00d9661cb5d122a886828f6142"
+    },
+    "reVCS-Manager-1.36.1.4.exe": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1.4/reVCS-Manager-1.36.1.4.exe",
+      "bytes": 14106936,
+      "sha256": "72b405d69cd329976297f1748aaa48c81ba13cb86b7c54fe50326c443b1d2b5a"
+    },
+    "reVCS-tools-1.36.1.6.bin": {
+      "url": "https://github.com/DasIstEin20/reVCS_Installer/releases/download/v1.36.1.4/reVCS-tools-1.36.1.6.bin",
+      "bytes": 25635864,
+      "sha256": "4840c2cec6ec62786f39406622849a47a7a4769926f85d338942fa03d09bd163"
     }
-  }
+  },
+  "installer_kit_tag": "v1.36.1",
+  "offline_update_tag": "v0.65-alpha",
+  "offline_game_version": "0.65 Alpha",
+  "manager_update_file": "reVCS-Manager-1.36.1.4.exe",
+  "tools_file": "reVCS-tools-1.36.1.6.bin",
+  "tools_version": "1.36.1.6"
 }

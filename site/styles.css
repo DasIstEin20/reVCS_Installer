@@ -10,6 +10,10 @@
  background:var(--bg);color:var(--ink);font:400 17px/1.53 Barlow,Arial,sans-serif;
  font-synthesis:none;scroll-padding-top:var(--head);scroll-behavior:smooth
 }
+/* The bundled display fonts have no Cyrillic glyphs. */
+html:lang(ru){font-family:"Segoe UI",Arial,sans-serif}
+html:lang(ru) :where(main,section) h2{font-family:"Arial Narrow","Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:-.025em}
+html:lang(vi) h2{line-height:1.24}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure,blockquote{margin:0}
 ::selection{background:var(--pink);color:#110f1f}
@@ -158,7 +162,10 @@ figcaption,.source-note,.file-meta{font-size:15px;color:var(--muted);margin:14px
 .paths .cta{margin-top:10px}
 .paths .cta strong{font-size:14px;border-left:1px solid #2c103e66;padding-left:12px;white-space:nowrap}
 .file{gap:14px;font-weight:600;border-top:1px solid var(--line);padding:14px 0;line-height:1.3}
-.file small{white-space:nowrap;margin-left:auto;color:var(--muted)}
+.file small{margin-left:auto;color:var(--muted);text-align:right}
+.offline-updates{border-top:1px solid var(--line)}
+.offline-updates summary{color:var(--cyan)}
+.offline-updates .file small{white-space:nowrap}
 .file .icon{color:var(--cyan);width:18px}
 .free-notice{margin:36px 0;border-left:3px solid var(--pink);padding-left:22px}
 .free-notice p{margin:5px 0;font-size:16px}

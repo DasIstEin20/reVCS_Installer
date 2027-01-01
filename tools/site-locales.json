@@ -5,7 +5,9 @@
     "fr": "reVCS est un portage PC natif, gratuit et non officiel de GTA Vice City Stories, fondé sur reVC et librw. Installez-le avec vos fichiers PS2 via reVCS Manager.",
     "es": "reVCS es una versión nativa para PC, gratuita y no oficial, de GTA Vice City Stories, basada en reVC y librw. Instálala con tus archivos de PS2 mediante reVCS Manager.",
     "tr": "reVCS, GTA Vice City Stories'in reVC ve librw üzerine kurulu, ücretsiz ve resmî olmayan yerel PC portudur. Kendi PS2 oyun dosyalarınızı kullanarak reVCS Manager ile kurun.",
-    "pt-BR": "reVCS é uma versão nativa, gratuita e não oficial de GTA Vice City Stories para PC, baseada em reVC e librw. Instale o jogo com o reVCS Manager usando os arquivos da sua cópia para PS2."
+    "pt-BR": "reVCS é uma versão nativa, gratuita e não oficial de GTA Vice City Stories para PC, baseada em reVC e librw. Instale o jogo com o reVCS Manager usando os arquivos da sua cópia para PS2.",
+    "ru": "reVCS — бесплатный неофициальный порт GTA Vice City Stories для ПК на базе reVC и librw. Для установки через reVCS Manager понадобятся файлы вашей копии игры для PS2.",
+    "vi": "reVCS là bản chuyển thể GTA Vice City Stories không chính thức, chạy trực tiếp trên PC và được phát triển từ reVC và librw. Bạn có thể cài đặt miễn phí bằng reVCS Manager với các tệp từ bản PS2 của mình."
   },
   "reVCS — GTA Vice City Stories Native PC Port": {
     "pl": "reVCS — GTA Vice City Stories: natywny port na PC",
@@ -13,7 +15,9 @@
     "fr": "reVCS — GTA Vice City Stories : portage PC natif",
     "es": "reVCS — GTA Vice City Stories: versión nativa para PC",
     "tr": "reVCS — GTA Vice City Stories Yerel PC Portu",
-    "pt-BR": "reVCS — GTA Vice City Stories nativo para PC"
+    "pt-BR": "reVCS — GTA Vice City Stories nativo para PC",
+    "ru": "reVCS — GTA Vice City Stories для ПК",
+    "vi": "reVCS — GTA Vice City Stories chạy trực tiếp trên PC"
   },
   "reVCS — Vice City Stories project logo": {
     "pl": "reVCS — logo projektu Vice City Stories",
@@ -21,7 +25,9 @@
     "fr": "reVCS — logo du projet Vice City Stories",
     "es": "reVCS — logotipo del proyecto Vice City Stories",
     "tr": "reVCS — Vice City Stories proje logosu",
-    "pt-BR": "reVCS — Logotipo do projeto Vice City Stories"
+    "pt-BR": "reVCS — Logotipo do projeto Vice City Stories",
+    "ru": "Логотип проекта reVCS — Vice City Stories",
+    "vi": "Logo dự án reVCS — Vice City Stories"
   },
   "Skip intro　›": {
     "pl": "Pomiń intro　›",
@@ -29,7 +35,9 @@
     "fr": "Passer l’intro　›",
     "es": "Saltar intro　›",
     "tr": "Girişi atla　›",
-    "pt-BR": "Pular introdução　›"
+    "pt-BR": "Pular introdução　›",
+    "ru": "Пропустить заставку　›",
+    "vi": "Bỏ qua đoạn mở đầu　›"
   },
   "Skip to content": {
     "pl": "Przejdź do treści",
@@ -37,7 +45,9 @@
     "fr": "Aller au contenu",
     "es": "Saltar al contenido",
     "tr": "İçeriğe geç",
-    "pt-BR": "Pular para o conteúdo"
+    "pt-BR": "Pular para o conteúdo",
+    "ru": "Перейти к содержанию",
+    "vi": "Chuyển đến nội dung chính"
   },
   "reVCS home": {
     "pl": "reVCS — strona główna",
@@ -45,7 +55,9 @@
     "fr": "Accueil reVCS",
     "es": "Inicio de reVCS",
     "tr": "reVCS ana sayfası",
-    "pt-BR": "Página inicial do reVCS"
+    "pt-BR": "Página inicial do reVCS",
+    "ru": "На главную reVCS",
+    "vi": "Trang chủ reVCS"
   },
   "Main navigation": {
     "pl": "Nawigacja główna",
@@ -53,7 +65,9 @@
     "fr": "Navigation principale",
     "es": "Navegación principal",
     "tr": "Ana gezinme",
-    "pt-BR": "Navegação principal"
+    "pt-BR": "Navegação principal",
+    "ru": "Основное меню",
+    "vi": "Điều hướng chính"
   },
   "Gallery": {
     "pl": "Galeria",
@@ -61,7 +75,9 @@
     "fr": "Galerie",
     "es": "Galería",
     "tr": "Galeri",
-    "pt-BR": "Galeria"
+    "pt-BR": "Galeria",
+    "ru": "Галерея",
+    "vi": "Thư viện ảnh"
   },
   "The project": {
     "pl": "Projekt",
@@ -69,7 +85,9 @@
     "fr": "Le projet",
     "es": "El proyecto",
     "tr": "Proje",
-    "pt-BR": "O projeto"
+    "pt-BR": "O projeto",
+    "ru": "О проекте",
+    "vi": "Dự án"
   },
   "Videos": {
     "pl": "Filmy",
@@ -77,7 +95,9 @@
     "fr": "Vidéos",
     "es": "Vídeos",
     "tr": "Videolar",
-    "pt-BR": "Vídeos"
+    "pt-BR": "Vídeos",
+    "ru": "Видео",
+    "vi": "Video"
   },
   "Installation": {
     "pl": "Instalacja",
@@ -85,7 +105,9 @@
     "fr": "Installation",
     "es": "Instalación",
     "tr": "Kurulum",
-    "pt-BR": "Instalação"
+    "pt-BR": "Instalação",
+    "ru": "Установка",
+    "vi": "Cài đặt"
   },
   "Downloads": {
     "pl": "Pobieranie",
@@ -93,7 +115,9 @@
     "fr": "Téléchargements",
     "es": "Descargas",
     "tr": "İndirilenler",
-    "pt-BR": "Downloads"
+    "pt-BR": "Downloads",
+    "ru": "Скачать",
+    "vi": "Tải về"
   },
   "FAQ": {
     "pl": "FAQ",
@@ -101,7 +125,9 @@
     "fr": "FAQ",
     "es": "FAQ",
     "tr": "SSS",
-    "pt-BR": "Dúvidas"
+    "pt-BR": "Dúvidas",
+    "ru": "Вопросы",
+    "vi": "Hỏi đáp"
   },
   "Website language": {
     "pl": "Język strony",
@@ -109,7 +135,9 @@
     "fr": "Langue du site",
     "es": "Idioma del sitio",
     "tr": "Web sitesi dili",
-    "pt-BR": "Idioma do site"
+    "pt-BR": "Idioma do site",
+    "ru": "Язык сайта",
+    "vi": "Ngôn ngữ trang web"
   },
   "Available languages": {
     "pl": "Dostępne języki",
@@ -117,7 +145,9 @@
     "fr": "Langues disponibles",
     "es": "Idiomas disponibles",
     "tr": "Mevcut diller",
-    "pt-BR": "Idiomas disponíveis"
+    "pt-BR": "Idiomas disponíveis",
+    "ru": "Доступные языки",
+    "vi": "Ngôn ngữ có sẵn"
   },
   "Sunset pursuit": {
     "pl": "Pościg o zachodzie",
@@ -125,7 +155,9 @@
     "fr": "Poursuite au crépuscule",
     "es": "Persecución al atardecer",
     "tr": "Gün batımında takip",
-    "pt-BR": "Perseguição ao pôr do sol"
+    "pt-BR": "Perseguição ao pôr do sol",
+    "ru": "Погоня на закате",
+    "vi": "Rượt đuổi lúc hoàng hôn"
   },
   "Native PC port": {
     "pl": "Natywny port na PC",
@@ -133,7 +165,9 @@
     "fr": "Portage PC natif",
     "es": "Versión nativa para PC",
     "tr": "Yerel PC portu",
-    "pt-BR": "Versão nativa para PC"
+    "pt-BR": "Versão nativa para PC",
+    "ru": "Версия для ПК",
+    "vi": "Chơi trực tiếp trên PC"
   },
   "Play Grand Theft Auto: Vice City Stories natively on PC. A free, unofficial port that uses your own PS2 game files.": {
     "pl": "Zagraj w Grand Theft Auto: Vice City Stories natywnie na PC. Ten darmowy, nieoficjalny port korzysta z Twoich plików gry na PS2.",
@@ -141,7 +175,9 @@
     "fr": "Jouez à Grand Theft Auto: Vice City Stories en natif sur PC. Ce portage gratuit et non officiel utilise les fichiers de votre exemplaire PS2.",
     "es": "Juega a Grand Theft Auto: Vice City Stories de forma nativa en PC. Este port gratuito y no oficial utiliza los archivos de tu copia de PS2.",
     "tr": "Grand Theft Auto: Vice City Stories’i doğrudan PC’de oyna. Bu ücretsiz, gayriresmî port kendi PS2 oyun dosyalarını kullanır.",
-    "pt-BR": "Jogue Grand Theft Auto: Vice City Stories nativamente no PC. Esta versão gratuita e não oficial usa os arquivos da sua cópia para PS2."
+    "pt-BR": "Jogue Grand Theft Auto: Vice City Stories nativamente no PC. Esta versão gratuita e não oficial usa os arquivos da sua cópia para PS2.",
+    "ru": "Играйте в Grand Theft Auto: Vice City Stories на ПК. Это бесплатный неофициальный порт, для которого нужны файлы вашей копии игры для PS2.",
+    "vi": "Chơi Grand Theft Auto: Vice City Stories trực tiếp trên PC. Bản chuyển thể không chính thức này hoàn toàn miễn phí và sử dụng các tệp từ bản PS2 của bạn."
   },
   "Get reVCS Manager": {
     "pl": "Pobierz reVCS Manager",
@@ -149,7 +185,9 @@
     "fr": "Obtenir reVCS Manager",
     "es": "Descargar reVCS Manager",
     "tr": "reVCS Manager’ı indir",
-    "pt-BR": "Baixar o reVCS Manager"
+    "pt-BR": "Baixar o reVCS Manager",
+    "ru": "Скачать reVCS Manager",
+    "vi": "Tải reVCS Manager"
   },
   "Watch gameplay": {
     "pl": "Zobacz rozgrywkę",
@@ -157,7 +195,9 @@
     "fr": "Voir le gameplay",
     "es": "Ver gameplay",
     "tr": "Oynanışı izle",
-    "pt-BR": "Ver o jogo em ação"
+    "pt-BR": "Ver o jogo em ação",
+    "ru": "Смотреть игру",
+    "vi": "Xem gameplay"
   },
   "Palm-lined canal": {
     "pl": "Kanał wśród palm",
@@ -165,7 +205,9 @@
     "fr": "Canal bordé de palmiers",
     "es": "Canal entre palmeras",
     "tr": "Palmiyeli kanal",
-    "pt-BR": "Canal entre palmeiras"
+    "pt-BR": "Canal entre palmeiras",
+    "ru": "Канал среди пальм",
+    "vi": "Kênh đào rợp bóng dừa"
   },
   "Above the rooftops": {
     "pl": "Nad dachami",
@@ -173,7 +215,9 @@
     "fr": "Au-dessus des toits",
     "es": "Sobre los tejados",
     "tr": "Çatıların üzerinde",
-    "pt-BR": "Acima dos telhados"
+    "pt-BR": "Acima dos telhados",
+    "ru": "Над крышами",
+    "vi": "Trên những mái nhà"
   },
   "Previous image": {
     "pl": "Poprzednie zdjęcie",
@@ -181,7 +225,9 @@
     "fr": "Image précédente",
     "es": "Imagen anterior",
     "tr": "Önceki görüntü",
-    "pt-BR": "Imagem anterior"
+    "pt-BR": "Imagem anterior",
+    "ru": "Предыдущее изображение",
+    "vi": "Ảnh trước"
   },
   "Next image": {
     "pl": "Następne zdjęcie",
@@ -189,7 +235,9 @@
     "fr": "Image suivante",
     "es": "Imagen siguiente",
     "tr": "Sonraki görüntü",
-    "pt-BR": "Próxima imagem"
+    "pt-BR": "Próxima imagem",
+    "ru": "Следующее изображение",
+    "vi": "Ảnh tiếp theo"
   },
   "Screenshots": {
     "pl": "Zrzuty z gry",
@@ -197,7 +245,9 @@
     "fr": "Captures de jeu",
     "es": "Capturas del juego",
     "tr": "Ekran görüntüleri",
-    "pt-BR": "Capturas de tela"
+    "pt-BR": "Capturas de tela",
+    "ru": "Скриншоты",
+    "vi": "Ảnh trong game"
   },
   "View all (15)": {
     "pl": "Pokaż wszystkie (15)",
@@ -205,7 +255,9 @@
     "fr": "Tout afficher (15)",
     "es": "Ver todas (15)",
     "tr": "Tümünü gör (15)",
-    "pt-BR": "Ver todas (15)"
+    "pt-BR": "Ver todas (15)",
+    "ru": "Показать все (15)",
+    "vi": "Xem tất cả (15)"
   },
   "Show fewer": {
     "pl": "Pokaż mniej",
@@ -213,7 +265,9 @@
     "fr": "Réduire",
     "es": "Ver menos",
     "tr": "Daha az göster",
-    "pt-BR": "Mostrar menos"
+    "pt-BR": "Mostrar menos",
+    "ru": "Свернуть",
+    "vi": "Thu gọn"
   },
   "Full size · Neon nights": {
     "pl": "Pełny rozmiar · Nocne neony",
@@ -221,7 +275,9 @@
     "fr": "Pleine taille · Nuit néon",
     "es": "Tamaño completo · Noches de neón",
     "tr": "Tam boyut · Neon geceler",
-    "pt-BR": "Tamanho original · Noites de neon"
+    "pt-BR": "Tamanho original · Noites de neon",
+    "ru": "В полном размере · Неоновые ночи",
+    "vi": "Kích thước gốc · Đêm rực ánh đèn neon"
   },
   "Neon nights": {
     "pl": "Nocne neony",
@@ -229,7 +285,9 @@
     "fr": "Nuit néon",
     "es": "Noches de neón",
     "tr": "Neon geceler",
-    "pt-BR": "Noites de neon"
+    "pt-BR": "Noites de neon",
+    "ru": "Неоновые ночи",
+    "vi": "Đêm rực ánh đèn neon"
   },
   "Full size · Palm-lined canal": {
     "pl": "Pełny rozmiar · Kanał wśród palm",
@@ -237,7 +295,9 @@
     "fr": "Pleine taille · Canal bordé de palmiers",
     "es": "Tamaño completo · Canal entre palmeras",
     "tr": "Tam boyut · Palmiyeli kanal",
-    "pt-BR": "Tamanho original · Canal entre palmeiras"
+    "pt-BR": "Tamanho original · Canal entre palmeiras",
+    "ru": "В полном размере · Канал среди пальм",
+    "vi": "Kích thước gốc · Kênh đào rợp bóng dừa"
   },
   "Full size · Orders at dusk": {
     "pl": "Pełny rozmiar · Rozkazy o zmierzchu",
@@ -245,7 +305,9 @@
     "fr": "Pleine taille · Ordres au crépuscule",
     "es": "Tamaño completo · Órdenes al anochecer",
     "tr": "Tam boyut · Akşam emirleri",
-    "pt-BR": "Tamanho original · Ordens ao anoitecer"
+    "pt-BR": "Tamanho original · Ordens ao anoitecer",
+    "ru": "В полном размере · Приказы в сумерках",
+    "vi": "Kích thước gốc · Mệnh lệnh lúc chạng vạng"
   },
   "Orders at dusk": {
     "pl": "Rozkazy o zmierzchu",
@@ -253,7 +315,9 @@
     "fr": "Ordres au crépuscule",
     "es": "Órdenes al anochecer",
     "tr": "Akşam emirleri",
-    "pt-BR": "Ordens ao anoitecer"
+    "pt-BR": "Ordens ao anoitecer",
+    "ru": "Приказы в сумерках",
+    "vi": "Mệnh lệnh lúc chạng vạng"
   },
   "Full size · Above the rooftops": {
     "pl": "Pełny rozmiar · Nad dachami",
@@ -261,7 +325,9 @@
     "fr": "Pleine taille · Au-dessus des toits",
     "es": "Tamaño completo · Sobre los tejados",
     "tr": "Tam boyut · Çatıların üzerinde",
-    "pt-BR": "Tamanho original · Acima dos telhados"
+    "pt-BR": "Tamanho original · Acima dos telhados",
+    "ru": "В полном размере · Над крышами",
+    "vi": "Kích thước gốc · Trên những mái nhà"
   },
   "Full size · Palm avenue": {
     "pl": "Pełny rozmiar · Aleja palm",
@@ -269,7 +335,9 @@
     "fr": "Pleine taille · Avenue des palmiers",
     "es": "Tamaño completo · Avenida de las palmeras",
     "tr": "Tam boyut · Palmiye caddesi",
-    "pt-BR": "Tamanho original · Avenida das palmeiras"
+    "pt-BR": "Tamanho original · Avenida das palmeiras",
+    "ru": "В полном размере · Пальмовая аллея",
+    "vi": "Kích thước gốc · Đại lộ cọ"
   },
   "Palm avenue": {
     "pl": "Aleja palm",
@@ -277,7 +345,9 @@
     "fr": "Avenue des palmiers",
     "es": "Avenida de las palmeras",
     "tr": "Palmiye caddesi",
-    "pt-BR": "Avenida das palmeiras"
+    "pt-BR": "Avenida das palmeiras",
+    "ru": "Пальмовая аллея",
+    "vi": "Đại lộ cọ"
   },
   "Full size · On the tarmac": {
     "pl": "Pełny rozmiar · Na płycie lotniska",
@@ -285,7 +355,9 @@
     "fr": "Pleine taille · Sur le tarmac",
     "es": "Tamaño completo · En la pista",
     "tr": "Tam boyut · Pistte",
-    "pt-BR": "Tamanho original · Na pista do aeroporto"
+    "pt-BR": "Tamanho original · Na pista do aeroporto",
+    "ru": "В полном размере · На лётном поле",
+    "vi": "Kích thước gốc · Trên sân đỗ máy bay"
   },
   "On the tarmac": {
     "pl": "Na płycie lotniska",
@@ -293,7 +365,9 @@
     "fr": "Sur le tarmac",
     "es": "En la pista",
     "tr": "Pistte",
-    "pt-BR": "Na pista do aeroporto"
+    "pt-BR": "Na pista do aeroporto",
+    "ru": "На лётном поле",
+    "vi": "Trên sân đỗ máy bay"
   },
   "Full size · Open water": {
     "pl": "Pełny rozmiar · Otwarte morze",
@@ -301,7 +375,9 @@
     "fr": "Pleine taille · En pleine mer",
     "es": "Tamaño completo · Mar abierto",
     "tr": "Tam boyut · Açık deniz",
-    "pt-BR": "Tamanho original · Em alto-mar"
+    "pt-BR": "Tamanho original · Em alto-mar",
+    "ru": "В полном размере · В открытом море",
+    "vi": "Kích thước gốc · Ngoài khơi"
   },
   "Open water": {
     "pl": "Otwarte morze",
@@ -309,7 +385,9 @@
     "fr": "En pleine mer",
     "es": "Mar abierto",
     "tr": "Açık deniz",
-    "pt-BR": "Em alto-mar"
+    "pt-BR": "Em alto-mar",
+    "ru": "В открытом море",
+    "vi": "Ngoài khơi"
   },
   "Full size · Sideways": {
     "pl": "Pełny rozmiar · Bokiem przez zakręt",
@@ -317,7 +395,9 @@
     "fr": "Pleine taille · En dérapage",
     "es": "Tamaño completo · Derrape",
     "tr": "Tam boyut · Virajda",
-    "pt-BR": "Tamanho original · De lado"
+    "pt-BR": "Tamanho original · De lado",
+    "ru": "В полном размере · В заносе",
+    "vi": "Kích thước gốc · Trượt ngang"
   },
   "Sideways": {
     "pl": "Bokiem przez zakręt",
@@ -325,7 +405,9 @@
     "fr": "En dérapage",
     "es": "Derrape",
     "tr": "Virajda",
-    "pt-BR": "De lado"
+    "pt-BR": "De lado",
+    "ru": "В заносе",
+    "vi": "Trượt ngang"
   },
   "Full size · Leaving the base": {
     "pl": "Pełny rozmiar · Wyjazd z bazy",
@@ -333,7 +415,9 @@
     "fr": "Pleine taille · Sortie de la base",
     "es": "Tamaño completo · Saliendo de la base",
     "tr": "Tam boyut · Üsten çıkış",
-    "pt-BR": "Tamanho original · Saindo da base"
+    "pt-BR": "Tamanho original · Saindo da base",
+    "ru": "В полном размере · Выезд с базы",
+    "vi": "Kích thước gốc · Rời căn cứ"
   },
   "Leaving the base": {
     "pl": "Wyjazd z bazy",
@@ -341,7 +425,9 @@
     "fr": "Sortie de la base",
     "es": "Saliendo de la base",
     "tr": "Üsten çıkış",
-    "pt-BR": "Saindo da base"
+    "pt-BR": "Saindo da base",
+    "ru": "Выезд с базы",
+    "vi": "Rời căn cứ"
   },
   "Full size · Over the bay": {
     "pl": "Pełny rozmiar · Lot nad zatoką",
@@ -349,7 +435,9 @@
     "fr": "Pleine taille · Au-dessus de la baie",
     "es": "Tamaño completo · Sobre la bahía",
     "tr": "Tam boyut · Körfezin üzerinde",
-    "pt-BR": "Tamanho original · Sobre a baía"
+    "pt-BR": "Tamanho original · Sobre a baía",
+    "ru": "В полном размере · Над заливом",
+    "vi": "Kích thước gốc · Trên vịnh"
   },
   "Over the bay": {
     "pl": "Lot nad zatoką",
@@ -357,7 +445,9 @@
     "fr": "Au-dessus de la baie",
     "es": "Sobre la bahía",
     "tr": "Körfezin üzerinde",
-    "pt-BR": "Sobre a baía"
+    "pt-BR": "Sobre a baía",
+    "ru": "Над заливом",
+    "vi": "Trên vịnh"
   },
   "Full size · Sunset pursuit": {
     "pl": "Pełny rozmiar · Pościg o zachodzie",
@@ -365,7 +455,9 @@
     "fr": "Pleine taille · Poursuite au crépuscule",
     "es": "Tamaño completo · Persecución al atardecer",
     "tr": "Tam boyut · Gün batımında takip",
-    "pt-BR": "Tamanho original · Perseguição ao pôr do sol"
+    "pt-BR": "Tamanho original · Perseguição ao pôr do sol",
+    "ru": "В полном размере · Погоня на закате",
+    "vi": "Kích thước gốc · Rượt đuổi lúc hoàng hôn"
   },
   "Full size · Boulevard at dawn": {
     "pl": "Pełny rozmiar · Bulwar o świcie",
@@ -373,7 +465,9 @@
     "fr": "Pleine taille · Boulevard à l’aube",
     "es": "Tamaño completo · Avenida al amanecer",
     "tr": "Tam boyut · Şafak vakti bulvarda",
-    "pt-BR": "Tamanho original · Avenida ao amanhecer"
+    "pt-BR": "Tamanho original · Avenida ao amanhecer",
+    "ru": "В полном размере · Бульвар на рассвете",
+    "vi": "Kích thước gốc · Đại lộ lúc bình minh"
   },
   "Boulevard at dawn": {
     "pl": "Bulwar o świcie",
@@ -381,7 +475,9 @@
     "fr": "Boulevard à l’aube",
     "es": "Avenida al amanecer",
     "tr": "Şafak vakti bulvarda",
-    "pt-BR": "Avenida ao amanhecer"
+    "pt-BR": "Avenida ao amanhecer",
+    "ru": "Бульвар на рассвете",
+    "vi": "Đại lộ lúc bình minh"
   },
   "Full size · Under the palms": {
     "pl": "Pełny rozmiar · Pod palmami",
@@ -389,7 +485,9 @@
     "fr": "Pleine taille · Sous les palmiers",
     "es": "Tamaño completo · Bajo las palmeras",
     "tr": "Tam boyut · Palmiyelerin altında",
-    "pt-BR": "Tamanho original · Sob as palmeiras"
+    "pt-BR": "Tamanho original · Sob as palmeiras",
+    "ru": "В полном размере · Под пальмами",
+    "vi": "Kích thước gốc · Dưới tán cọ"
   },
   "Under the palms": {
     "pl": "Pod palmami",
@@ -397,7 +495,9 @@
     "fr": "Sous les palmiers",
     "es": "Bajo las palmeras",
     "tr": "Palmiyelerin altında",
-    "pt-BR": "Sob as palmeiras"
+    "pt-BR": "Sob as palmeiras",
+    "ru": "Под пальмами",
+    "vi": "Dưới tán cọ"
   },
   "Full size · Road to the base": {
     "pl": "Pełny rozmiar · W drodze do bazy",
@@ -405,7 +505,9 @@
     "fr": "Pleine taille · Route de la base",
     "es": "Tamaño completo · Camino de la base",
     "tr": "Tam boyut · Üs yolu",
-    "pt-BR": "Tamanho original · A caminho da base"
+    "pt-BR": "Tamanho original · A caminho da base",
+    "ru": "В полном размере · Дорога к базе",
+    "vi": "Kích thước gốc · Đường đến căn cứ"
   },
   "Road to the base": {
     "pl": "W drodze do bazy",
@@ -413,7 +515,9 @@
     "fr": "Route de la base",
     "es": "Camino de la base",
     "tr": "Üs yolu",
-    "pt-BR": "A caminho da base"
+    "pt-BR": "A caminho da base",
+    "ru": "Дорога к базе",
+    "vi": "Đường đến căn cứ"
   },
   "Full size · Midnight drive": {
     "pl": "Pełny rozmiar · Nocna trasa",
@@ -421,7 +525,9 @@
     "fr": "Pleine taille · Virée nocturne",
     "es": "Tamaño completo · Paseo nocturno",
     "tr": "Tam boyut · Gece sürüşü",
-    "pt-BR": "Tamanho original · Passeio à meia-noite"
+    "pt-BR": "Tamanho original · Passeio à meia-noite",
+    "ru": "В полном размере · Ночная поездка",
+    "vi": "Kích thước gốc · Chuyến xe lúc nửa đêm"
   },
   "Midnight drive": {
     "pl": "Nocna trasa",
@@ -429,7 +535,9 @@
     "fr": "Virée nocturne",
     "es": "Paseo nocturno",
     "tr": "Gece sürüşü",
-    "pt-BR": "Passeio à meia-noite"
+    "pt-BR": "Passeio à meia-noite",
+    "ru": "Ночная поездка",
+    "vi": "Chuyến xe lúc nửa đêm"
   },
   "Full size": {
     "pl": "Pełny rozmiar",
@@ -437,7 +545,9 @@
     "fr": "Pleine taille",
     "es": "Tamaño completo",
     "tr": "Tam boyut",
-    "pt-BR": "Tamanho original"
+    "pt-BR": "Tamanho original",
+    "ru": "В полном размере",
+    "vi": "Kích thước gốc"
   },
   "Close": {
     "pl": "Zamknij",
@@ -445,7 +555,9 @@
     "fr": "Fermer",
     "es": "Cerrar",
     "tr": "Kapat",
-    "pt-BR": "Fechar"
+    "pt-BR": "Fechar",
+    "ru": "Закрыть",
+    "vi": "Đóng"
   },
   "reconstructed for PC.": {
     "pl": "odtworzone na PC.",
@@ -453,7 +565,9 @@
     "fr": "reconstruit pour PC.",
     "es": "reconstruido para PC.",
     "tr": "PC için yeniden inşa edildi.",
-    "pt-BR": "recriado para PC."
+    "pt-BR": "recriado para PC.",
+    "ru": "воссозданная для ПК.",
+    "vi": "nay đã có trên PC."
   },
   "The streets you remember. A native Windows project.": {
     "pl": "Znajome ulice. Natywny projekt na Windows.",
@@ -461,7 +575,9 @@
     "fr": "Les rues de vos souvenirs. Un projet Windows natif.",
     "es": "Las calles que recuerdas. Un proyecto nativo para Windows.",
     "tr": "Hatırladığınız sokaklar. Yerel bir Windows projesi.",
-    "pt-BR": "As ruas de que você se lembra, em uma versão nativa para Windows."
+    "pt-BR": "As ruas de que você se lembra, em uma versão nativa para Windows.",
+    "ru": "Знакомые улицы. Игра для Windows.",
+    "vi": "Những con phố thân quen, nay chạy trực tiếp trên Windows."
   },
   "reVCS brings Grand Theft Auto: Vice City Stories to Windows using reVC and": {
     "pl": "reVCS przenosi Grand Theft Auto: Vice City Stories na Windows, korzystając z reVC i",
@@ -469,7 +585,9 @@
     "fr": "reVCS porte Grand Theft Auto: Vice City Stories sur Windows avec reVC et",
     "es": "reVCS lleva Grand Theft Auto: Vice City Stories a Windows con reVC y",
     "tr": "reVCS, Grand Theft Auto: Vice City Stories'i reVC ve",
-    "pt-BR": "O reVCS traz Grand Theft Auto: Vice City Stories para o Windows com o reVC e o"
+    "pt-BR": "O reVCS traz Grand Theft Auto: Vice City Stories para o Windows com o reVC e o",
+    "ru": "Благодаря reVC и библиотеке",
+    "vi": "Dựa trên reVC và"
   },
   ". It reconstructs VCS-specific gameplay systems and runs the original PS2 scripts through a dedicated SCM virtual machine.": {
     "pl": ". Projekt odtwarza systemy rozgrywki charakterystyczne dla VCS i uruchamia oryginalne skrypty PS2 we własnej maszynie wirtualnej SCM.",
@@ -477,7 +595,9 @@
     "fr": ". Le projet reconstruit les systèmes de jeu propres à VCS et exécute les scripts PS2 d’origine dans une machine virtuelle SCM dédiée.",
     "es": ". El proyecto reconstruye los sistemas de juego propios de VCS y ejecuta los scripts originales de PS2 en una máquina virtual SCM específica.",
     "tr": "kullanarak Windows'a taşıyor. VCS'ye özgü oynanış sistemlerini yeniden inşa ediyor ve orijinal PS2 betiklerini özel bir SCM sanal makinesi üzerinden çalıştırıyor.",
-    "pt-BR": ". O projeto recria as mecânicas próprias de VCS e executa os scripts originais de PS2 em uma máquina virtual SCM dedicada."
+    "pt-BR": ". O projeto recria as mecânicas próprias de VCS e executa os scripts originais de PS2 em uma máquina virtual SCM dedicada.",
+    "ru": "проект reVCS переносит Grand Theft Auto: Vice City Stories на Windows. Мы воссоздаём игровые механики VCS и запускаем оригинальные скрипты PS2 в специальной виртуальной машине SCM.",
+    "vi": ", reVCS đưa Grand Theft Auto: Vice City Stories lên Windows. Dự án tái hiện các cơ chế riêng của VCS và chạy kịch bản gốc trên PS2 bằng máy ảo SCM chuyên dụng."
   },
   "The current build uses": {
     "pl": "Obecna wersja korzysta z",
@@ -485,7 +605,9 @@
     "fr": "La version actuelle utilise",
     "es": "La versión actual utiliza",
     "tr": "Güncel sürüm",
-    "pt-BR": "A versão atual usa"
+    "pt-BR": "A versão atual usa",
+    "ru": "Текущая версия использует",
+    "vi": "Bản hiện tại sử dụng"
   },
   "and includes native x86 and x64 executables. The project remains in early alpha: gameplay, rendering, physics, compatibility and performance continue to evolve with each update.": {
     "pl": "i zawiera natywne pliki wykonywalne x86 i x64. Projekt nadal jest we wczesnej fazie alpha: rozgrywka, grafika, fizyka, zgodność i wydajność rozwijają się wraz z kolejnymi aktualizacjami.",
@@ -493,7 +615,9 @@
     "fr": "et comprend des exécutables natifs x86 et x64. Le projet reste en alpha précoce : gameplay, rendu, physique, compatibilité et performances évoluent à chaque mise à jour.",
     "es": "e incluye ejecutables nativos x86 y x64. El proyecto sigue en una fase alfa temprana: la jugabilidad, los gráficos, la física, la compatibilidad y el rendimiento evolucionan con cada actualización.",
     "tr": "kullanıyor ve yerel x86 ile x64 çalıştırılabilir dosyaları içeriyor. Proje hâlâ erken alfa aşamasında: oynanış, görüntü işleme, fizik, uyumluluk ve performans her güncellemeyle gelişmeye devam ediyor.",
-    "pt-BR": "e inclui executáveis nativos para x86 e x64. O projeto ainda está em fase alfa. A jogabilidade, os gráficos, a física, a compatibilidade e o desempenho evoluem a cada atualização."
+    "pt-BR": "e inclui executáveis nativos para x86 e x64. O projeto ainda está em fase alfa. A jogabilidade, os gráficos, a física, a compatibilidade e o desempenho evoluem a cada atualização.",
+    "ru": "и включает сборки для x86 и x64. Проект на ранней стадии альфа-тестирования. Мы продолжаем улучшать игровой процесс, графику, физику, совместимость и производительность.",
+    "vi": "và có cả bản x86 lẫn x64. Dự án vẫn ở giai đoạn alpha đầu tiên. Lối chơi, đồ họa, vật lý, khả năng tương thích và hiệu năng tiếp tục được cải thiện qua từng bản cập nhật."
   },
   "Manager releases & project updates": {
     "pl": "Wydania Manager i aktualności projektu",
@@ -501,7 +625,9 @@
     "fr": "Versions de Manager et actualités du projet",
     "es": "Versiones de Manager y novedades del proyecto",
     "tr": "Manager sürümleri ve proje güncellemeleri",
-    "pt-BR": "Versões do Manager e novidades do projeto"
+    "pt-BR": "Versões do Manager e novidades do projeto",
+    "ru": "Версии Manager и новости проекта",
+    "vi": "Các bản phát hành Manager và cập nhật dự án"
   },
   "Native PC project": {
     "pl": "Natywny projekt na PC",
@@ -509,7 +635,9 @@
     "fr": "Un projet PC natif",
     "es": "Un proyecto nativo para PC",
     "tr": "Yerel PC projesi",
-    "pt-BR": "Nativo para PC"
+    "pt-BR": "Nativo para PC",
+    "ru": "Порт для ПК",
+    "vi": "Chạy trực tiếp trên PC"
   },
   "Built on reVC / librw, with Windows x86 and x64 game executables.": {
     "pl": "Oparty na reVC / librw, z plikami wykonywalnymi gry dla Windows x86 i x64.",
@@ -517,7 +645,9 @@
     "fr": "Fondé sur reVC / librw, avec des exécutables Windows x86 et x64.",
     "es": "Basado en reVC / librw, con ejecutables del juego para Windows x86 y x64.",
     "tr": "reVC / librw üzerine kurulu; Windows x86 ve x64 oyun çalıştırılabilir dosyalarıyla.",
-    "pt-BR": "Baseado no reVC e no librw, com executáveis para Windows x86 e x64."
+    "pt-BR": "Baseado no reVC e no librw, com executáveis para Windows x86 e x64.",
+    "ru": "В основе лежат reVC и librw. Доступны версии для Windows x86 и x64.",
+    "vi": "Dựa trên reVC và librw, với tệp thực thi cho Windows x86 và x64."
   },
   "Your game, converted": {
     "pl": "Twoja gra po konwersji",
@@ -525,7 +655,9 @@
     "fr": "Votre jeu, converti",
     "es": "Tu juego, convertido",
     "tr": "Oyununuz, dönüştürülmüş hâlde",
-    "pt-BR": "Seu jogo, convertido"
+    "pt-BR": "Seu jogo, convertido",
+    "ru": "Ваша копия игры",
+    "vi": "Chuyển đổi bản game của bạn"
   },
   "Your own PS2 files supply the original game data. No disc image is included.": {
     "pl": "Oryginalne dane pochodzą z Twoich plików gry na PS2. Obraz płyty nie jest dołączony.",
@@ -533,7 +665,9 @@
     "fr": "Vos fichiers PS2 fournissent les données originales du jeu. Aucune image disque n’est incluse.",
     "es": "Los datos originales proceden de tus propios archivos de PS2. No se incluye ninguna imagen del disco.",
     "tr": "Orijinal oyun verilerini kendi PS2 dosyalarınız sağlar. Herhangi bir disk kalıbı dahil değildir.",
-    "pt-BR": "Os dados originais vêm da sua cópia para PS2. Nenhuma imagem de disco está incluída."
+    "pt-BR": "Os dados originais vêm da sua cópia para PS2. Nenhuma imagem de disco está incluída.",
+    "ru": "Исходные данные берутся из вашей копии игры для PS2. Образ диска в комплект не входит.",
+    "vi": "Dữ liệu gốc được lấy từ bản PS2 của bạn. Bộ cài không kèm tệp ảnh đĩa."
   },
   "Still taking shape": {
     "pl": "Wciąż w rozwoju",
@@ -541,7 +675,9 @@
     "fr": "Toujours en chantier",
     "es": "Todavía en desarrollo",
     "tr": "Hâlâ şekilleniyor",
-    "pt-BR": "Em desenvolvimento"
+    "pt-BR": "Em desenvolvimento",
+    "ru": "В разработке",
+    "vi": "Đang phát triển"
   },
   "This is an alpha. Expect rough edges, share useful reports and help shape the next update.": {
     "pl": "To wersja alpha. Spodziewaj się niedociągnięć, przesyłaj przydatne zgłoszenia i pomóż kształtować kolejne aktualizacje.",
@@ -549,7 +685,9 @@
     "fr": "C’est une alpha. Des défauts subsistent : vos retours utiles contribuent aux prochaines mises à jour.",
     "es": "Es una alfa. Aún hay aspectos por pulir: envía informes útiles y ayuda a dar forma a las próximas actualizaciones.",
     "tr": "Bu bir alfa sürümü. Pürüzlerle karşılaşabilirsiniz; faydalı geri bildirimler paylaşın ve bir sonraki güncellemenin şekillenmesine yardımcı olun.",
-    "pt-BR": "Esta é uma versão alfa. Você pode encontrar falhas. Conte o que aconteceu para ajudar a melhorar a próxima atualização."
+    "pt-BR": "Esta é uma versão alfa. Você pode encontrar falhas. Conte o que aconteceu para ajudar a melhorar a próxima atualização.",
+    "ru": "Это альфа-версия, в ней ещё есть ошибки. Расскажите нам о них и помогите улучшить следующее обновление.",
+    "vi": "Bản alpha vẫn còn lỗi. Hãy chia sẻ những vấn đề bạn gặp phải để giúp nhóm cải thiện bản cập nhật tiếp theo."
   },
   "See reVCS": {
     "pl": "Zobacz reVCS",
@@ -557,7 +695,9 @@
     "fr": "Découvrez reVCS",
     "es": "Mira reVCS",
     "tr": "reVCS'yi",
-    "pt-BR": "Veja o reVCS"
+    "pt-BR": "Veja o reVCS",
+    "ru": "reVCS",
+    "vi": "reVCS"
   },
   "in Action": {
     "pl": "w akcji",
@@ -565,7 +705,9 @@
     "fr": "en action",
     "es": "en acción",
     "tr": "İş Başında Görün",
-    "pt-BR": "em ação"
+    "pt-BR": "em ação",
+    "ru": "в действии",
+    "vi": "qua video"
   },
   "Vice City Stories. Running natively on PC.": {
     "pl": "Vice City Stories. Natywnie na PC.",
@@ -573,7 +715,9 @@
     "fr": "Vice City Stories. En natif sur PC.",
     "es": "Vice City Stories. De forma nativa en PC.",
     "tr": "Vice City Stories. PC'de yerel olarak çalışıyor.",
-    "pt-BR": "Vice City Stories rodando nativamente no PC."
+    "pt-BR": "Vice City Stories rodando nativamente no PC.",
+    "ru": "Vice City Stories работает прямо на ПК.",
+    "vi": "Vice City Stories chạy trực tiếp trên PC."
   },
   "Explore gameplay footage, development showcases, and the ongoing progress of reVCS — from its early public demonstrations to the latest improvements.": {
     "pl": "Zobacz rozgrywkę, prezentacje kolejnych wersji i postępy reVCS — od pierwszych publicznych pokazów po najnowsze usprawnienia.",
@@ -581,7 +725,9 @@
     "fr": "Explorez les séquences de jeu, les démonstrations et les progrès de reVCS, des premières présentations publiques aux dernières améliorations.",
     "es": "Descubre la jugabilidad, las demostraciones de desarrollo y los avances de reVCS, desde las primeras presentaciones públicas hasta las mejoras más recientes.",
     "tr": "Oynanış görüntülerini, geliştirme vitrinlerini ve reVCS'nin süregelen ilerlemesini keşfedin — ilk herkese açık gösterimlerden en son iyileştirmelere kadar.",
-    "pt-BR": "Acompanhe o desenvolvimento do reVCS em vídeos de jogabilidade e demonstrações, das primeiras versões públicas às melhorias mais recentes."
+    "pt-BR": "Acompanhe o desenvolvimento do reVCS em vídeos de jogabilidade e demonstrações, das primeiras versões públicas às melhorias mais recentes.",
+    "ru": "Посмотрите, как менялся reVCS, от первых публичных демонстраций до последних улучшений. Здесь собраны записи игры и видео о разработке.",
+    "vi": "Theo dõi quá trình phát triển reVCS qua các video chơi game và giới thiệu tính năng, từ những bản thử nghiệm đầu tiên đến các cải tiến mới nhất."
   },
   "From the community ↓": {
     "pl": "Filmy społeczności ↓",
@@ -589,7 +735,9 @@
     "fr": "Vidéos de la communauté ↓",
     "es": "Vídeos de la comunidad ↓",
     "tr": "Topluluk videoları ↓",
-    "pt-BR": "Vídeos da comunidade ↓"
+    "pt-BR": "Vídeos da comunidade ↓",
+    "ru": "Видео сообщества ↓",
+    "vi": "Video từ cộng đồng ↓"
   },
   "Play video": {
     "pl": "Odtwórz film",
@@ -597,7 +745,9 @@
     "fr": "Lire la vidéo",
     "es": "Reproducir vídeo",
     "tr": "Videoyu oynat",
-    "pt-BR": "Reproduzir vídeo"
+    "pt-BR": "Reproduzir vídeo",
+    "ru": "Воспроизвести видео",
+    "vi": "Phát video"
   },
   "Watch video": {
     "pl": "Obejrzyj film",
@@ -605,7 +755,9 @@
     "fr": "Voir la vidéo",
     "es": "Ver vídeo",
     "tr": "Videoyu izle",
-    "pt-BR": "Assistir ao vídeo"
+    "pt-BR": "Assistir ao vídeo",
+    "ru": "Смотреть видео",
+    "vi": "Xem video"
   },
   "FEATURED SHOWCASE": {
     "pl": "WYRÓŻNIONY FILM",
@@ -613,7 +765,9 @@
     "fr": "À LA UNE",
     "es": "VÍDEO DESTACADO",
     "tr": "ÖNE ÇIKAN VİTRİN",
-    "pt-BR": "VÍDEO EM DESTAQUE"
+    "pt-BR": "VÍDEO EM DESTAQUE",
+    "ru": "ГЛАВНОЕ ВИДЕО",
+    "vi": "VIDEO NỔI BẬT"
   },
   "Watch on YouTube": {
     "pl": "Obejrzyj na YouTube",
@@ -621,7 +775,9 @@
     "fr": "Regarder sur YouTube",
     "es": "Ver en YouTube",
     "tr": "YouTube'da izle",
-    "pt-BR": "Assistir no YouTube"
+    "pt-BR": "Assistir no YouTube",
+    "ru": "Смотреть на YouTube",
+    "vi": "Xem trên YouTube"
   },
   "From the community": {
     "pl": "Filmy społeczności",
@@ -629,7 +785,9 @@
     "fr": "Vidéos de la communauté",
     "es": "Vídeos de la comunidad",
     "tr": "Topluluk videoları",
-    "pt-BR": "Da comunidade"
+    "pt-BR": "Da comunidade",
+    "ru": "От сообщества",
+    "vi": "Từ cộng đồng"
   },
   "Community": {
     "pl": "Community",
@@ -637,7 +795,9 @@
     "fr": "Community",
     "es": "Community",
     "tr": "Community",
-    "pt-BR": "Vídeos da"
+    "pt-BR": "Vídeos da",
+    "ru": "Видео",
+    "vi": "Video"
   },
   "Showcases": {
     "pl": "Showcases",
@@ -645,7 +805,9 @@
     "fr": "Showcases",
     "es": "Showcases",
     "tr": "Showcases",
-    "pt-BR": "comunidade"
+    "pt-BR": "comunidade",
+    "ru": "сообщества",
+    "vi": "cộng đồng"
   },
   "All videos are hosted on YouTube. If embedded playback is unavailable, use “Watch on YouTube”.": {
     "pl": "Wszystkie filmy są dostępne na YouTube. Jeśli odtwarzacz na stronie nie działa, wybierz „Obejrzyj na YouTube”.",
@@ -653,7 +815,9 @@
     "fr": "Toutes les vidéos sont hébergées sur YouTube. Si la lecture intégrée est indisponible, choisissez « Regarder sur YouTube ».",
     "es": "Todos los vídeos están alojados en YouTube. Si la reproducción integrada no está disponible, elige «Ver en YouTube».",
     "tr": "Tüm videolar YouTube'da barındırılmaktadır. Gömülü oynatma kullanılamıyorsa “YouTube'da izle” seçeneğini kullanın.",
-    "pt-BR": "Todos os vídeos estão no YouTube. Se o player não funcionar, use a opção “Assistir no YouTube”."
+    "pt-BR": "Todos os vídeos estão no YouTube. Se o player não funcionar, use a opção “Assistir no YouTube”.",
+    "ru": "Все видео размещены на YouTube. Если встроенный проигрыватель недоступен, выберите «Смотреть на YouTube».",
+    "vi": "Tất cả video đều được lưu trữ trên YouTube. Nếu trình phát nhúng không hoạt động, hãy chọn “Xem trên YouTube”."
   },
   "LESS SETUP. MORE VICE CITY.": {
     "pl": "MNIEJ INSTALOWANIA. WIĘCEJ VICE CITY.",
@@ -661,7 +825,9 @@
     "fr": "MOINS DE PRÉPARATIFS. PLUS DE VICE CITY.",
     "es": "MENOS PREPARATIVOS. MÁS VICE CITY.",
     "tr": "DAHA AZ KURULUM. DAHA ÇOK VICE CITY.",
-    "pt-BR": "MENOS CONFIGURAÇÃO. MAIS VICE CITY."
+    "pt-BR": "MENOS CONFIGURAÇÃO. MAIS VICE CITY.",
+    "ru": "МЕНЬШЕ НАСТРОЕК. БОЛЬШЕ ВАЙС-СИТИ.",
+    "vi": "CÀI ĐẶT NHANH. THỎA SỨC KHÁM PHÁ VICE CITY."
   },
   "One place to install, manage updates, look after your saves and launch the game.": {
     "pl": "Jedno miejsce do instalacji, aktualizacji, tworzenia kopii zapisów i uruchamiania gry.",
@@ -669,7 +835,9 @@
     "fr": "Un seul outil pour installer, gérer les mises à jour, sauvegarder vos parties et lancer le jeu.",
     "es": "Un solo lugar para instalar, gestionar actualizaciones, cuidar tus partidas guardadas e iniciar el juego.",
     "tr": "Kurmak, güncellemeleri yönetmek, kayıtlarınızla ilgilenmek ve oyunu başlatmak için tek bir yer.",
-    "pt-BR": "Instale o jogo, gerencie atualizações, cuide dos seus jogos salvos e comece a jogar em um só lugar."
+    "pt-BR": "Instale o jogo, gerencie atualizações, cuide dos seus jogos salvos e comece a jogar em um só lugar.",
+    "ru": "Устанавливайте и обновляйте игру, управляйте сохранениями и запускайте reVCS в одном приложении.",
+    "vi": "Cài đặt, cập nhật, quản lý các bản lưu và khởi chạy game ngay trong một ứng dụng."
   },
   "Quick mode for the essentials": {
     "pl": "Tryb Quick — najważniejsze funkcje",
@@ -677,7 +845,9 @@
     "fr": "Mode Quick pour l’essentiel",
     "es": "Modo Quick para lo esencial",
     "tr": "Temel işlemler için Hızlı mod",
-    "pt-BR": "Modo rápido para o essencial"
+    "pt-BR": "Modo rápido para o essencial",
+    "ru": "Быстрый режим для основных действий",
+    "vi": "Chế độ Nhanh cho các thao tác cơ bản"
   },
   "Extended mode for more control": {
     "pl": "Tryb Extended — więcej kontroli",
@@ -685,7 +855,9 @@
     "fr": "Mode Extended pour plus de contrôle",
     "es": "Modo Extended para mayor control",
     "tr": "Daha fazla kontrol için Gelişmiş mod",
-    "pt-BR": "Modo avançado para ter mais controle"
+    "pt-BR": "Modo avançado para ter mais controle",
+    "ru": "Расширенный режим для тонкой настройки",
+    "vi": "Chế độ Mở rộng để tùy chỉnh chi tiết"
   },
   "Local packages and offline installation": {
     "pl": "Pakiety lokalne i instalacja offline",
@@ -693,7 +865,9 @@
     "fr": "Paquets locaux et installation hors ligne",
     "es": "Paquetes locales e instalación sin conexión",
     "tr": "Yerel paketler ve çevrim dışı kurulum",
-    "pt-BR": "Pacotes locais e instalação offline"
+    "pt-BR": "Pacotes locais e instalação offline",
+    "ru": "Локальные пакеты и установка без интернета",
+    "vi": "Gói cài đặt cục bộ và cài đặt ngoại tuyến"
   },
   "Optional PCSX2 texture-pack import": {
     "pl": "Opcjonalny import paczek tekstur PCSX2",
@@ -701,7 +875,9 @@
     "fr": "Import facultatif de packs de textures PCSX2",
     "es": "Importación opcional de paquetes de texturas PCSX2",
     "tr": "İsteğe bağlı PCSX2 doku paketi içe aktarma",
-    "pt-BR": "Importação opcional de pacotes de texturas do PCSX2"
+    "pt-BR": "Importação opcional de pacotes de texturas do PCSX2",
+    "ru": "Импорт наборов текстур PCSX2 по желанию",
+    "vi": "Tùy chọn nhập gói kết cấu PCSX2"
   },
   "THE ACTUAL WINDOWS APP": {
     "pl": "TAK WYGLĄDA APLIKACJA NA WINDOWS",
@@ -709,7 +885,9 @@
     "fr": "L’APPLICATION WINDOWS",
     "es": "LA APLICACIÓN REAL PARA WINDOWS",
     "tr": "GERÇEK WINDOWS UYGULAMASI",
-    "pt-BR": "O APLICATIVO NO WINDOWS"
+    "pt-BR": "O APLICATIVO NO WINDOWS",
+    "ru": "ПРИЛОЖЕНИЕ ДЛЯ WINDOWS",
+    "vi": "ỨNG DỤNG TRÊN WINDOWS"
   },
   "reVCS Manager with Quick and Extended modes, installation controls and version information.": {
     "pl": "reVCS Manager z trybami Quick i Extended, opcjami instalacji i informacjami o wersji.",
@@ -717,7 +895,9 @@
     "fr": "reVCS Manager avec les modes Quick et Extended, les commandes d’installation et les informations de version.",
     "es": "reVCS Manager con los modos Quick y Extended, controles de instalación e información de versión.",
     "tr": "Hızlı ve Gelişmiş modları, kurulum kontrolleri ve sürüm bilgileriyle reVCS Manager.",
-    "pt-BR": "reVCS Manager com os modos rápido e avançado, controles de instalação e informações da versão."
+    "pt-BR": "reVCS Manager com os modos rápido e avançado, controles de instalação e informações da versão.",
+    "ru": "Окно reVCS Manager с быстрым и расширенным режимами, настройками установки и сведениями о версии.",
+    "vi": "Giao diện reVCS Manager với chế độ Nhanh và Mở rộng, các tùy chọn cài đặt và thông tin phiên bản."
   },
   "reVCS Manager 1.35.18 · Test build 9.45": {
     "pl": "reVCS Manager 1.35.18 · Wersja testowa 9.45",
@@ -725,7 +905,9 @@
     "fr": "reVCS Manager 1.35.18 · Version de test 9.45",
     "es": "reVCS Manager 1.35.18 · Versión de prueba 9.45",
     "tr": "reVCS Manager 1.35.18 · Test sürümü 9.45",
-    "pt-BR": "reVCS Manager 1.35.18 · Versão de teste 9.45"
+    "pt-BR": "reVCS Manager 1.35.18 · Versão de teste 9.45",
+    "ru": "reVCS Manager 1.35.18 · Тестовая сборка 9.45",
+    "vi": "reVCS Manager 1.35.18 · Bản thử nghiệm 9.45"
   },
   "Bring your PS2 copy.": {
     "pl": "Przygotuj swoją kopię na PS2.",
@@ -733,7 +915,9 @@
     "fr": "Préparez votre exemplaire PS2.",
     "es": "Prepara tu copia de PS2.",
     "tr": "PS2 kopyanızı getirin.",
-    "pt-BR": "Separe sua cópia para PS2."
+    "pt-BR": "Separe sua cópia para PS2.",
+    "ru": "Подготовьте копию для PS2",
+    "vi": "Chuẩn bị bản game PS2"
   },
   "Have your own Vice City Stories PS2 ISO or extracted disc folder ready. Keep the extracted folder structure intact.": {
     "pl": "Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Zachowaj oryginalną strukturę katalogów.",
@@ -741,7 +925,9 @@
     "fr": "Préparez votre propre ISO PS2 de Vice City Stories ou le dossier extrait du disque. Conservez sa structure intacte.",
     "es": "Prepara tu propia ISO de Vice City Stories para PS2 o la carpeta extraída del disco. Mantén intacta la estructura de carpetas.",
     "tr": "Kendi Vice City Stories PS2 ISO dosyanızı veya çıkarılmış disk klasörünüzü hazır bulundurun. Çıkarılmış klasör yapısını bozmayın.",
-    "pt-BR": "Tenha em mãos a ISO ou a pasta extraída da sua cópia de Vice City Stories para PS2. Preserve a estrutura de pastas do disco."
+    "pt-BR": "Tenha em mãos a ISO ou a pasta extraída da sua cópia de Vice City Stories para PS2. Preserve a estrutura de pastas do disco.",
+    "ru": "Вам понадобится ваш ISO-образ Vice City Stories для PS2 или папка с содержимым диска. Сохраните исходную структуру папок.",
+    "vi": "Bạn cần tệp ISO của Vice City Stories trên PS2 hoặc thư mục đã trích xuất từ đĩa của mình. Giữ nguyên cấu trúc thư mục gốc."
   },
   "Let Manager do the work.": {
     "pl": "Resztą zajmie się Manager.",
@@ -749,7 +935,9 @@
     "fr": "Laissez Manager s’en charger.",
     "es": "Deja que Manager se encargue.",
     "tr": "Gerisini Manager'a bırakın.",
-    "pt-BR": "Deixe o Manager cuidar disso."
+    "pt-BR": "Deixe o Manager cuidar disso.",
+    "ru": "Запустите Manager",
+    "vi": "Mở Manager"
   },
   "Source files are read locally and stay unchanged. Conversion compatibility is checked per resource; a different language file does not automatically reject the whole disc.": {
     "pl": "Pliki źródłowe są odczytywane lokalnie i pozostają niezmienione. Zgodność konwersji jest sprawdzana osobno dla każdego zasobu; inny plik językowy nie oznacza automatycznego odrzucenia całej płyty.",
@@ -757,7 +945,9 @@
     "fr": "Les fichiers source sont lus localement et restent inchangés. La compatibilité est vérifiée ressource par ressource ; un fichier de langue différent ne fait pas automatiquement rejeter tout le disque.",
     "es": "Los archivos de origen se leen localmente y no se modifican. La compatibilidad se comprueba por recurso; un archivo de idioma distinto no provoca el rechazo automático de todo el disco.",
     "tr": "Kaynak dosyalar yerel olarak okunur ve değiştirilmez. Dönüştürme uyumluluğu her kaynak için ayrı ayrı denetlenir; farklı bir dil dosyası tüm diskin otomatik olarak reddedilmesine yol açmaz.",
-    "pt-BR": "O programa lê os arquivos de origem localmente e os mantém intactos. A compatibilidade é verificada por recurso. Um arquivo de idioma diferente não invalida o disco inteiro."
+    "pt-BR": "O programa lê os arquivos de origem localmente e os mantém intactos. A compatibilidade é verificada por recurso. Um arquivo de idioma diferente não invalida o disco inteiro.",
+    "ru": "Программа читает исходные файлы на вашем компьютере и не изменяет их. Проверка выполняется для каждого ресурса отдельно, поэтому отличие в одном языковом файле само по себе не мешает использовать диск.",
+    "vi": "Manager đọc các tệp nguồn trên máy của bạn và giữ nguyên nội dung. Từng tài nguyên được kiểm tra riêng, vì vậy một tệp ngôn ngữ khác biệt không khiến cả đĩa bị từ chối."
   },
   "New installation": {
     "pl": "Nowa instalacja",
@@ -765,7 +955,9 @@
     "fr": "Première installation",
     "es": "Nueva instalación",
     "tr": "Yeni kurulum",
-    "pt-BR": "Nova instalação"
+    "pt-BR": "Nova instalação",
+    "ru": "Первая установка",
+    "vi": "Cài đặt mới"
   },
   "Full offline ZIP": {
     "pl": "Pełny ZIP offline",
@@ -773,15 +965,9 @@
     "fr": "ZIP hors ligne complet",
     "es": "ZIP completo sin conexión",
     "tr": "Tam çevrimdışı ZIP",
-    "pt-BR": "ZIP completo offline"
-  },
-  "550.7 MiB": {
-    "pl": "550,7 MiB",
-    "de": "550,7 MiB",
-    "fr": "550,7 MiB",
-    "es": "550,7 MiB",
-    "tr": "550,7 MiB",
-    "pt-BR": "550.7 MiB"
+    "pt-BR": "ZIP completo offline",
+    "ru": "Полный ZIP для установки без сети",
+    "vi": "ZIP ngoại tuyến đầy đủ"
   },
   "Already installed?": {
     "pl": "Masz już grę?",
@@ -789,31 +975,9 @@
     "fr": "Jeu déjà installé ?",
     "es": "¿Ya tienes el juego?",
     "tr": "Oyun yüklü mü?",
-    "pt-BR": "Já instalou o jogo?"
-  },
-  "30.7 MiB": {
-    "pl": "30,7 MiB",
-    "de": "30,7 MiB",
-    "fr": "30,7 MiB",
-    "es": "30,7 MiB",
-    "tr": "30,7 MiB",
-    "pt-BR": "30.7 MiB"
-  },
-  "245.2 MiB": {
-    "pl": "245,2 MiB",
-    "de": "245,2 MiB",
-    "fr": "245,2 MiB",
-    "es": "245,2 MiB",
-    "tr": "245,2 MiB",
-    "pt-BR": "245.2 MiB"
-  },
-  "52.3 MiB": {
-    "pl": "52,3 MiB",
-    "de": "52,3 MiB",
-    "fr": "52,3 MiB",
-    "es": "52,3 MiB",
-    "tr": "52,3 MiB",
-    "pt-BR": "52.3 MiB"
+    "pt-BR": "Já instalou o jogo?",
+    "ru": "Уже установили игру?",
+    "vi": "Bạn đã cài game?"
   },
   "Files and checksums": {
     "pl": "Pliki i sumy kontrolne",
@@ -821,7 +985,9 @@
     "fr": "Fichiers et sommes de contrôle",
     "es": "Archivos y sumas de verificación",
     "tr": "Dosyalar ve sağlama toplamları",
-    "pt-BR": "Arquivos e somas de verificação"
+    "pt-BR": "Arquivos e somas de verificação",
+    "ru": "Файлы и контрольные суммы",
+    "vi": "Tệp và mã kiểm tra"
   },
   "9.3 ZIP": {
     "pl": "9.3 ZIP",
@@ -829,7 +995,9 @@
     "fr": "9.3 ZIP",
     "es": "9.3 ZIP",
     "tr": "9.3 ZIP",
-    "pt-BR": "ZIP da versão 9.3"
+    "pt-BR": "ZIP da versão 9.3",
+    "ru": "ZIP версии 9.3",
+    "vi": "ZIP bản 9.3"
   },
   "Update 9.4": {
     "pl": "Update 9.4",
@@ -837,7 +1005,9 @@
     "fr": "Update 9.4",
     "es": "Update 9.4",
     "tr": "Update 9.4",
-    "pt-BR": "Atualização 9.4"
+    "pt-BR": "Atualização 9.4",
+    "ru": "Обновление 9.4",
+    "vi": "Bản cập nhật 9.4"
   },
   "Free distribution": {
     "pl": "Darmowa dystrybucja",
@@ -845,7 +1015,9 @@
     "fr": "Distribution gratuite",
     "es": "Distribución gratuita",
     "tr": "Ücretsiz dağıtım",
-    "pt-BR": "Distribuição gratuita"
+    "pt-BR": "Distribuição gratuita",
+    "ru": "Бесплатное распространение",
+    "vi": "Phân phối miễn phí"
   },
   "reVCS is completely free.": {
     "pl": "reVCS jest całkowicie darmowe.",
@@ -853,7 +1025,9 @@
     "fr": "reVCS est entièrement gratuit.",
     "es": "reVCS es totalmente gratuito.",
     "tr": "reVCS tamamen ücretsizdir.",
-    "pt-BR": "O reVCS é totalmente gratuito."
+    "pt-BR": "O reVCS é totalmente gratuito.",
+    "ru": "reVCS полностью бесплатна.",
+    "vi": "reVCS hoàn toàn miễn phí."
   },
   "reVCS is a free, unofficial fan project. If someone charged you for the game or its installer, that was not an official reVCS distribution.": {
     "pl": "reVCS to darmowy, nieoficjalny projekt fanowski. Jeśli ktoś pobrał od Ciebie opłatę za grę lub jej instalator, nie była to oficjalna dystrybucja reVCS.",
@@ -861,7 +1035,9 @@
     "fr": "reVCS est un projet de fans gratuit et non officiel. Si quelqu’un vous a fait payer le jeu ou son installateur, il ne s’agissait pas d’une distribution officielle de reVCS.",
     "es": "reVCS es un proyecto de fans gratuito y no oficial. Si alguien te cobró por el juego o su instalador, no era una distribución oficial de reVCS.",
     "tr": "reVCS ücretsiz ve resmî olmayan bir hayran projesidir. Biri sizden oyun veya yükleyicisi için ücret aldıysa, bu resmî bir reVCS dağıtımı değildir.",
-    "pt-BR": "O reVCS é um projeto gratuito e não oficial feito por fãs. Se alguém cobrou pelo jogo ou pelo instalador, essa distribuição não era oficial."
+    "pt-BR": "O reVCS é um projeto gratuito e não oficial feito por fãs. Se alguém cobrou pelo jogo ou pelo instalador, essa distribuição não era oficial.",
+    "ru": "reVCS — бесплатный неофициальный фанатский проект. Если с вас взяли деньги за игру или установщик, вы получили их из неофициального источника.",
+    "vi": "reVCS là dự án miễn phí, không chính thức do người hâm mộ thực hiện. Nếu bạn đã trả tiền cho game hoặc bộ cài, bạn đã tải từ một nguồn không chính thức."
   },
   "You must provide your own PS2 game files.": {
     "pl": "Musisz dostarczyć własne pliki gry na PS2.",
@@ -869,7 +1045,9 @@
     "fr": "Vous devez fournir vos propres fichiers du jeu PS2.",
     "es": "Debes aportar tus propios archivos del juego de PS2.",
     "tr": "Kendi PS2 oyun dosyalarınızı sağlamanız gerekir.",
-    "pt-BR": "Você precisa dos arquivos da sua própria cópia do jogo para PS2."
+    "pt-BR": "Você precisa dos arquivos da sua própria cópia do jogo para PS2.",
+    "ru": "Вам нужны файлы вашей копии игры для PS2.",
+    "vi": "Bạn cần cung cấp các tệp từ bản PS2 của mình."
   },
   "Release notes": {
     "pl": "Historia zmian",
@@ -877,7 +1055,9 @@
     "fr": "Notes de version",
     "es": "Notas de versión",
     "tr": "Sürüm notları",
-    "pt-BR": "Notas de versão"
+    "pt-BR": "Notas de versão",
+    "ru": "История изменений",
+    "vi": "Lịch sử cập nhật"
   },
   "BEFORE YOU HIT THE STREETS": {
     "pl": "ZANIM WYJEDZIESZ NA ULICE",
@@ -885,7 +1065,9 @@
     "fr": "AVANT DE PRENDRE LA ROUTE",
     "es": "ANTES DE SALIR A LA CALLE",
     "tr": "SOKAKLARA ÇIKMADAN ÖNCE",
-    "pt-BR": "ANTES DE IR PARA AS RUAS"
+    "pt-BR": "ANTES DE IR PARA AS RUAS",
+    "ru": "ПЕРЕД ПОЕЗДКОЙ ПО ГОРОДУ",
+    "vi": "TRƯỚC KHI XUỐNG PHỐ"
   },
   "A few things": {
     "pl": "Kilka rzeczy,",
@@ -893,7 +1075,9 @@
     "fr": "Quelques points",
     "es": "Algunas cosas",
     "tr": "Bilmeniz gereken",
-    "pt-BR": "Perguntas"
+    "pt-BR": "Perguntas",
+    "ru": "Что стоит",
+    "vi": "Những điều"
   },
   "to know.": {
     "pl": "które warto wiedzieć.",
@@ -901,7 +1085,9 @@
     "fr": "à connaître.",
     "es": "que debes saber.",
     "tr": "birkaç şey.",
-    "pt-BR": "frequentes"
+    "pt-BR": "frequentes",
+    "ru": "знать",
+    "vi": "cần biết"
   },
   "Is reVCS free?": {
     "pl": "Czy reVCS jest darmowe?",
@@ -909,7 +1095,9 @@
     "fr": "reVCS est-il gratuit ?",
     "es": "¿reVCS es gratuito?",
     "tr": "reVCS ücretsiz mi?",
-    "pt-BR": "O reVCS é gratuito?"
+    "pt-BR": "O reVCS é gratuito?",
+    "ru": "reVCS бесплатна?",
+    "vi": "reVCS có miễn phí không?"
   },
   "Yes. reVCS and its installer are distributed for free. You must supply your own copy of Grand Theft Auto: Vice City Stories for PS2.": {
     "pl": "Tak. reVCS i jego instalator są udostępniane za darmo. Musisz posiadać własną kopię Grand Theft Auto: Vice City Stories na PS2.",
@@ -917,7 +1105,9 @@
     "fr": "Oui. reVCS et son installateur sont distribués gratuitement. Vous devez fournir votre propre exemplaire de Grand Theft Auto: Vice City Stories sur PS2.",
     "es": "Sí. reVCS y su instalador se distribuyen gratis. Debes aportar tu propia copia de Grand Theft Auto: Vice City Stories para PS2.",
     "tr": "Evet. reVCS ve yükleyicisi ücretsiz olarak dağıtılır. Grand Theft Auto: Vice City Stories'in PS2 sürümüne ait kendi kopyanızı sağlamanız gerekir.",
-    "pt-BR": "Sim. O reVCS e o instalador são gratuitos. Você precisa da sua própria cópia de Grand Theft Auto: Vice City Stories para PS2."
+    "pt-BR": "Sim. O reVCS e o instalador são gratuitos. Você precisa da sua própria cópia de Grand Theft Auto: Vice City Stories para PS2.",
+    "ru": "Да. Игра и установщик распространяются бесплатно. Нужна ваша копия Grand Theft Auto: Vice City Stories для PS2.",
+    "vi": "Có. reVCS và bộ cài đều miễn phí. Bạn cần có bản Grand Theft Auto: Vice City Stories dành cho PS2 của mình."
   },
   "Is reVCS an emulator?": {
     "pl": "Czy reVCS jest emulatorem?",
@@ -925,7 +1115,9 @@
     "fr": "reVCS est-il un émulateur ?",
     "es": "¿reVCS es un emulador?",
     "tr": "reVCS bir emülatör mü?",
-    "pt-BR": "O reVCS é um emulador?"
+    "pt-BR": "O reVCS é um emulador?",
+    "ru": "reVCS — это эмулятор?",
+    "vi": "reVCS có phải là trình giả lập không?"
   },
   "No. reVCS is a native PC project built on reVC and librw. It reconstructs game systems and uses original PS2 game data provided by the user.": {
     "pl": "Nie. reVCS to natywny projekt na PC oparty na reVC i librw. Odtwarza systemy gry i korzysta z oryginalnych danych PS2 dostarczonych przez użytkownika.",
@@ -933,7 +1125,9 @@
     "fr": "Non. reVCS est un projet PC natif fondé sur reVC et librw. Il reconstruit les systèmes du jeu et utilise les données PS2 originales fournies par l’utilisateur.",
     "es": "No. reVCS es un proyecto nativo para PC basado en reVC y librw. Reconstruye los sistemas del juego y utiliza los datos originales de PS2 aportados por el usuario.",
     "tr": "Hayır. reVCS, reVC ve librw üzerine kurulu yerel bir PC projesidir. Oyun sistemlerini yeniden inşa eder ve kullanıcının sağladığı orijinal PS2 oyun verilerini kullanır.",
-    "pt-BR": "Não. É um projeto nativo para PC, baseado no reVC e no librw. Ele recria os sistemas do jogo e usa os dados originais da sua cópia para PS2."
+    "pt-BR": "Não. É um projeto nativo para PC, baseado no reVC e no librw. Ele recria os sistemas do jogo e usa os dados originais da sua cópia para PS2.",
+    "ru": "Нет. reVCS — порт для ПК на базе reVC и librw. Он воссоздаёт игровые системы и использует оригинальные данные из вашей копии игры для PS2.",
+    "vi": "Không. reVCS chạy trực tiếp trên PC, dựa trên reVC và librw. Dự án tái hiện các hệ thống của game và sử dụng dữ liệu gốc từ bản PS2 mà bạn cung cấp."
   },
   "Do I need the original game?": {
     "pl": "Czy potrzebuję oryginalnej gry?",
@@ -941,7 +1135,9 @@
     "fr": "Faut-il le jeu original ?",
     "es": "¿Necesito el juego original?",
     "tr": "Orijinal oyuna ihtiyacım var mı?",
-    "pt-BR": "Preciso do jogo original?"
+    "pt-BR": "Preciso do jogo original?",
+    "ru": "Нужна ли оригинальная игра?",
+    "vi": "Tôi có cần bản game gốc không?"
   },
   "Yes. Supply your own Vice City Stories PS2 ISO or extracted disc folder. Manager converts those files locally. The installer does not include a PS2 disc image.": {
     "pl": "Tak. Przygotuj własny obraz ISO Vice City Stories na PS2 lub katalog z zawartością płyty. Manager konwertuje te pliki lokalnie. Ani ta strona, ani pakiet startowy nie zawierają obrazu płyty PS2.",
@@ -949,7 +1145,9 @@
     "fr": "Oui. Fournissez votre propre ISO PS2 de Vice City Stories ou le dossier extrait du disque. Manager convertit ces fichiers localement. Ni ce site ni le kit de démarrage ne fournissent d’image disque PS2.",
     "es": "Sí. Aporta tu propia ISO de Vice City Stories para PS2 o la carpeta extraída del disco. Manager convierte esos archivos localmente. Ni esta web ni el kit de arranque proporcionan una imagen del disco de PS2.",
     "tr": "Evet. Kendi Vice City Stories PS2 ISO dosyanızı veya çıkarılmış disk klasörünüzü sağlayın. Manager bu dosyaları yerel olarak dönüştürür. Ne bu web sitesi ne de kurulum paketi bir PS2 disk kalıbı sağlar.",
-    "pt-BR": "Sim. Forneça a ISO ou a pasta extraída da sua cópia de Vice City Stories para PS2. O Manager converte os arquivos no seu computador. O instalador não inclui uma imagem do disco de PS2."
+    "pt-BR": "Sim. Forneça a ISO ou a pasta extraída da sua cópia de Vice City Stories para PS2. O Manager converte os arquivos no seu computador. O instalador não inclui uma imagem do disco de PS2.",
+    "ru": "Да. Укажите свой ISO-образ Vice City Stories для PS2 или папку с содержимым диска. Manager преобразует файлы на вашем компьютере. Образ диска в установщик не входит.",
+    "vi": "Có. Hãy chọn tệp ISO của Vice City Stories trên PS2 hoặc thư mục đã trích xuất từ đĩa. Manager chuyển đổi các tệp ngay trên máy của bạn. Bộ cài không kèm tệp ảnh đĩa PS2."
   },
   "Which PS2 versions can I use?": {
     "pl": "Z których wersji PS2 mogę korzystać?",
@@ -957,7 +1155,9 @@
     "fr": "Quelles versions PS2 sont utilisables ?",
     "es": "¿Qué versiones de PS2 puedo usar?",
     "tr": "Hangi PS2 sürümlerini kullanabilirim?",
-    "pt-BR": "Quais versões de PS2 posso usar?"
+    "pt-BR": "Quais versões de PS2 posso usar?",
+    "ru": "Какие версии для PS2 подходят?",
+    "vi": "Tôi có thể dùng những bản PS2 nào?"
   },
   "The conversion work includes EU, US and Polish-modified source testing. A full EU installation was qualified for Setup 1.33; US and Polish sources passed resource-conversion checks. Other discs are checked by their resources rather than a fixed whole-ISO hash list. This does not guarantee every modified disc will convert.": {
     "pl": "Testy konwersji obejmują źródła EU, US i zmodyfikowane polskie wydanie. Pełną instalację EU zweryfikowano z Setup 1.33; źródła US i polskie przeszły testy konwersji zasobów. Inne płyty są sprawdzane według zasobów, a nie stałej listy sum całych obrazów ISO. Nie gwarantuje to konwersji każdej zmodyfikowanej płyty.",
@@ -965,7 +1165,9 @@
     "fr": "Les tests de conversion couvrent les sources EU, US et une version modifiée en polonais. Une installation EU complète a été validée avec Setup 1.33 ; les sources US et polonaises ont passé les contrôles de conversion des ressources. Les autres disques sont vérifiés par ressource plutôt que par une liste fixe d’empreintes ISO. La conversion de tous les disques modifiés n’est pas garantie.",
     "es": "Las pruebas de conversión incluyen fuentes EU, US y una versión modificada en polaco. Se validó una instalación EU completa con Setup 1.33; las fuentes US y polacas superaron las pruebas de conversión de recursos. Los demás discos se comprueban por sus recursos, no con una lista fija de hashes de ISO completas. Esto no garantiza la conversión de todos los discos modificados.",
     "tr": "Dönüştürme çalışmaları EU, US ve Lehçe olarak değiştirilmiş kaynaklarla yapılan testleri kapsar. Tam bir EU kurulumu Setup 1.33 için doğrulandı; US ve Lehçe kaynaklar kaynak dönüştürme denetimlerinden geçti. Diğer diskler, sabit bir tüm-ISO özet listesi yerine kaynaklarına göre denetlenir. Bu, değiştirilmiş her diskin dönüştürüleceğini garanti etmez.",
-    "pt-BR": "A conversão foi testada com as versões europeia, americana e uma versão modificada em polonês. O Setup 1.33 passou por uma instalação completa com a versão europeia. As outras duas passaram pelos testes de conversão de recursos. O instalador verifica os recursos de cada disco e não exige uma soma de verificação específica para a ISO inteira. Algumas modificações podem impedir a conversão."
+    "pt-BR": "A conversão foi testada com as versões europeia, americana e uma versão modificada em polonês. O Setup 1.33 passou por uma instalação completa com a versão europeia. As outras duas passaram pelos testes de conversão de recursos. O instalador verifica os recursos de cada disco e não exige uma soma de verificação específica para a ISO inteira. Algumas modificações podem impedir a conversão.",
+    "ru": "Мы проверяли европейскую, американскую и модифицированную польскую версии. В Setup 1.33 проверили полную установку европейской версии и преобразование ресурсов американской и польской версий. Для других дисков программа проверяет отдельные ресурсы. Совместимость со всеми модификациями не гарантируется.",
+    "vi": "Nhóm đã thử bản châu Âu, bản Mỹ và bản được chỉnh sửa sang tiếng Ba Lan. Setup 1.33 đã cài đặt thành công toàn bộ bản châu Âu và chuyển đổi được tài nguyên của bản Mỹ và bản Ba Lan. Với đĩa khác, bộ cài kiểm tra từng tài nguyên. Một số bản đã chỉnh sửa có thể không tương thích."
   },
   "Can I install without an internet connection?": {
     "pl": "Czy mogę zainstalować grę bez internetu?",
@@ -973,15 +1175,9 @@
     "fr": "Peut-on installer sans connexion Internet ?",
     "es": "¿Puedo instalar sin conexión a Internet?",
     "tr": "İnternet bağlantısı olmadan kurabilir miyim?",
-    "pt-BR": "Posso instalar sem internet?"
-  },
-  "Yes. The full offline ZIP contains all 13 converter components and the cumulative game update. Extract it and choose your local PS2 source in Manager.": {
-    "pl": "Tak. Pełny ZIP offline zawiera wszystkie 13 składników konwertera i aktualizację gry. Rozpakuj go i wybierz lokalne źródło PS2 w Managerze.",
-    "de": "Ja. Das vollständige Offline-ZIP enthält alle 13 Konverterkomponenten und das kumulative Spielupdate. Entpacke es und wähle deine lokale PS2-Quelle in Manager.",
-    "fr": "Oui. Le ZIP hors ligne contient les 13 composants et la mise à jour cumulative. Décompressez-le et sélectionnez votre source PS2 dans Manager.",
-    "es": "Sí. El ZIP sin conexión contiene los 13 componentes y la actualización acumulativa. Extráelo y elige tu fuente de PS2 en Manager.",
-    "tr": "Evet. Tam çevrimdışı ZIP, 13 dönüştürücü bileşeni ve birikimli güncellemeyi içerir. ZIP’i aç ve Manager’da yerel PS2 kaynağını seç.",
-    "pt-BR": "Sim. O ZIP completo offline inclui os 13 componentes do conversor e a atualização cumulativa do jogo. Extraia tudo e selecione no Manager a origem dos seus arquivos de PS2."
+    "pt-BR": "Posso instalar sem internet?",
+    "ru": "Можно установить игру без интернета?",
+    "vi": "Tôi có thể cài đặt mà không cần Internet không?"
   },
   "How do game and Manager updates work?": {
     "pl": "Jak działają aktualizacje gry i Manager?",
@@ -989,7 +1185,9 @@
     "fr": "Comment mettre à jour le jeu et Manager ?",
     "es": "¿Cómo se actualizan el juego y Manager?",
     "tr": "Oyun ve Manager güncellemeleri nasıl çalışır?",
-    "pt-BR": "Como atualizo o jogo e o Manager?"
+    "pt-BR": "Como atualizo o jogo e o Manager?",
+    "ru": "Как обновить игру и Manager?",
+    "vi": "Làm sao để cập nhật game và Manager?"
   },
   "Are texture packs included?": {
     "pl": "Czy paczki tekstur są dołączone?",
@@ -997,7 +1195,9 @@
     "fr": "Les packs de textures sont-ils inclus ?",
     "es": "¿Se incluyen paquetes de texturas?",
     "tr": "Doku paketleri dahil mi?",
-    "pt-BR": "O pacote inclui texturas personalizadas?"
+    "pt-BR": "O pacote inclui texturas personalizadas?",
+    "ru": "В комплект входят наборы текстур?",
+    "vi": "Bộ cài có kèm gói kết cấu không?"
   },
   "No. Optional PCSX2 replacement textures are user-supplied. Choose your compatible ZIP or 7z pack in Extended mode.": {
     "pl": "Nie. Opcjonalne tekstury zastępcze PCSX2 dostarcza użytkownik. W trybie Extended wybierz własną, zgodną paczkę ZIP lub 7z.",
@@ -1005,7 +1205,9 @@
     "fr": "Non. Les textures de remplacement PCSX2 sont facultatives et fournies par l’utilisateur. Choisissez votre pack ZIP ou 7z compatible en mode Extended.",
     "es": "No. Las texturas de reemplazo de PCSX2 son opcionales y las aporta el usuario. Elige tu paquete ZIP o 7z compatible en el modo Extended.",
     "tr": "Hayır. İsteğe bağlı PCSX2 değiştirme dokularını kullanıcı sağlar. Uyumlu ZIP veya 7z paketinizi Gelişmiş modda seçin.",
-    "pt-BR": "Não. As texturas de substituição do PCSX2 são opcionais. Selecione seu pacote compatível em ZIP ou 7z no modo avançado."
+    "pt-BR": "Não. As texturas de substituição do PCSX2 são opcionais. Selecione seu pacote compatível em ZIP ou 7z no modo avançado.",
+    "ru": "Нет. Можно добавить свои наборы текстур PCSX2. В расширенном режиме выберите совместимый архив ZIP или 7z.",
+    "vi": "Không. Bạn có thể dùng gói kết cấu thay thế dành cho PCSX2 của riêng mình. Chọn tệp ZIP hoặc 7z tương thích trong chế độ Mở rộng."
   },
   "Is this the finished game?": {
     "pl": "Czy to ukończona gra?",
@@ -1013,7 +1215,9 @@
     "fr": "Le jeu est-il terminé ?",
     "es": "¿Es el juego terminado?",
     "tr": "Bu, oyunun bitmiş hâli mi?",
-    "pt-BR": "Esta é a versão final do jogo?"
+    "pt-BR": "Esta é a versão final do jogo?",
+    "ru": "Разработка уже завершена?",
+    "vi": "Đây có phải là phiên bản hoàn chỉnh không?"
   },
   "What should I include in a bug report?": {
     "pl": "Co podać w zgłoszeniu błędu?",
@@ -1021,7 +1225,9 @@
     "fr": "Que faut-il inclure dans un rapport de bug ?",
     "es": "¿Qué incluyo en un informe de error?",
     "tr": "Hata raporuna neleri eklemeliyim?",
-    "pt-BR": "O que devo incluir ao relatar um erro?"
+    "pt-BR": "O que devo incluir ao relatar um erro?",
+    "ru": "Что указать в отчёте об ошибке?",
+    "vi": "Tôi cần ghi gì khi báo lỗi?"
   },
   "Describe the steps, your game and Manager versions, source-disc edition and what you expected. Include the relevant log and a short recording if useful. Remove personal information before sharing logs.": {
     "pl": "Opisz kroki, wersje gry i Manager, wydanie płyty źródłowej oraz oczekiwany rezultat. Dołącz odpowiedni log i krótkie nagranie, jeśli pomoże. Usuń dane osobowe przed udostępnieniem logów.",
@@ -1029,7 +1235,9 @@
     "fr": "Décrivez les étapes, les versions du jeu et de Manager, l’édition du disque source et le résultat attendu. Joignez le journal concerné et, si utile, une courte vidéo. Retirez les données personnelles des journaux avant de les partager.",
     "es": "Describe los pasos, las versiones del juego y de Manager, la edición del disco de origen y el resultado esperado. Incluye el registro pertinente y una grabación breve si resulta útil. Elimina los datos personales antes de compartir registros.",
     "tr": "Adımları, oyun ve Manager sürümlerinizi, kaynak diskin sürümünü ve ne beklediğinizi açıklayın. İlgili günlük dosyasını ve faydalı olacaksa kısa bir video kaydını ekleyin. Günlükleri paylaşmadan önce kişisel bilgileri kaldırın.",
-    "pt-BR": "Descreva como reproduzir o problema, as versões do jogo e do Manager, a edição do disco e o resultado esperado. Se ajudar, inclua o registro relevante e um vídeo curto. Remova os dados pessoais antes de compartilhar os registros."
+    "pt-BR": "Descreva como reproduzir o problema, as versões do jogo e do Manager, a edição do disco e o resultado esperado. Se ajudar, inclua o registro relevante e um vídeo curto. Remova os dados pessoais antes de compartilhar os registros.",
+    "ru": "Укажите версии игры и Manager, издание диска, последовательность действий и ожидаемый результат. По возможности приложите журнал и короткое видео. Удалите личные данные из журналов перед отправкой.",
+    "vi": "Hãy nêu các bước tái hiện lỗi, phiên bản game và Manager, phiên bản đĩa gốc và kết quả bạn mong đợi. Nếu cần, hãy đính kèm nhật ký và video ngắn. Xóa thông tin cá nhân khỏi nhật ký trước khi chia sẻ."
   },
   "Open an installer issue": {
     "pl": "Zgłoś problem z instalatorem",
@@ -1037,7 +1245,9 @@
     "fr": "Signaler un problème d’installation",
     "es": "Informar de un problema del instalador",
     "tr": "Yükleyici için hata kaydı aç",
-    "pt-BR": "Relatar problema no instalador"
+    "pt-BR": "Relatar problema no instalador",
+    "ru": "Сообщить об ошибке установщика",
+    "vi": "Báo lỗi bộ cài"
   },
   "FROM THE COMMUNITY, FOR THE COMMUNITY": {
     "pl": "OD SPOŁECZNOŚCI DLA SPOŁECZNOŚCI",
@@ -1045,7 +1255,9 @@
     "fr": "PAR LA COMMUNAUTÉ, POUR LA COMMUNAUTÉ",
     "es": "DE LA COMUNIDAD, PARA LA COMUNIDAD",
     "tr": "TOPLULUKTAN, TOPLULUK İÇİN",
-    "pt-BR": "DA COMUNIDADE, PARA A COMUNIDADE"
+    "pt-BR": "DA COMUNIDADE, PARA A COMUNIDADE",
+    "ru": "ОТ СООБЩЕСТВА ДЛЯ СООБЩЕСТВА",
+    "vi": "TỪ CỘNG ĐỒNG, VÌ CỘNG ĐỒNG"
   },
   "A love letter to Vice City Stories.": {
     "pl": "Z miłości do Vice City Stories.",
@@ -1053,7 +1265,9 @@
     "fr": "Une lettre d’amour à Vice City Stories.",
     "es": "Una carta de amor a Vice City Stories.",
     "tr": "Vice City Stories'e bir aşk mektubu.",
-    "pt-BR": "Uma carta de amor a Vice City Stories."
+    "pt-BR": "Uma carta de amor a Vice City Stories.",
+    "ru": "С любовью к Vice City Stories.",
+    "vi": "Gửi trọn tình yêu đến Vice City Stories."
   },
   "reVCS is an independent fan project led by": {
     "pl": "reVCS to niezależny projekt fanowski, który prowadzi",
@@ -1061,7 +1275,9 @@
     "fr": "reVCS est un projet de fans indépendant dirigé par",
     "es": "reVCS es un proyecto de fans independiente dirigido por",
     "tr": "reVCS,",
-    "pt-BR": "O reVCS é um projeto independente de fãs liderado por"
+    "pt-BR": "O reVCS é um projeto independente de fãs liderado por",
+    "ru": "reVCS — независимый фанатский проект под руководством",
+    "vi": "reVCS là dự án độc lập của người hâm mộ do"
   },
   ". AI coding agents and an AI assistant in the browser contribute to research, implementation, tooling and testing, building on the community’s tools, knowledge and feedback.": {
     "pl": ". Agenci programujący AI i asystent AI w przeglądarce wspierają badania, implementację, narzędzia i testy, korzystając z narzędzi, wiedzy i opinii społeczności.",
@@ -1069,7 +1285,9 @@
     "fr": ". Des agents de programmation IA et un assistant IA dans le navigateur contribuent à la recherche, à l’implémentation, aux outils et aux tests, en s’appuyant sur les outils, les connaissances et les retours de la communauté.",
     "es": ". Los agentes de programación con IA y un asistente de IA en el navegador contribuyen a la investigación, la implementación, las herramientas y las pruebas, apoyándose en las herramientas, el conocimiento y las opiniones de la comunidad.",
     "tr": "liderliğinde yürütülen bağımsız bir hayran projesidir. Yapay zekâ kodlama ajanları ve tarayıcıdaki bir yapay zekâ asistanı; topluluğun araçları, bilgisi ve geri bildirimleri üzerine inşa ederek araştırma, uygulama, araç geliştirme ve testlere katkıda bulunur.",
-    "pt-BR": ". Agentes de programação com IA e um assistente de IA no navegador ajudam na pesquisa, implementação, criação de ferramentas e testes, aproveitando as ferramentas, o conhecimento e as sugestões da comunidade."
+    "pt-BR": ". Agentes de programação com IA e um assistente de IA no navegador ajudam na pesquisa, implementação, criação de ferramentas e testes, aproveitando as ferramentas, o conhecimento e as sugestões da comunidade.",
+    "ru": ". ИИ-агенты для программирования и ИИ-помощник в браузере участвуют в исследованиях, разработке, создании инструментов и тестировании. В основе этой работы лежат знания, инструменты и отзывы сообщества.",
+    "vi": "dẫn dắt. Các tác nhân AI hỗ trợ lập trình và trợ lý AI trong trình duyệt cùng tham gia nghiên cứu, phát triển, xây dựng công cụ và kiểm thử dựa trên kiến thức, công cụ và phản hồi của cộng đồng."
   },
   "None of this would exist without the people who created Vice City Stories, or the community's years of hard work, patient reverse engineering and freely shared knowledge. With deep gratitude to:": {
     "pl": "Nic z tego nie powstałoby bez twórców Vice City Stories ani wieloletniej pracy społeczności, cierpliwej inżynierii wstecznej i swobodnego dzielenia się wiedzą. Z głęboką wdzięcznością dla:",
@@ -1077,7 +1295,9 @@
     "fr": "Rien de tout cela n’existerait sans les créateurs de Vice City Stories, ni sans les années de travail, la rétro-ingénierie patiente et les connaissances librement partagées par la communauté. Un immense merci à :",
     "es": "Nada de esto existiría sin los creadores de Vice City Stories ni los años de trabajo, la paciente ingeniería inversa y el conocimiento compartido libremente por la comunidad. Con profundo agradecimiento a:",
     "tr": "Vice City Stories'i yaratan insanlar ve topluluğun yıllar süren emeği, sabırlı tersine mühendisliği ve özgürce paylaştığı bilgi olmasaydı bunların hiçbiri var olmazdı. Derin şükranlarımızla:",
-    "pt-BR": "Nada disso existiria sem os criadores de Vice City Stories e sem os anos de dedicação, engenharia reversa e conhecimento compartilhado pela comunidade. Nosso agradecimento especial a"
+    "pt-BR": "Nada disso existiria sem os criadores de Vice City Stories e sem os anos de dedicação, engenharia reversa e conhecimento compartilhado pela comunidade. Nosso agradecimento especial a",
+    "ru": "За этим проектом стоят создатели Vice City Stories и годы работы сообщества по изучению игры. Спасибо всем, кто делился своими открытиями. Особая благодарность этим командам и участникам.",
+    "vi": "Dự án này thành hình nhờ những người đã tạo nên Vice City Stories cùng nhiều năm nghiên cứu, phân tích mã và chia sẻ kiến thức của cộng đồng. Xin chân thành cảm ơn tất cả những người đã đóng góp."
   },
   "Rockstar Games, Rockstar Leeds and Rockstar North": {
     "pl": "Rockstar Games, Rockstar Leeds i Rockstar North",
@@ -1085,7 +1305,9 @@
     "fr": "Rockstar Games, Rockstar Leeds et Rockstar North",
     "es": "Rockstar Games, Rockstar Leeds y Rockstar North",
     "tr": "Rockstar Games, Rockstar Leeds ve Rockstar North",
-    "pt-BR": "Rockstar Games, Rockstar Leeds e Rockstar North"
+    "pt-BR": "Rockstar Games, Rockstar Leeds e Rockstar North",
+    "ru": "Rockstar Games, Rockstar Leeds и Rockstar North",
+    "vi": "Rockstar Games, Rockstar Leeds và Rockstar North"
   },
   "For creating Grand Theft Auto: Vice City Stories, the game we love and the inspiration for this community project.": {
     "pl": "Za stworzenie Grand Theft Auto: Vice City Stories — gry, którą kochamy i która zainspirowała ten projekt.",
@@ -1093,7 +1315,9 @@
     "fr": "Pour Grand Theft Auto: Vice City Stories, le jeu que nous aimons et qui a inspiré ce projet communautaire.",
     "es": "Por crear Grand Theft Auto: Vice City Stories, el juego que nos encanta y que inspiró este proyecto comunitario.",
     "tr": "Sevdiğimiz oyun ve bu topluluk projesinin ilham kaynağı olan Grand Theft Auto: Vice City Stories'i yarattıkları için.",
-    "pt-BR": "Por criarem Grand Theft Auto: Vice City Stories, o jogo que amamos e que inspirou este projeto da comunidade."
+    "pt-BR": "Por criarem Grand Theft Auto: Vice City Stories, o jogo que amamos e que inspirou este projeto da comunidade.",
+    "ru": "За Grand Theft Auto: Vice City Stories, нашу любимую игру, которая вдохновила нас на этот проект.",
+    "vi": "Đã tạo nên Grand Theft Auto: Vice City Stories, tựa game chúng tôi yêu thích và là nguồn cảm hứng cho dự án này."
   },
   "The re3 / reVC teams and contributors": {
     "pl": "Zespoły i współtwórcy re3 / reVC",
@@ -1101,7 +1325,9 @@
     "fr": "Les équipes et contributeurs de re3 / reVC",
     "es": "Los equipos y colaboradores de re3 / reVC",
     "tr": "re3 / reVC ekipleri ve katkıcıları",
-    "pt-BR": "Equipes e colaboradores do re3 e do reVC"
+    "pt-BR": "Equipes e colaboradores do re3 e do reVC",
+    "ru": "Команды re3 и reVC и все участники этих проектов",
+    "vi": "Các nhóm và cộng tác viên của re3 và reVC"
   },
   "For the reverse-engineered GTA foundations that made this work possible.": {
     "pl": "Za odtworzone podstawy GTA, dzięki którym ta praca była możliwa.",
@@ -1109,7 +1335,9 @@
     "fr": "Pour les fondations GTA issues de la rétro-ingénierie qui ont rendu ce travail possible.",
     "es": "Por las bases de GTA reconstruidas mediante ingeniería inversa que hicieron posible este trabajo.",
     "tr": "Bu çalışmayı mümkün kılan, tersine mühendislikle elde edilmiş GTA temelleri için.",
-    "pt-BR": "Pelas bases de GTA obtidas por engenharia reversa que tornaram este trabalho possível."
+    "pt-BR": "Pelas bases de GTA obtidas por engenharia reversa que tornaram este trabalho possível.",
+    "ru": "За исследование и восстановление кода GTA, на котором основан наш проект.",
+    "vi": "Đã phân tích và tái tạo nền tảng của GTA, giúp dự án này trở thành hiện thực."
   },
   "aap and the": {
     "pl": "aap oraz",
@@ -1117,7 +1345,9 @@
     "fr": "aap et",
     "es": "aap y",
     "tr": "aap ve",
-    "pt-BR": "aap e os"
+    "pt-BR": "aap e os",
+    "ru": "aap, команды",
+    "vi": "aap, nhóm"
   },
   "contributors": {
     "pl": "— współtwórcy",
@@ -1125,7 +1355,9 @@
     "fr": "— contributeurs",
     "es": "— colaboradores",
     "tr": "katkıcıları",
-    "pt-BR": "colaboradores"
+    "pt-BR": "colaboradores",
+    "ru": "и соавторы",
+    "vi": "và các cộng tác viên"
   },
   "For rendering, understanding Stories formats and converting the original game data.": {
     "pl": "Za renderowanie, poznanie formatów Stories i konwersję oryginalnych danych gry.",
@@ -1133,7 +1365,9 @@
     "fr": "Pour le rendu, la compréhension des formats Stories et la conversion des données originales.",
     "es": "Por el renderizado, el estudio de los formatos de Stories y la conversión de los datos originales.",
     "tr": "Görüntü işleme, Stories formatlarının çözümlenmesi ve orijinal oyun verilerinin dönüştürülmesi için.",
-    "pt-BR": "Pela renderização, pelo estudo dos formatos de Stories e pela conversão dos dados originais do jogo."
+    "pt-BR": "Pela renderização, pelo estudo dos formatos de Stories e pela conversão dos dados originais do jogo.",
+    "ru": "За работу над графикой, изучение форматов Stories и инструменты преобразования игровых данных.",
+    "vi": "Đã nghiên cứu kỹ thuật kết xuất, định dạng dữ liệu của dòng Stories và cách chuyển đổi dữ liệu game gốc."
   },
   "The": {
     "pl": "",
@@ -1141,7 +1375,9 @@
     "fr": "",
     "es": "",
     "tr": "",
-    "pt-BR": ""
+    "pt-BR": "",
+    "ru": "Команда",
+    "vi": "Nhóm"
   },
   "For reverse-engineered San Andreas systems and shared engine research.": {
     "pl": "Za odtworzone systemy San Andreas i udostępnione badania silnika.",
@@ -1149,7 +1385,9 @@
     "fr": "Pour les systèmes de San Andreas reconstruits et les recherches partagées sur le moteur.",
     "es": "Por los sistemas de San Andreas reconstruidos y la investigación compartida sobre el motor.",
     "tr": "Tersine mühendislikle elde edilen San Andreas sistemleri ve paylaşılan motor araştırmaları için.",
-    "pt-BR": "Pela engenharia reversa dos sistemas de San Andreas e pela pesquisa sobre o motor do jogo."
+    "pt-BR": "Pela engenharia reversa dos sistemas de San Andreas e pela pesquisa sobre o motor do jogo.",
+    "ru": "За восстановление игровых систем San Andreas и открытые исследования движка.",
+    "vi": "Đã phân tích các hệ thống của San Andreas và chia sẻ kết quả nghiên cứu về engine."
   },
   "jessicanataliagta and the": {
     "pl": "jessicanataliagta oraz",
@@ -1157,7 +1395,9 @@
     "fr": "jessicanataliagta et",
     "es": "jessicanataliagta y",
     "tr": "jessicanataliagta ve",
-    "pt-BR": "jessicanataliagta e os"
+    "pt-BR": "jessicanataliagta e os",
+    "ru": "jessicanataliagta, команда",
+    "vi": "jessicanataliagta, nhóm"
   },
   "For PSP static recompilation and VCS research and reference work.": {
     "pl": "Za statyczną rekompilację PSP oraz badania i materiały referencyjne VCS.",
@@ -1165,7 +1405,9 @@
     "fr": "Pour la recompilation statique PSP et les recherches et références sur VCS.",
     "es": "Por la recompilación estática de PSP y el trabajo de investigación y referencia de VCS.",
     "tr": "PSP statik yeniden derleme ile VCS araştırma ve referans çalışmaları için.",
-    "pt-BR": "Pela recompilação estática de PSP e pelas pesquisas e referências de VCS."
+    "pt-BR": "Pela recompilação estática de PSP e pelas pesquisas e referências de VCS.",
+    "ru": "За статическую перекомпиляцию для PSP и исследования Vice City Stories.",
+    "vi": "Đã nghiên cứu phương pháp biên dịch lại tĩnh cho PSP và cung cấp tư liệu tham khảo về VCS."
   },
   "BlackLineInteractive and the": {
     "pl": "BlackLineInteractive oraz",
@@ -1173,7 +1415,9 @@
     "fr": "BlackLineInteractive et",
     "es": "BlackLineInteractive y",
     "tr": "BlackLineInteractive ve",
-    "pt-BR": "BlackLineInteractive e os"
+    "pt-BR": "BlackLineInteractive e os",
+    "ru": "BlackLineInteractive, команда",
+    "vi": "BlackLineInteractive, nhóm"
   },
   "For PS2 recompilation research and the shared Silent Hill Origins / GTA VCS reference project.": {
     "pl": "Za badania nad rekompilacją PS2 i wspólny projekt referencyjny Silent Hill Origins / GTA VCS.",
@@ -1181,7 +1425,9 @@
     "fr": "Pour les recherches sur la recompilation PS2 et le projet de référence partagé Silent Hill Origins / GTA VCS.",
     "es": "Por la investigación sobre recompilación de PS2 y el proyecto de referencia compartido de Silent Hill Origins / GTA VCS.",
     "tr": "PS2 yeniden derleme araştırmaları ve paylaşılan Silent Hill Origins / GTA VCS referans projesi için.",
-    "pt-BR": "Pela pesquisa sobre recompilação de PS2 e pelo projeto de referência de Silent Hill Origins e GTA VCS."
+    "pt-BR": "Pela pesquisa sobre recompilação de PS2 e pelo projeto de referência de Silent Hill Origins e GTA VCS.",
+    "ru": "За исследования перекомпиляции для PS2 и открытый проект по Silent Hill Origins и GTA VCS.",
+    "vi": "Đã nghiên cứu phương pháp biên dịch lại cho PS2 và chia sẻ dự án tham khảo về Silent Hill Origins và GTA VCS."
   },
   "gothamor and the": {
     "pl": "gothamor oraz",
@@ -1189,7 +1435,9 @@
     "fr": "gothamor et",
     "es": "gothamor y",
     "tr": "gothamor ve",
-    "pt-BR": "gothamor e os"
+    "pt-BR": "gothamor e os",
+    "ru": "gothamor, команда",
+    "vi": "gothamor, nhóm"
   },
   "For the PS2 VCS recompilation and a valuable reference for original-game behavior.": {
     "pl": "Za rekompilację VCS na PS2 i cenny punkt odniesienia dla zachowania oryginalnej gry.",
@@ -1197,7 +1445,9 @@
     "fr": "Pour la recompilation PS2 de VCS et une référence précieuse sur le comportement du jeu original.",
     "es": "Por la recompilación de VCS para PS2 y una valiosa referencia del comportamiento del juego original.",
     "tr": "PS2 VCS yeniden derlemesi ve orijinal oyun davranışı için değerli bir referans olduğu için.",
-    "pt-BR": "Pela recompilação de VCS para PS2 e pela referência valiosa sobre o comportamento do jogo original."
+    "pt-BR": "Pela recompilação de VCS para PS2 e pela referência valiosa sobre o comportamento do jogo original.",
+    "ru": "За перекомпиляцию версии VCS для PS2 и возможность сверить поведение игры с оригиналом.",
+    "vi": "Đã biên dịch lại VCS trên PS2 và cung cấp tài liệu quý để đối chiếu cách hoạt động của game gốc."
   },
   "For shared work on physics and frame-rate-independent timing.": {
     "pl": "Za wspólne prace nad fizyką i czasem niezależnym od liczby klatek.",
@@ -1205,7 +1455,9 @@
     "fr": "Pour le travail partagé sur la physique et le timing indépendant du nombre d’images par seconde.",
     "es": "Por el trabajo compartido en física y temporización independiente de la tasa de fotogramas.",
     "tr": "Fizik ve kare hızından bağımsız zamanlama üzerine paylaşılan çalışmalar için.",
-    "pt-BR": "Pelo trabalho compartilhado em física e temporização independente da taxa de quadros."
+    "pt-BR": "Pelo trabalho compartilhado em física e temporização independente da taxa de quadros.",
+    "ru": "За совместную работу над физикой и расчётом времени независимо от частоты кадров.",
+    "vi": "Đã cùng nghiên cứu vật lý và cách tính thời gian độc lập với tốc độ khung hình."
   },
   "For the physics library used in this build.": {
     "pl": "Za bibliotekę fizyki używaną w tej wersji.",
@@ -1213,7 +1465,9 @@
     "fr": "Pour la bibliothèque physique utilisée dans cette version.",
     "es": "Por la biblioteca de física utilizada en esta versión.",
     "tr": "Bu sürümde kullanılan fizik kütüphanesi için.",
-    "pt-BR": "Pela biblioteca de física usada nesta versão."
+    "pt-BR": "Pela biblioteca de física usada nesta versão.",
+    "ru": "За физическую библиотеку, которую использует эта версия.",
+    "vi": "Đã phát triển thư viện vật lý được sử dụng trong phiên bản này."
   },
   "community": {
     "pl": "— społeczność",
@@ -1221,7 +1475,9 @@
     "fr": "— communauté",
     "es": "— comunidad",
     "tr": "topluluğu",
-    "pt-BR": "comunidade"
+    "pt-BR": "comunidade",
+    "ru": "и его сообщество",
+    "vi": "và cộng đồng"
   },
   "For shared scripting documentation and research.": {
     "pl": "Za udostępnioną dokumentację skryptów i badania.",
@@ -1229,7 +1485,9 @@
     "fr": "Pour la documentation et les recherches partagées sur les scripts.",
     "es": "Por la documentación y la investigación compartidas sobre scripts.",
     "tr": "Paylaşılan betik belgeleri ve araştırmaları için.",
-    "pt-BR": "Pela documentação e pesquisa sobre scripts."
+    "pt-BR": "Pela documentação e pesquisa sobre scripts.",
+    "ru": "За общедоступную документацию и исследования игровых скриптов.",
+    "vi": "Đã chia sẻ tài liệu và kết quả nghiên cứu về lập trình kịch bản."
   },
   "For PS2 research and texture tooling that support the wider community.": {
     "pl": "Za badania PS2 i narzędzia tekstur wspierające całą społeczność.",
@@ -1237,7 +1495,9 @@
     "fr": "Pour les recherches PS2 et les outils de textures au service de la communauté.",
     "es": "Por la investigación sobre PS2 y las herramientas de texturas que ayudan a la comunidad.",
     "tr": "Daha geniş topluluğu destekleyen PS2 araştırmaları ve doku araçları için.",
-    "pt-BR": "Pelas pesquisas sobre o PS2 e pelas ferramentas de texturas que ajudam toda a comunidade."
+    "pt-BR": "Pelas pesquisas sobre o PS2 e pelas ferramentas de texturas que ajudam toda a comunidade.",
+    "ru": "За исследования PS2 и инструменты для работы с текстурами, полезные всему сообществу.",
+    "vi": "Đã nghiên cứu PS2 và xây dựng công cụ xử lý kết cấu cho cộng đồng."
   },
   "and": {
     "pl": "i",
@@ -1245,7 +1505,9 @@
     "fr": "et",
     "es": "y",
     "tr": "ve",
-    "pt-BR": "e"
+    "pt-BR": "e",
+    "ru": "и",
+    "vi": "và"
   },
   "For the audio and compression libraries behind the project.": {
     "pl": "Za biblioteki dźwięku i kompresji wykorzystywane w projekcie.",
@@ -1253,7 +1515,9 @@
     "fr": "Pour les bibliothèques audio et de compression utilisées par le projet.",
     "es": "Por las bibliotecas de audio y compresión del proyecto.",
     "tr": "Projenin arkasındaki ses ve sıkıştırma kütüphaneleri için.",
-    "pt-BR": "Pelas bibliotecas de áudio e compressão usadas no projeto."
+    "pt-BR": "Pelas bibliotecas de áudio e compressão usadas no projeto.",
+    "ru": "За библиотеки для работы со звуком и сжатия данных.",
+    "vi": "Đã cung cấp các thư viện âm thanh và nén dữ liệu cho dự án."
   },
   "Modders, reverse engineers, texture-pack creators, testers and players": {
     "pl": "Modderzy, badacze inżynierii wstecznej, twórcy paczek tekstur, testerzy i gracze",
@@ -1261,7 +1525,9 @@
     "fr": "Moddeurs, spécialistes de la rétro-ingénierie, créateurs de textures, testeurs et joueurs",
     "es": "Modders, investigadores de ingeniería inversa, creadores de texturas, testers y jugadores",
     "tr": "Mod yapımcıları, tersine mühendisler, doku paketi yaratıcıları, test edenler ve oyuncular",
-    "pt-BR": "Modders, especialistas em engenharia reversa, criadores de pacotes de texturas, testadores e jogadores"
+    "pt-BR": "Modders, especialistas em engenharia reversa, criadores de pacotes de texturas, testadores e jogadores",
+    "ru": "Моддеры, исследователи игры, авторы текстур, тестировщики и игроки",
+    "vi": "Các tác giả bản mod, kỹ sư phân tích mã, người tạo gói kết cấu, người kiểm thử và người chơi"
   },
   "For sharing discoveries, reporting bugs and keeping Vice City Stories alive.": {
     "pl": "Za dzielenie się odkryciami, zgłaszanie błędów i podtrzymywanie życia Vice City Stories.",
@@ -1269,7 +1535,9 @@
     "fr": "Pour les découvertes partagées, les rapports de bugs et pour faire vivre Vice City Stories.",
     "es": "Por compartir descubrimientos, informar de errores y mantener vivo Vice City Stories.",
     "tr": "Keşiflerini paylaştıkları, hata bildirdikleri ve Vice City Stories'i yaşattıkları için.",
-    "pt-BR": "Por compartilharem descobertas, relatarem erros e manterem Vice City Stories vivo."
+    "pt-BR": "Por compartilharem descobertas, relatarem erros e manterem Vice City Stories vivo.",
+    "ru": "За то, что делитесь открытиями, сообщаете об ошибках и сохраняете жизнь в Vice City Stories.",
+    "vi": "Đã chia sẻ những khám phá mới, báo lỗi và tiếp tục giữ lửa cho Vice City Stories."
   },
   "“To the GTA modding and reverse-engineering community: without your hard work, the tools you build and the knowledge you share, reVCS would not be possible. Thank you, from the bottom of my heart.": {
     "pl": "„Do społeczności modderskiej i badaczy inżynierii wstecznej GTA: bez Waszej ciężkiej pracy, tworzonych narzędzi i dzielenia się wiedzą reVCS nie byłoby możliwe. Dziękuję Wam z całego serca.",
@@ -1277,7 +1545,9 @@
     "fr": "« À la communauté du modding et de la rétro-ingénierie GTA : sans votre travail, les outils que vous créez et les connaissances que vous partagez, reVCS ne serait pas possible. Merci du fond du cœur.",
     "es": "«A la comunidad de modding e ingeniería inversa de GTA: sin vuestro esfuerzo, las herramientas que creáis y el conocimiento que compartís, reVCS no sería posible. Gracias de todo corazón.",
     "tr": "“GTA modlama ve tersine mühendislik topluluğuna: Emeğiniz, geliştirdiğiniz araçlar ve paylaştığınız bilgi olmasaydı reVCS mümkün olmazdı. Kalbimin derinliklerinden teşekkür ederim.",
-    "pt-BR": "“À comunidade de modding e engenharia reversa de GTA, nosso mais sincero agradecimento. Sem o trabalho de vocês, as ferramentas que criam e o conhecimento que compartilham, o reVCS não seria possível. Muito obrigado, de coração."
+    "pt-BR": "“À comunidade de modding e engenharia reversa de GTA, nosso mais sincero agradecimento. Sem o trabalho de vocês, as ferramentas que criam e o conhecimento que compartilham, o reVCS não seria possível. Muito obrigado, de coração.",
+    "ru": "«Всем, кто создаёт моды для GTA и изучает её код, огромное спасибо. Без вашего труда, ваших инструментов и знаний, которыми вы делитесь, reVCS не было бы. Благодарю вас от всего сердца.",
+    "vi": "“Gửi cộng đồng làm mod và phân tích mã GTA. Những nỗ lực, công cụ và kiến thức mà các bạn chia sẻ đã giúp reVCS trở thành hiện thực. Tôi chân thành cảm ơn các bạn."
   },
   "love": {
     "pl": "miłość",
@@ -1285,7 +1555,9 @@
     "fr": "amour",
     "es": "amor",
     "tr": "sevgiyle",
-    "pt-BR": "amor"
+    "pt-BR": "amor",
+    "ru": "любовь",
+    "vi": "yêu thương"
   },
   "reVCS video player": {
     "pl": "Odtwarzacz filmów reVCS",
@@ -1293,7 +1565,9 @@
     "fr": "Lecteur vidéo reVCS",
     "es": "Reproductor de vídeo de reVCS",
     "tr": "reVCS video oynatıcısı",
-    "pt-BR": "Player de vídeo do reVCS"
+    "pt-BR": "Player de vídeo do reVCS",
+    "ru": "Видеопроигрыватель reVCS",
+    "vi": "Trình phát video reVCS"
   },
   "Close video": {
     "pl": "Zamknij film",
@@ -1301,7 +1575,9 @@
     "fr": "Fermer la vidéo",
     "es": "Cerrar vídeo",
     "tr": "Videoyu kapat",
-    "pt-BR": "Fechar vídeo"
+    "pt-BR": "Fechar vídeo",
+    "ru": "Закрыть видео",
+    "vi": "Đóng video"
   },
   "Made by fans.": {
     "pl": "Stworzone przez fanów.",
@@ -1309,7 +1585,9 @@
     "fr": "Créé par des fans.",
     "es": "Creado por fans.",
     "tr": "Hayranlar tarafından yapıldı.",
-    "pt-BR": "Feito por fãs."
+    "pt-BR": "Feito por fãs.",
+    "ru": "Сделано фанатами.",
+    "vi": "Do người hâm mộ thực hiện."
   },
   "For another trip around the block.": {
     "pl": "Na kolejną rundę po mieście.",
@@ -1317,7 +1595,9 @@
     "fr": "Pour un nouveau tour du quartier.",
     "es": "Para otra vuelta por el barrio.",
     "tr": "Mahallede bir tur daha atmak için.",
-    "pt-BR": "Para mais uma volta pelo quarteirão."
+    "pt-BR": "Para mais uma volta pelo quarteirão.",
+    "ru": "Чтобы ещё раз прокатиться по городу.",
+    "vi": "Để ta lại được dạo một vòng thành phố."
   },
   "▷ Replay intro": {
     "pl": "▷ Odtwórz intro",
@@ -1325,7 +1605,9 @@
     "fr": "▷ Revoir l’intro",
     "es": "▷ Repetir intro",
     "tr": "▷ Girişi tekrar oynat",
-    "pt-BR": "▷ Rever introdução"
+    "pt-BR": "▷ Rever introdução",
+    "ru": "▷ Повторить заставку",
+    "vi": "▷ Xem lại đoạn mở đầu"
   },
   "Credits": {
     "pl": "Podziękowania",
@@ -1333,7 +1615,9 @@
     "fr": "Remerciements",
     "es": "Agradecimientos",
     "tr": "Emeği geçenler",
-    "pt-BR": "Créditos"
+    "pt-BR": "Créditos",
+    "ru": "Благодарности",
+    "vi": "Lời cảm ơn"
   },
   "Back to top": {
     "pl": "Wróć na górę",
@@ -1341,7 +1625,9 @@
     "fr": "Retour en haut",
     "es": "Volver arriba",
     "tr": "Başa dön",
-    "pt-BR": "Voltar ao topo"
+    "pt-BR": "Voltar ao topo",
+    "ru": "Наверх",
+    "vi": "Về đầu trang"
   },
   "UNOFFICIAL FAN PROJECT. Grand Theft Auto, Vice City Stories and original game artwork belong to Rockstar Games and Take-Two Interactive. This project is not affiliated with, sponsored by or endorsed by them.": {
     "pl": "NIEOFICJALNY PROJEKT FANOWSKI. Grand Theft Auto, Vice City Stories i oryginalne ilustracje z gry należą do Rockstar Games i Take-Two Interactive. Projekt nie jest z nimi powiązany, sponsorowany ani przez nie zatwierdzony.",
@@ -1349,7 +1635,9 @@
     "fr": "PROJET DE FANS NON OFFICIEL. Grand Theft Auto, Vice City Stories et les illustrations originales appartiennent à Rockstar Games et Take-Two Interactive. Ce projet n’est ni affilié à ces sociétés, ni sponsorisé ou approuvé par elles.",
     "es": "PROYECTO DE FANS NO OFICIAL. Grand Theft Auto, Vice City Stories y las ilustraciones originales pertenecen a Rockstar Games y Take-Two Interactive. Este proyecto no está afiliado a estas empresas, ni patrocinado ni respaldado por ellas.",
     "tr": "RESMÎ OLMAYAN HAYRAN PROJESİ. Grand Theft Auto, Vice City Stories ve orijinal oyun görselleri Rockstar Games ve Take-Two Interactive'e aittir. Bu proje onlarla bağlantılı değildir; onlar tarafından desteklenmemekte veya onaylanmamaktadır.",
-    "pt-BR": "PROJETO NÃO OFICIAL DE FÃS. Grand Theft Auto, Vice City Stories e a arte original do jogo pertencem à Rockstar Games e à Take-Two Interactive. Este projeto não tem vínculo com essas empresas nem recebe patrocínio ou aprovação delas."
+    "pt-BR": "PROJETO NÃO OFICIAL DE FÃS. Grand Theft Auto, Vice City Stories e a arte original do jogo pertencem à Rockstar Games e à Take-Two Interactive. Este projeto não tem vínculo com essas empresas nem recebe patrocínio ou aprovação delas.",
+    "ru": "НЕОФИЦИАЛЬНЫЙ ФАНАТСКИЙ ПРОЕКТ. Grand Theft Auto, Vice City Stories и оригинальные иллюстрации игры принадлежат Rockstar Games и Take-Two Interactive. Проект не связан с этими компаниями и не получает от них финансирования или одобрения.",
+    "vi": "DỰ ÁN KHÔNG CHÍNH THỨC CỦA NGƯỜI HÂM MỘ. Grand Theft Auto, Vice City Stories và hình ảnh gốc của game thuộc về Rockstar Games và Take-Two Interactive. Dự án không liên kết với các công ty này và không được họ tài trợ hay chứng thực."
   },
   "VICE CITY, ON YOUR PC.": {
     "pl": "VICE CITY NA TWOIM PC.",
@@ -1357,39 +1645,9 @@
     "fr": "VICE CITY, SUR VOTRE PC.",
     "es": "VICE CITY, EN TU PC.",
     "tr": "VICE CITY, PC'NİZDE.",
-    "pt-BR": "VICE CITY NO SEU PC."
-  },
-  "Extract the entire ZIP into a writable folder. Keep the Tools folder and any BIN files beside reVCS Manager.exe. Choose your PS2 source and an empty destination in the wizard.": {
-    "pl": "Rozpakuj cały ZIP do folderu z prawem zapisu. Zostaw folder Tools i pliki BIN obok reVCS Manager.exe. W kreatorze wybierz źródło PS2 i pusty folder docelowy.",
-    "de": "Entpacke die ganze ZIP-Datei in einen beschreibbaren Ordner. Lass den Ordner Tools und alle BIN-Dateien neben reVCS Manager.exe. Wähle im Assistenten deine PS2-Quelle und einen leeren Zielordner.",
-    "fr": "Extrayez le ZIP complet dans un dossier accessible en écriture. Laissez le dossier Tools et les fichiers BIN à côté de reVCS Manager.exe. Dans l’assistant, choisissez la source PS2 et un dossier de destination vide.",
-    "es": "Extrae todo el ZIP en una carpeta con permisos de escritura. Mantén la carpeta Tools y los archivos BIN junto a reVCS Manager.exe. En el asistente, elige el origen de PS2 y una carpeta de destino vacía.",
-    "tr": "ZIP dosyasının tamamını yazılabilir bir klasöre çıkarın. Tools klasörünü ve BIN dosyalarını reVCS Manager.exe ile aynı yerde tutun. Sihirbazda PS2 kaynağınızı ve boş bir hedef klasör seçin.",
-    "pt-BR": "Extraia todo o ZIP em uma pasta com permissão de gravação. Mantenha a pasta Tools e os arquivos BIN junto de reVCS Manager.exe. No assistente, selecione a origem dos dados de PS2 e uma pasta de destino vazia."
-  },
-  "Play Update 9.45": {
-    "pl": "Zagraj w 9.45",
-    "de": "Update 9.45 spielen",
-    "fr": "Jouez à la version 9.45",
-    "es": "Juega a la versión 9.45",
-    "tr": "9.45 sürümünü oynayın",
-    "pt-BR": "Jogue a versão 9.45"
-  },
-  "Both kits install 9.45 directly. When conversion finishes, choose Play in Manager. Use the settings icon on the button to adjust launch options.": {
-    "pl": "Obie paczki instalują od razu 9.45. Po konwersji wybierz Graj w Managerze. Ikona na przycisku otwiera opcje uruchamiania.",
-    "de": "Beide Pakete installieren direkt 9.45. Wähle nach der Konvertierung im Manager „Spielen“. Das Symbol auf der Schaltfläche öffnet die Startoptionen.",
-    "fr": "Les deux packs installent directement la version 9.45. À la fin de la conversion, cliquez sur Jouer. L’icône sur le bouton ouvre les options de lancement.",
-    "es": "Los dos paquetes instalan directamente la versión 9.45. Tras la conversión, pulsa Jugar en el Manager. El icono del botón abre las opciones de inicio.",
-    "tr": "Her iki paket de doğrudan 9.45 sürümünü kurar. Dönüştürme bitince Manager’da Oyna’yı seçin. Düğmedeki simge başlatma seçeneklerini açar.",
-    "pt-BR": "Os dois pacotes instalam a versão 9.45 diretamente. Após a conversão, escolha Jogar no Manager. O ícone no botão abre as opções de inicialização."
-  },
-  "Lightweight downloads the missing files when you start installation. Full Offline includes all 13 converter components and the cumulative update.": {
-    "pl": "Lekka paczka pobiera brakujące pliki po rozpoczęciu instalacji. Pełna paczka offline zawiera wszystkie 13 składników konwertera i aktualizację zbiorczą.",
-    "de": "Die kleine Version lädt fehlende Dateien beim Installationsstart. Das Offline-Paket enthält alle 13 Konverterkomponenten und das kumulative Update.",
-    "fr": "La version légère télécharge les fichiers manquants au début de l’installation. La version hors ligne inclut les 13 composants du convertisseur et la mise à jour cumulative.",
-    "es": "El paquete ligero descarga los archivos que faltan al iniciar la instalación. El paquete sin conexión incluye los 13 componentes del conversor y la actualización acumulativa.",
-    "tr": "Hafif paket, kurulum başladığında eksik dosyaları indirir. Tam çevrimdışı paket, 13 dönüştürücü bileşenini ve toplu güncellemeyi içerir.",
-    "pt-BR": "O pacote leve baixa os arquivos que faltam ao iniciar a instalação. O pacote completo offline inclui os 13 componentes do conversor e a atualização cumulativa."
+    "pt-BR": "VICE CITY NO SEU PC.",
+    "ru": "ВАЙС-СИТИ НА ВАШЕМ ПК.",
+    "vi": "VICE CITY TRÊN PC CỦA BẠN."
   },
   "Lightweight ZIP": {
     "pl": "Lekki ZIP",
@@ -1397,39 +1655,9 @@
     "fr": "ZIP léger",
     "es": "ZIP ligero",
     "tr": "Hafif ZIP",
-    "pt-BR": "ZIP leve"
-  },
-  "Choose the game ZIP for your current version and open it in Manager. Both game updates include Manager 1.35.20. The last download updates only Manager.": {
-    "pl": "Wybierz ZIP dla swojej wersji gry i otwórz go w Managerze. Obie aktualizacje gry zawierają Managera 1.35.20. Ostatni plik aktualizuje tylko Managera.",
-    "de": "Öffne die passende ZIP-Datei für deine Spielversion im Manager. Beide Spielupdates enthalten Manager 1.35.20. Der letzte Download aktualisiert nur den Manager.",
-    "fr": "Ouvrez dans Manager le ZIP adapté à votre version du jeu. Les deux mises à jour incluent Manager 1.35.20. Le dernier fichier met uniquement Manager à jour.",
-    "es": "Abre en el Manager el ZIP que corresponda a tu versión. Ambas actualizaciones del juego incluyen el Manager 1.35.20. La última descarga solo actualiza el Manager.",
-    "tr": "Manager’da oyun sürümünüze uygun ZIP dosyasını açın. İki oyun güncellemesi de Manager 1.35.20’yi içerir. Son dosya yalnızca Manager’ı günceller.",
-    "pt-BR": "Abra no Manager o ZIP para a versão do seu jogo. As duas atualizações do jogo incluem o Manager 1.35.20. O último arquivo atualiza apenas o Manager."
-  },
-  "Cumulative · 8 to 9.3 → 9.45": {
-    "pl": "Zbiorcza · 8 do 9.3 → 9.45",
-    "de": "Kumulativ · 8 bis 9.3 → 9.45",
-    "fr": "Cumulative · 8 à 9.3 → 9.45",
-    "es": "Acumulativa · 8 a 9.3 → 9.45",
-    "tr": "Toplu · 8 ila 9.3 → 9.45",
-    "pt-BR": "Cumulativa · 8 a 9.3 → 9.45"
-  },
-  "Manager only · 1.35.20": {
-    "pl": "Tylko Manager · 1.35.20",
-    "de": "Nur Manager · 1.35.20",
-    "fr": "Manager seul · 1.35.20",
-    "es": "Solo Manager · 1.35.20",
-    "tr": "Yalnızca Manager · 1.35.20",
-    "pt-BR": "Só o Manager · 1.35.20"
-  },
-  "On the welcome page, check for Manager and game updates. You can also choose a local update ZIP. To change automatic checks, open Advanced in Extended mode.": {
-    "pl": "Na ekranie powitalnym sprawdź aktualizacje Managera i gry. Możesz też wybrać lokalny ZIP. Automatyczne sprawdzanie ustawisz w opcjach zaawansowanych trybu rozszerzonego.",
-    "de": "Auf der Startseite kannst du nach Updates für Manager und Spiel suchen oder eine lokale ZIP-Datei auswählen. Die automatische Suche findest du im erweiterten Modus unter Erweitert.",
-    "fr": "Sur la page d’accueil, recherchez les mises à jour de Manager et du jeu. Vous pouvez aussi choisir un ZIP local. Les vérifications automatiques se règlent dans les paramètres avancés du mode étendu.",
-    "es": "Busca actualizaciones del Manager y del juego en la pantalla de inicio. También puedes elegir un ZIP local. Para cambiar las comprobaciones automáticas, abre los ajustes avanzados en el modo extendido.",
-    "tr": "Karşılama sayfasında Manager ve oyun güncellemelerini denetleyin. Yerel bir ZIP dosyası da seçebilirsiniz. Otomatik denetim ayarları genişletilmiş modun gelişmiş ayarlarındadır.",
-    "pt-BR": "Na tela inicial, procure atualizações do Manager e do jogo. Você também pode escolher um ZIP local. Para mudar a verificação automática, abra as configurações avançadas no modo estendido."
+    "pt-BR": "ZIP leve",
+    "ru": "Лёгкий ZIP",
+    "vi": "ZIP gọn nhẹ"
   },
   "No. This is a fan project in active alpha development. The game and Manager have separate updates, and the community continues to test each release.": {
     "pl": "Nie. Projekt jest rozwijany przez fanów i jest na etapie alfa. Gra i Manager mają osobne aktualizacje, a społeczność testuje kolejne wydania.",
@@ -1437,23 +1665,9 @@
     "fr": "Non. Ce projet de fans est en phase alpha. Le jeu et Manager ont des mises à jour distinctes. La communauté teste chaque version.",
     "es": "No. Es un proyecto de fans en fase alfa. El juego y el Manager se actualizan por separado y la comunidad prueba cada versión.",
     "tr": "Hayır. Hayranların geliştirdiği proje alfa aşamasında. Oyun ve Manager ayrı güncellemeler alıyor ve topluluk her sürümü test ediyor.",
-    "pt-BR": "Não. Este é um projeto de fãs em fase alfa. O jogo e o Manager têm atualizações separadas, e a comunidade continua testando cada versão."
-  },
-  "SHA-256 · Cumulative · 8 to 9.3 → 9.45": {
-    "pl": "SHA-256 · Zbiorcza · 8 do 9.3 → 9.45",
-    "de": "SHA-256 · Kumulativ · 8 bis 9.3 → 9.45",
-    "fr": "SHA-256 · Cumulative · 8 à 9.3 → 9.45",
-    "es": "SHA-256 · Acumulativa · 8 a 9.3 → 9.45",
-    "tr": "SHA-256 · Toplu · 8 ila 9.3 → 9.45",
-    "pt-BR": "SHA-256 · Cumulativa · 8 a 9.3 → 9.45"
-  },
-  "Get Manager 1.35.20": {
-    "pl": "Pobierz Manager 1.35.20",
-    "de": "Manager 1.35.20 herunterladen",
-    "fr": "Télécharger Manager 1.35.20",
-    "es": "Descargar Manager 1.35.20",
-    "tr": "Manager 1.35.20’yı indir",
-    "pt-BR": "Baixar o Manager 1.35.20"
+    "pt-BR": "Não. Este é um projeto de fãs em fase alfa. O jogo e o Manager têm atualizações separadas, e a comunidade continua testando cada versão.",
+    "ru": "Нет. Это фанатский проект на стадии активной альфа-разработки. Игра и Manager обновляются отдельно, а сообщество помогает тестировать каждый выпуск.",
+    "vi": "Chưa. Dự án do người hâm mộ phát triển và vẫn đang ở giai đoạn alpha. Game và Manager được cập nhật riêng, còn cộng đồng cùng kiểm thử từng bản phát hành."
   },
   "Previous releases (17)": {
     "pl": "Starsze wydania (17)",
@@ -1461,6 +1675,368 @@
     "fr": "Versions précédentes (17)",
     "es": "Versiones anteriores (17)",
     "tr": "Önceki sürümler (17)",
-    "pt-BR": "Versões anteriores (17)"
+    "pt-BR": "Versões anteriores (17)",
+    "ru": "Предыдущие выпуски (17)",
+    "vi": "Các bản trước (17)"
+  },
+  "Menu": {
+    "pl": "Menu",
+    "de": "Menü",
+    "fr": "Menu",
+    "es": "Menú",
+    "tr": "Menü",
+    "pt-BR": "Menu",
+    "ru": "Меню",
+    "vi": "Trình đơn"
+  },
+  "Pause slideshow": {
+    "pl": "Wstrzymaj pokaz zdjęć",
+    "de": "Diashow anhalten",
+    "fr": "Suspendre le diaporama",
+    "es": "Pausar la presentación",
+    "tr": "Slayt gösterisini duraklat",
+    "pt-BR": "Pausar apresentação",
+    "ru": "Приостановить показ слайдов",
+    "vi": "Tạm dừng trình chiếu"
+  },
+  "Play slideshow": {
+    "pl": "Włącz pokaz zdjęć",
+    "de": "Diashow starten",
+    "fr": "Lancer le diaporama",
+    "es": "Iniciar la presentación",
+    "tr": "Slayt gösterisini başlat",
+    "pt-BR": "Iniciar apresentação",
+    "ru": "Запустить показ слайдов",
+    "vi": "Bắt đầu trình chiếu"
+  },
+  "Extract the whole ZIP. Open reVCS Manager.exe, choose your PS2 source and select an empty destination folder.": {
+    "pl": "Wypakuj cały ZIP. Uruchom reVCS Manager.exe, wskaż własną płytę PS2 lub jej obraz i wybierz pusty folder docelowy.",
+    "de": "Entpacke die ganze ZIP-Datei. Öffne reVCS Manager.exe und wähle deine PS2-Quelle und einen leeren Zielordner.",
+    "fr": "Extrayez le ZIP complet. Ouvrez reVCS Manager.exe, choisissez votre source PS2 et un dossier de destination vide.",
+    "es": "Extrae el ZIP completo. Abre reVCS Manager.exe y elige tu copia de PS2 y una carpeta de destino vacía.",
+    "tr": "ZIP dosyasının tamamını çıkarın. reVCS Manager.exe dosyasını açın, PS2 kaynağınızı ve boş bir hedef klasör seçin.",
+    "pt-BR": "Extraia todo o ZIP. Abra reVCS Manager.exe, selecione sua cópia de PS2 e escolha uma pasta de destino vazia.",
+    "ru": "Распакуйте ZIP целиком. Запустите reVCS Manager.exe, укажите файлы игры для PS2 и выберите пустую папку для установки.",
+    "vi": "Giải nén toàn bộ tệp ZIP. Mở reVCS Manager.exe, chọn nguồn dữ liệu PS2 rồi chọn một thư mục trống để cài đặt."
+  },
+  "Choose Play": {
+    "pl": "Wybierz Graj",
+    "de": "Spielen wählen",
+    "fr": "Choisissez Jouer",
+    "es": "Selecciona Jugar",
+    "tr": "Oyna’yı seç",
+    "pt-BR": "Escolha Jogar",
+    "ru": "Нажмите «Играть»",
+    "vi": "Chọn Chơi"
+  },
+  "Open reVCS Manager and accept the Manager update if offered. After it restarts, select": {
+    "pl": "Otwórz reVCS Manager i zaakceptuj proponowaną aktualizację Managera. Po ponownym uruchomieniu wybierz",
+    "de": "Öffne den reVCS Manager und bestätige das angebotene Manager-Update. Wähle nach dem Neustart",
+    "fr": "Ouvrez reVCS Manager et acceptez sa mise à jour si elle est proposée. Après le redémarrage, sélectionnez",
+    "es": "Abre reVCS Manager y acepta su actualización si aparece. Tras el reinicio, selecciona",
+    "tr": "reVCS Manager’ı aç ve sunulursa Manager güncellemesini kabul et. Yeniden başladıktan sonra",
+    "pt-BR": "Abra o reVCS Manager e aceite a atualização do Manager se aparecer. Após a reinicialização, selecione",
+    "ru": "Откройте reVCS Manager и согласитесь на его обновление, если оно доступно. После перезапуска выберите",
+    "vi": "Mở reVCS Manager và đồng ý cập nhật Manager nếu được nhắc. Sau khi ứng dụng khởi động lại, chọn"
+  },
+  "Check Game Updates": {
+    "pl": "Sprawdź aktualizacje gry",
+    "de": "Spielupdates suchen",
+    "fr": "Mises à jour du jeu",
+    "es": "Buscar actualizaciones del juego",
+    "tr": "Oyun güncellemelerini denetle",
+    "pt-BR": "Buscar atualizações do jogo",
+    "ru": "Проверить обновления игры",
+    "vi": "Kiểm tra cập nhật game"
+  },
+  ", review the changes and apply them. Choose": {
+    "pl": ", przejrzyj zmiany i je zastosuj. Wybierz",
+    "de": ", prüfe die Änderungen und übernimm sie. Wähle anschließend",
+    "fr": ", vérifiez les changements et appliquez-les. Choisissez",
+    "es": ", revisa los cambios y aplícalos. Elige",
+    "tr": "seçeneğine tıkla, değişiklikleri incele ve uygula. İlk açılışı doğrulamak için",
+    "pt-BR": ", confira as alterações e aplique-as. Selecione",
+    "ru": ", просмотрите изменения и примените их. Нажмите",
+    "vi": ", xem lại các thay đổi rồi áp dụng. Chọn"
+  },
+  "Play reVCS": {
+    "pl": "Graj w reVCS",
+    "de": "reVCS spielen",
+    "fr": "Jouer à reVCS",
+    "es": "Jugar a reVCS",
+    "tr": "reVCS'yi oyna",
+    "pt-BR": "Jogar reVCS",
+    "ru": "Играть в reVCS",
+    "vi": "Chơi reVCS"
+  },
+  "to confirm the first launch.": {
+    "pl": ", aby potwierdzić pierwszy start.",
+    "de": ", um den ersten Start zu bestätigen.",
+    "fr": "pour confirmer le premier lancement.",
+    "es": "para confirmar el primer inicio.",
+    "tr": "seçeneğini kullan.",
+    "pt-BR": "para confirmar a primeira inicialização.",
+    "ru": ", чтобы подтвердить первый запуск.",
+    "vi": "để xác nhận lần khởi chạy đầu tiên."
+  },
+  "Release notes ↗": {
+    "pl": "Lista zmian ↗",
+    "de": "Änderungen ↗",
+    "fr": "Nouveautés ↗",
+    "es": "Cambios ↗",
+    "tr": "Sürüm notları ↗",
+    "pt-BR": "Novidades ↗",
+    "ru": "Список изменений ↗",
+    "vi": "Chi tiết bản cập nhật ↗"
+  },
+  "Special thanks to aap for the rendering research that helped us bring trails and radiosity to reVCS.": {
+    "pl": "Szczególne podziękowania dla aap za badania nad grafiką, dzięki którym mogliśmy odtworzyć smugi i efekt radiosity w reVCS.",
+    "de": "Besonderer Dank an aap für die Grafikforschung, die uns geholfen hat, Trails und Radiosity in reVCS nachzubilden.",
+    "fr": "Merci tout particulièrement à aap pour ses travaux sur le rendu, qui nous ont aidés à recréer les traînées et la radiosité dans reVCS.",
+    "es": "Gracias en especial a aap por su investigación sobre gráficos, que nos ayudó a recrear las estelas y la radiosidad en reVCS.",
+    "tr": "İz ve radyosite efektlerini reVCS’te yeniden oluşturmamıza yardımcı olan grafik araştırmaları için aap’e özellikle teşekkürler.",
+    "pt-BR": "Um agradecimento especial a aap pelas pesquisas de renderização que nos ajudaram a recriar os rastros e a radiosidade no reVCS.",
+    "ru": "Отдельное спасибо aap за исследования графики, которые помогли перенести в reVCS шлейфы и эффект рассеянного освещения.",
+    "vi": "Đặc biệt cảm ơn aap vì những nghiên cứu về đồ họa đã giúp chúng tôi đưa hiệu ứng vệt sáng và ánh sáng phản xạ khuếch tán vào reVCS."
+  },
+  "I’ve never seen this as a competition. I’m rooting for the team behind": {
+    "pl": "Nigdy nie traktowałem tego jako rywalizacji. Kibicuję ekipie",
+    "de": "Für mich war das nie ein Wettbewerb. Ich drücke dem Team hinter",
+    "fr": "Je n’ai jamais vu ça comme une compétition. Je suis de tout cœur avec l’équipe de",
+    "es": "Nunca lo he visto como una competición. Apoyo al equipo de",
+    "tr": "Ben bunu hiçbir zaman bir yarış olarak görmedim.",
+    "pt-BR": "Nunca vi isso como uma competição. Estou torcendo pela equipe de",
+    "ru": "Я никогда не считал это соревнованием. Болею за команду",
+    "vi": "Tôi chưa bao giờ coi đây là một cuộc thi. Tôi luôn ủng hộ đội ngũ phát triển"
+  },
+  ". The more love VCS gets, the better.": {
+    "pl": ". Im więcej miłości dostaje VCS, tym lepiej.",
+    "de": "die Daumen. Je mehr Liebe VCS bekommt, desto besser.",
+    "fr": ". Plus VCS reçoit d’amour, mieux c’est.",
+    "es": ". Cuanto más cariño reciba VCS, mejor.",
+    "tr": "ekibini destekliyorum. VCS ne kadar çok sevilirse o kadar iyi.",
+    "pt-BR": ". Quanto mais amor VCS receber, melhor.",
+    "ru": ". Чем больше людей любят VCS, тем лучше.",
+    "vi": ". Càng nhiều người yêu mến VCS thì càng tốt."
+  },
+  "Wait for the main menu to appear to confirm the installation.": {
+    "pl": "Poczekaj, aż pojawi się menu główne. To potwierdzi zakończenie instalacji.",
+    "de": "Warte, bis das Hauptmenü erscheint. Damit ist die Installation bestätigt.",
+    "fr": "Attendez que le menu principal s’affiche pour confirmer l’installation.",
+    "es": "Espera a que aparezca el menú principal para confirmar la instalación.",
+    "tr": "Kurulumu doğrulamak için ana menünün açılmasını bekle.",
+    "pt-BR": "Aguarde o menu principal aparecer para confirmar a instalação.",
+    "ru": "Дождитесь главного меню, чтобы убедиться, что игра установлена.",
+    "vi": "Chờ đến khi trình đơn chính xuất hiện để xác nhận cài đặt thành công."
+  },
+  "What’s new in Update 4": {
+    "pl": "Co nowego w Update 4",
+    "de": "Neu in Update 4",
+    "fr": "Nouveautés de la mise à jour 4",
+    "es": "Novedades de la actualización 4",
+    "tr": "4. güncellemedeki yenilikler",
+    "pt-BR": "Novidades da atualização 4",
+    "ru": "Что нового в обновлении 4",
+    "vi": "Có gì mới trong bản cập nhật 4?"
+  },
+  "The game and Manager now support Russian and Vietnamese, including hints for all 99 balloons. Update 4 also improves the DX11 menu, mission HUD and performance in busy areas.": {
+    "pl": "Gra i Manager obsługują teraz język rosyjski i wietnamski. W obu językach dostępne są też wskazówki do wszystkich 99 balonów. Update 4 poprawia menu w DX11, HUD w misjach i płynność gry w zatłoczonych miejscach.",
+    "de": "Spiel und Manager unterstützen jetzt Russisch und Vietnamesisch, einschließlich der Hinweise zu allen 99 Ballons. Update 4 verbessert außerdem das DX11-Menü, das Missions-HUD und die Leistung in belebten Gebieten.",
+    "fr": "Le jeu et Manager sont désormais disponibles en russe et en vietnamien, y compris les indices pour les 99 ballons. La mise à jour 4 améliore aussi le menu DX11, l’affichage en mission et la fluidité dans les zones animées.",
+    "es": "El juego y Manager ya están disponibles en ruso y vietnamita, incluidas las pistas de los 99 globos. La actualización 4 también mejora el menú DX11, el HUD de las misiones y el rendimiento en zonas concurridas.",
+    "tr": "Oyun ve Manager artık Rusça ve Vietnamcayı destekliyor. 99 balonun ipuçları da çevrildi. 4. güncelleme DX11 menüsünü, görev göstergelerini ve kalabalık bölgelerdeki performansı iyileştiriyor.",
+    "pt-BR": "O jogo e o Manager agora oferecem russo e vietnamita, inclusive nas dicas dos 99 balões. A atualização 4 também melhora o menu em DX11, o HUD das missões e o desempenho em áreas movimentadas.",
+    "ru": "В игре и Manager появились русский и вьетнамский языки. Переведены и подсказки для всех 99 шариков. Обновление 4 также улучшает меню в DX11, интерфейс миссий и плавность игры в людных местах.",
+    "vi": "Game và Manager nay hỗ trợ tiếng Nga và tiếng Việt, kể cả gợi ý cho cả 99 quả bóng bay. Bản cập nhật 4 cũng cải thiện trình đơn DX11, giao diện nhiệm vụ và hiệu năng ở khu vực đông người."
+  },
+  "Lightweight downloads the latest files during setup. Full Offline installs the original 0.65 Alpha. Use Manager to get Update 4 afterwards.": {
+    "pl": "Lekki instalator pobiera aktualne pliki podczas instalacji. Pełny pakiet offline instaluje podstawową wersję 0.65 Alpha. Następnie pobierz Update 4 przez Managera.",
+    "de": "Das kleine Paket lädt bei der Installation die neuesten Dateien herunter. Das komplette Offline-Paket installiert die ursprüngliche Version 0.65 Alpha. Lade danach Update 4 über den Manager.",
+    "fr": "Le pack léger télécharge les fichiers à jour pendant l’installation. Le pack hors ligne complet installe la version 0.65 Alpha d’origine. Téléchargez ensuite la mise à jour 4 avec Manager.",
+    "es": "El paquete ligero descarga los archivos más recientes durante la instalación. El paquete completo sin conexión instala la versión 0.65 Alpha original. Después, usa Manager para obtener la actualización 4.",
+    "tr": "Hafif paket kurulum sırasında güncel dosyaları indirir. Tam çevrimdışı paket, 0.65 Alpha’nın ilk sürümünü kurar. Ardından 4. güncellemeyi Manager ile indir.",
+    "pt-BR": "O pacote leve baixa os arquivos atuais durante a instalação. O pacote offline completo instala a versão 0.65 Alpha original. Depois, use o Manager para obter a atualização 4.",
+    "ru": "Лёгкий пакет загружает свежие файлы при установке. Полный автономный пакет устанавливает исходную версию 0.65 Alpha. Затем скачайте обновление 4 через Manager.",
+    "vi": "Gói gọn nhẹ tải các tệp mới nhất trong quá trình cài đặt. Gói ngoại tuyến đầy đủ cài bản 0.65 Alpha gốc. Sau đó, dùng Manager để tải bản cập nhật 4."
+  },
+  "Offline updates": {
+    "pl": "Aktualizacje offline",
+    "de": "Offline-Updates",
+    "fr": "Mises à jour hors ligne",
+    "es": "Actualizaciones sin conexión",
+    "tr": "Çevrimdışı güncellemeler",
+    "pt-BR": "Atualizações offline",
+    "ru": "Обновления без интернета",
+    "vi": "Cập nhật ngoại tuyến"
+  },
+  "In Manager, open the first ZIP as a local update. After Manager restarts, open the game ZIP the same way.": {
+    "pl": "W Managerze otwórz pierwszy ZIP jako lokalną aktualizację. Po restarcie Managera otwórz w ten sam sposób ZIP z aktualizacją gry.",
+    "de": "Öffne die erste ZIP-Datei im Manager als lokales Update. Öffne nach dem Neustart des Managers die ZIP-Datei für das Spiel auf dieselbe Weise.",
+    "fr": "Dans Manager, ouvrez le premier ZIP en tant que mise à jour locale. Une fois Manager redémarré, faites de même avec le ZIP du jeu.",
+    "es": "En Manager, abre el primer ZIP como actualización local. Cuando Manager se reinicie, haz lo mismo con el ZIP del juego.",
+    "tr": "Manager’da ilk ZIP dosyasını yerel güncelleme olarak aç. Manager yeniden başladıktan sonra oyunun ZIP dosyasını da aynı şekilde aç.",
+    "pt-BR": "No Manager, abra o primeiro ZIP como atualização local. Quando o Manager reiniciar, faça o mesmo com o ZIP do jogo.",
+    "ru": "Откройте первый ZIP в Manager как локальное обновление. После перезапуска Manager так же откройте ZIP с обновлением игры.",
+    "vi": "Trong Manager, mở tệp ZIP đầu tiên dưới dạng bản cập nhật cục bộ. Sau khi Manager khởi động lại, mở tệp ZIP của game theo cách tương tự."
+  },
+  "Yes. Extract the Full Offline ZIP and select your PS2 source to install 0.65 Alpha. You can then use the two offline updates or connect to the internet and update through Manager.": {
+    "pl": "Tak. Rozpakuj pełny ZIP offline i wskaż pliki PS2, aby zainstalować 0.65 Alpha. Następnie użyj obu aktualizacji offline lub połącz się z internetem i pobierz aktualizacje przez Managera.",
+    "de": "Ja. Entpacke das vollständige Offline-ZIP und wähle deine PS2-Quelle, um 0.65 Alpha zu installieren. Verwende dann die beiden Offline-Updates oder gehe online und aktualisiere über den Manager.",
+    "fr": "Oui. Décompressez le ZIP hors ligne complet et sélectionnez votre source PS2 pour installer la version 0.65 Alpha. Utilisez ensuite les deux mises à jour hors ligne ou connectez-vous à Internet pour passer par Manager.",
+    "es": "Sí. Extrae el ZIP completo sin conexión y selecciona tus archivos de PS2 para instalar la versión 0.65 Alpha. Después, usa las dos actualizaciones sin conexión o conéctate a internet y actualiza desde Manager.",
+    "tr": "Evet. Tam çevrimdışı ZIP’i çıkar ve 0.65 Alpha’yı kurmak için PS2 kaynağını seç. Ardından iki çevrimdışı güncellemeyi kullanabilir veya internete bağlanıp Manager ile güncelleyebilirsin.",
+    "pt-BR": "Sim. Extraia o ZIP offline completo e selecione seus arquivos de PS2 para instalar a versão 0.65 Alpha. Em seguida, use as duas atualizações offline ou conecte-se à internet e atualize pelo Manager.",
+    "ru": "Да. Распакуйте полный автономный ZIP и укажите файлы PS2, чтобы установить 0.65 Alpha. Затем можно установить оба обновления из ZIP-файлов или подключиться к интернету и обновить игру через Manager.",
+    "vi": "Có. Giải nén gói ZIP ngoại tuyến đầy đủ rồi chọn nguồn dữ liệu PS2 để cài bản 0.65 Alpha. Sau đó, dùng hai gói cập nhật ngoại tuyến hoặc kết nối Internet để cập nhật qua Manager."
+  },
+  "Can I use different languages in the game and Manager?": {
+    "pl": "Czy gra i Manager mogą działać w różnych językach?",
+    "de": "Kann ich für Spiel und Manager unterschiedliche Sprachen wählen?",
+    "fr": "Puis-je choisir des langues différentes pour le jeu et Manager ?",
+    "es": "¿Puedo usar distintos idiomas para el juego y Manager?",
+    "tr": "Oyunda ve Manager’da farklı diller kullanabilir miyim?",
+    "pt-BR": "Posso usar idiomas diferentes no jogo e no Manager?",
+    "ru": "Можно ли выбрать разные языки для игры и Manager?",
+    "vi": "Tôi có thể dùng hai ngôn ngữ khác nhau cho game và Manager không?"
+  },
+  "Yes. Choose the interface language and game language separately in Manager. Both support Russian and Vietnamese. The game language list depends on the translations and fonts you have installed.": {
+    "pl": "Tak. W Managerze wybierz osobno język interfejsu i język gry. W obu możesz ustawić rosyjski lub wietnamski. Lista języków gry zależy od zainstalowanych tłumaczeń i czcionek.",
+    "de": "Ja. Wähle im Manager die Sprache der Oberfläche und die Spielsprache getrennt aus. Beide unterstützen Russisch und Vietnamesisch. Die verfügbaren Spielsprachen hängen von den installierten Übersetzungen und Schriftarten ab.",
+    "fr": "Oui. Dans Manager, choisissez séparément la langue de l’interface et celle du jeu. Le russe et le vietnamien sont disponibles pour les deux. Les langues du jeu dépendent des traductions et des polices installées.",
+    "es": "Sí. En Manager, elige por separado el idioma de la interfaz y el del juego. Ambos admiten ruso y vietnamita. Los idiomas del juego dependen de las traducciones y fuentes instaladas.",
+    "tr": "Evet. Manager’da arayüz dilini ve oyun dilini ayrı ayrı seç. Her ikisi de Rusça ve Vietnamcayı destekliyor. Oyun dilleri, kurulu çevirilere ve yazı tiplerine göre listelenir.",
+    "pt-BR": "Sim. No Manager, escolha separadamente o idioma da interface e o do jogo. Ambos oferecem russo e vietnamita. Os idiomas do jogo dependem das traduções e fontes instaladas.",
+    "ru": "Да. В Manager можно отдельно выбрать язык интерфейса и язык игры. В обоих случаях доступны русский и вьетнамский. Список языков игры зависит от установленных переводов и шрифтов.",
+    "vi": "Có. Trong Manager, bạn có thể chọn riêng ngôn ngữ giao diện và ngôn ngữ game. Cả hai đều hỗ trợ tiếng Nga và tiếng Việt. Danh sách ngôn ngữ của game phụ thuộc vào các bản dịch và phông chữ đã cài đặt."
+  },
+  "Get Manager 1.36.1.7": {
+    "pl": "Pobierz Manager 1.36.1.7",
+    "de": "Manager 1.36.1.7 herunterladen",
+    "fr": "Télécharger Manager 1.36.1.7",
+    "es": "Descargar Manager 1.36.1.7",
+    "tr": "Manager 1.36.1.7’yi indir",
+    "pt-BR": "Baixar o Manager 1.36.1.7",
+    "ru": "Скачать Manager 1.36.1.7",
+    "vi": "Tải Manager 1.36.1.7"
+  },
+  "A download with an empty cache uses about 804 MB, including Manager and its components.": {
+    "pl": "Przy pustej pamięci podręcznej pobierzesz około 804 MB wraz z Managerem i jego składnikami.",
+    "de": "Mit leerem Cache beträgt der Download inklusive Manager und Komponenten etwa 804 MB.",
+    "fr": "Si le cache est vide, comptez environ 804 Mo de téléchargement, Manager et composants compris.",
+    "es": "Con la caché vacía se descargan unos 804 MB, incluidos Manager y sus componentes.",
+    "tr": "Önbellek boşsa Manager ve bileşenleriyle birlikte yaklaşık 804 MB indirilir.",
+    "pt-BR": "Com o cache vazio, o download ocupa cerca de 804 MB, incluindo o Manager e seus componentes.",
+    "ru": "При пустом кэше потребуется загрузить около 804 МБ, включая Manager и его компоненты.",
+    "vi": "Nếu bộ nhớ đệm trống, tổng dung lượng tải xuống khoảng 804 MB, gồm Manager và các thành phần đi kèm."
+  },
+  "If the Manager update does not appear, use": {
+    "pl": "Jeśli Manager sam nie zaproponuje aktualizacji, wybierz",
+    "de": "Falls kein Manager-Update erscheint, wähle",
+    "fr": "Si aucune mise à jour du Manager n’apparaît, choisissez",
+    "es": "Si no aparece la actualización de Manager, elige",
+    "tr": "Manager güncellemesi görünmezse",
+    "pt-BR": "Se a atualização do Manager não aparecer, selecione",
+    "ru": "Если Manager не предложит обновиться, выберите",
+    "vi": "Nếu Manager không tự đề xuất cập nhật, chọn"
+  },
+  "Check Manager Updates": {
+    "pl": "Sprawdź aktualizacje Managera",
+    "de": "Manager-Updates suchen",
+    "fr": "Mises à jour de Manager",
+    "es": "Buscar actualizaciones de Manager",
+    "tr": "Manager güncellemelerini denetle",
+    "pt-BR": "Buscar atualizações do Manager",
+    "ru": "Проверить обновления Manager",
+    "vi": "Kiểm tra cập nhật Manager"
+  },
+  ". After restarting, use": {
+    "pl": ". Po ponownym uruchomieniu wybierz",
+    "de": ". Suche nach dem Neustart über",
+    "fr": ". Après le redémarrage, sélectionnez",
+    "es": ". Tras el reinicio, selecciona",
+    "tr": "seçeneğini kullan. Yeniden başlattıktan sonra",
+    "pt-BR": ". Após a reinicialização, escolha",
+    "ru": ". После перезапуска выберите",
+    "vi": ". Sau khi khởi động lại, chọn"
+  },
+  ". You can keep your saves and HD packs. Manager asks for your PS2 source if it needs to restore original data.": {
+    "pl": ". Możesz zachować zapisy gry i paczki HD. Manager poprosi o pliki PS2, jeśli będzie musiał przywrócić oryginalne dane.",
+    "de": "nach Spielupdates. Spielstände und HD-Pakete können bleiben. Der Manager fragt bei Bedarf nach den PS2-Originaldaten.",
+    "fr": ". Conservez vos sauvegardes et vos packs HD. Le Manager vous demandera votre copie PS2 si des fichiers d’origine doivent être restaurés.",
+    "es": ". Puedes conservar las partidas y los paquetes HD. Manager te pedirá los datos de PS2 si necesita recuperar archivos originales.",
+    "tr": "seçeneğine tıkla. Kayıtların ve HD paketlerin kalabilir. Manager, özgün verileri geri yüklemesi gerekirse PS2 kaynağını ister.",
+    "pt-BR": ". Mantenha seus jogos salvos e pacotes HD. O Manager pedirá a cópia de PS2 se precisar restaurar os dados originais.",
+    "ru": ". Сохранения и пакеты HD можно оставить. Если нужно восстановить исходные данные, Manager запросит файлы PS2.",
+    "vi": ". Bạn có thể giữ lại các bản lưu và gói HD. Manager sẽ yêu cầu dữ liệu PS2 nếu cần khôi phục tệp gốc."
+  },
+  "In LAN games, press Esc for the map or hold Tab for scores. Both players need Update 4 (protocol 54).": {
+    "pl": "W grze LAN naciśnij Esc, aby otworzyć mapę, lub przytrzymaj Tab, aby zobaczyć wyniki. Obaj gracze muszą mieć Update 4 (protokół 54).",
+    "de": "Im LAN öffnet Esc die Karte. Halte Tab für die Punktestände gedrückt. Beide Spieler brauchen Update 4 (Protokoll 54).",
+    "fr": "En réseau local, appuyez sur Échap pour afficher la carte ou maintenez Tab pour voir les scores. Les deux joueurs doivent avoir la mise à jour 4 (protocole 54).",
+    "es": "En LAN, pulsa Esc para ver el mapa o mantén Tab para consultar las puntuaciones. Ambos jugadores necesitan la actualización 4 (protocolo 54).",
+    "tr": "LAN oyunlarında harita için Esc’ye bas, skorlar için Tab tuşunu basılı tut. İki oyuncuda da 4. güncelleme (protokol 54) olmalı.",
+    "pt-BR": "Em partidas em LAN, pressione Esc para abrir o mapa ou segure Tab para ver o placar. Os dois jogadores precisam da atualização 4 (protocolo 54).",
+    "ru": "В игре по локальной сети нажмите Esc, чтобы открыть карту, или удерживайте Tab, чтобы увидеть счёт. Обоим игрокам нужно обновление 4 (протокол 54).",
+    "vi": "Khi chơi qua mạng LAN, nhấn Esc để xem bản đồ hoặc giữ Tab để xem điểm. Cả hai người chơi đều cần bản cập nhật 4 (giao thức 54)."
+  },
+  "Game changelog": {
+    "pl": "Zmiany w grze",
+    "de": "Änderungen am Spiel",
+    "fr": "Modifications du jeu",
+    "es": "Cambios del juego",
+    "tr": "Oyun değişiklikleri",
+    "pt-BR": "Alterações no jogo",
+    "ru": "Изменения в игре",
+    "vi": "Thay đổi trong game"
+  },
+  "Manager changelog": {
+    "pl": "Zmiany w Managerze",
+    "de": "Änderungen am Manager",
+    "fr": "Modifications de Manager",
+    "es": "Cambios de Manager",
+    "tr": "Manager değişiklikleri",
+    "pt-BR": "Alterações no Manager",
+    "ru": "Изменения в Manager",
+    "vi": "Thay đổi trong Manager"
+  },
+  "Tools changelog": {
+    "pl": "Zmiany w narzędziach",
+    "de": "Änderungen an den Tools",
+    "fr": "Modifications des outils",
+    "es": "Cambios de las herramientas",
+    "tr": "Araç değişiklikleri",
+    "pt-BR": "Alterações nas ferramentas",
+    "ru": "Изменения в инструментах",
+    "vi": "Thay đổi trong bộ công cụ"
+  },
+  "Fixed white rectangles that could cover text in the Modern menu on DX11. Mission timers, objectives and district names are easier to read.": {
+    "pl": "W menu Modern w DX11 tekst mogły zasłaniać białe prostokąty. Usunęliśmy ten błąd i poprawiliśmy czytelność liczników czasu, celów misji i nazw dzielnic.",
+    "de": "Im Modern-Menü unter DX11 konnten weiße Rechtecke anstelle von Text erscheinen. Dieser Fehler wurde behoben. Missionszeiten, Ziele und Stadtteilnamen sind besser lesbar.",
+    "fr": "Le menu Modern en DX11 pouvait afficher des rectangles blancs à la place du texte. Ce problème est corrigé. Les chronomètres, les objectifs et les noms de quartiers sont plus lisibles.",
+    "es": "Se corrigieron los rectángulos blancos que podían aparecer en lugar del texto en el menú Modern con DX11. Los temporizadores, los objetivos y los nombres de los barrios se leen mejor.",
+    "tr": "DX11’de Modern menüde metin yerine beyaz kutular görünmesine yol açan hata giderildi. Görev sayaçları, hedefler ve semt adları artık daha kolay okunuyor.",
+    "pt-BR": "Corrigimos os retângulos brancos que podiam aparecer no lugar do texto no menu Modern em DX11. Os cronômetros, os objetivos e os nomes dos bairros ficaram mais legíveis.",
+    "ru": "В меню Modern в DX11 исправлена ошибка, из-за которой вместо текста появлялись белые прямоугольники. Таймеры, цели миссий и названия районов стало легче читать.",
+    "vi": "Đã khắc phục lỗi chữ biến thành các ô trắng trong trình đơn Modern khi dùng DX11. Đồng hồ đếm ngược, mục tiêu nhiệm vụ và tên khu vực dễ đọc hơn."
+  },
+  "In the Air Tonight now has a concert audience. Phil and Barry’s lip movements follow the dialogue after the concert.": {
+    "pl": "Na koncercie w In the Air Tonight pojawiła się publiczność. Po koncercie ruchy ust Phila i Barry’ego zgadzają się z dialogiem.",
+    "de": "Bei In the Air Tonight ist jetzt Publikum anwesend. Nach dem Konzert passen die Lippenbewegungen von Phil und Barry zum Dialog.",
+    "fr": "Le public est désormais présent dans In the Air Tonight. Après le concert, les mouvements des lèvres de Phil et Barry suivent leurs répliques.",
+    "es": "Ahora hay público en el concierto de In the Air Tonight. Después del concierto, los labios de Phil y Barry se mueven al ritmo de sus diálogos.",
+    "tr": "In the Air Tonight konserinde artık seyirciler var. Konserden sonra Phil ve Barry’nin dudak hareketleri konuşmalarıyla uyumlu.",
+    "pt-BR": "O show de In the Air Tonight agora tem plateia. Após o show, os lábios de Phil e Barry acompanham as falas de cada um.",
+    "ru": "На концерте в In the Air Tonight появились зрители. После концерта движения губ Фила и Барри совпадают с их репликами.",
+    "vi": "Buổi diễn trong In the Air Tonight nay đã có khán giả. Sau buổi diễn, khẩu hình của Phil và Barry khớp với lời thoại của từng người."
+  },
+  "SHA-256 · Older supported versions → 9.4": {
+    "pl": "SHA-256 · Starsze obsługiwane wersje → 9.4",
+    "de": "SHA-256 · Ältere unterstützte Versionen → 9.4",
+    "fr": "SHA-256 · Anciennes versions compatibles → 9.4",
+    "es": "SHA-256 · Versiones anteriores compatibles → 9.4",
+    "tr": "SHA-256 · Desteklenen eski sürümler → 9.4",
+    "pt-BR": "SHA-256 · Versões anteriores compatíveis → 9.4",
+    "ru": "SHA-256 · Поддерживаемые старые версии → 9.4",
+    "vi": "SHA-256 · Các phiên bản cũ được hỗ trợ → 9.4"
   }
 }

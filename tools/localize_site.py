@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 URL = 'https://dasistein20.github.io/reVCS_Installer/'
-LANGUAGES = ('pl', 'de', 'fr', 'es', 'tr', 'pt-BR')
+LANGUAGES = ('pl', 'de', 'fr', 'es', 'tr', 'pt-BR', 'ru', 'vi')
 LANGUAGE_PATHS = {code: code.lower() + '/' for code in LANGUAGES}
 LANGUAGE_PATHS['en'] = ''
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
@@ -34,20 +34,28 @@ class LocalizedPage(HTMLParser):
         if clean in STRINGS:
             left = value[:len(value) - len(value.lstrip())]
             right = value[len(value.rstrip()):]
-            return left + STRINGS[clean][self.language] + right
+            translated = STRINGS[clean][self.language]
+            if not translated:
+                return ''
+            # A sentence may continue after a link where English starts a new one.
+            if clean.startswith(('.', ',')) and translated[0].isalpha() and not left:
+                left = ' '
+            if translated.startswith(('.', ',')) and left == ' ':
+                left = ''
+            return left + translated + right
         if clean.startswith('Watch on YouTube: '):
             return STRINGS['Watch on YouTube'][self.language] + clean[len('Watch on YouTube'):]
         return value
 
     def handle_starttag(self, tag, attributes):
         values = dict(attributes)
-        if 'release-notes' in (values.get('class') or '').split():
+        if values.get('lang') == 'en' and 'release-notes' in (values.get('class') or '').split():
             self.in_notes = True
         if tag == 'svg' and 'viewbox' in values:
             values['viewBox'] = values.pop('viewbox')
         if tag == 'html':
             values['lang'] = self.language
-        for name in ('aria-label', 'alt', 'title', 'data-play-label', 'data-open', 'data-close', 'data-title'):
+        for name in ('aria-label', 'alt', 'title', 'data-play-label', 'data-play', 'data-pause', 'data-open', 'data-close', 'data-title'):
             if name in values:
                 values[name] = self.translate(values[name])
         if tag == 'meta' and values.get('name', values.get('property', '')) in {
@@ -92,7 +100,7 @@ class LocalizedPage(HTMLParser):
         if self.stack[-1:] == ['summary'] and data.strip() == 'EN':
             data = data.replace('EN', self.language.upper())
         elif 'blockquote' in self.stack and data == '”':
-            data = {'pl': '”', 'de': '“', 'fr': ' »', 'es': '»', 'tr': '”', 'pt-BR': '”'}[self.language]
+            data = {'pl': '”', 'de': '“', 'fr': ' »', 'es': '»', 'tr': '”', 'pt-BR': '”', 'ru': '»', 'vi': '”'}[self.language]
         else:
             data = self.translate(data)
         self.output.append(html.escape(data, quote=False))

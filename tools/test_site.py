@@ -101,7 +101,10 @@ class Pages(unittest.TestCase):
                 parts = line.split(maxsplit=1)
                 if len(parts) == 2 and parts[1] in files:
                     checksums[parts[1]] = parts[0]
-        self.assertEqual(len(files), 5)
+        download_fields = ('lightweight_installer_file', 'full_installer_file',
+                           'offline_manager_update_file', 'offline_update_file',
+                           'manager_update_file', 'tools_file', 'game_update_file')
+        self.assertEqual(set(files), {release[key] for key in download_fields})
         for folder in LANGUAGE_PATHS.values():
             links = Markup(SITE / folder / "index.html").find("a", "href")
             for name, entry in files.items():

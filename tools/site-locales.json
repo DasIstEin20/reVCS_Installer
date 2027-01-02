@@ -1829,15 +1829,15 @@
     "ru": "Дождитесь главного меню, чтобы убедиться, что игра установлена.",
     "vi": "Chờ đến khi trình đơn chính xuất hiện để xác nhận cài đặt thành công."
   },
-  "What’s new in Update 4": {
-    "pl": "Co nowego w Update 4",
-    "de": "Neu in Update 4",
-    "fr": "Nouveautés de la mise à jour 4",
-    "es": "Novedades de la actualización 4",
-    "tr": "4. güncellemedeki yenilikler",
-    "pt-BR": "Novidades da atualização 4",
-    "ru": "Что нового в обновлении 4",
-    "vi": "Có gì mới trong bản cập nhật 4?"
+  "What’s new in Update 5": {
+    "pl": "Co nowego w Update 5",
+    "de": "Neu in Update 5",
+    "fr": "Nouveautés de la mise à jour 5",
+    "es": "Novedades de la actualización 5",
+    "tr": "5. güncellemedeki yenilikler",
+    "pt-BR": "Novidades da atualização 5",
+    "ru": "Что нового в обновлении 5",
+    "vi": "Có gì mới trong bản cập nhật 5?"
   },
   "The game and Manager now support Russian and Vietnamese, including hints for all 99 balloons. Update 4 also improves the DX11 menu, mission HUD and performance in busy areas.": {
     "pl": "Gra i Manager obsługują teraz język rosyjski i wietnamski. W obu językach dostępne są też wskazówki do wszystkich 99 balonów. Update 4 poprawia menu w DX11, HUD w misjach i płynność gry w zatłoczonych miejscach.",
@@ -1849,15 +1849,15 @@
     "ru": "В игре и Manager появились русский и вьетнамский языки. Переведены и подсказки для всех 99 шариков. Обновление 4 также улучшает меню в DX11, интерфейс миссий и плавность игры в людных местах.",
     "vi": "Game và Manager nay hỗ trợ tiếng Nga và tiếng Việt, kể cả gợi ý cho cả 99 quả bóng bay. Bản cập nhật 4 cũng cải thiện trình đơn DX11, giao diện nhiệm vụ và hiệu năng ở khu vực đông người."
   },
-  "Lightweight downloads the latest files during setup. Full Offline installs the original 0.65 Alpha. Use Manager to get Update 4 afterwards.": {
-    "pl": "Lekki instalator pobiera aktualne pliki podczas instalacji. Pełny pakiet offline instaluje podstawową wersję 0.65 Alpha. Następnie pobierz Update 4 przez Managera.",
-    "de": "Das kleine Paket lädt bei der Installation die neuesten Dateien herunter. Das komplette Offline-Paket installiert die ursprüngliche Version 0.65 Alpha. Lade danach Update 4 über den Manager.",
-    "fr": "Le pack léger télécharge les fichiers à jour pendant l’installation. Le pack hors ligne complet installe la version 0.65 Alpha d’origine. Téléchargez ensuite la mise à jour 4 avec Manager.",
-    "es": "El paquete ligero descarga los archivos más recientes durante la instalación. El paquete completo sin conexión instala la versión 0.65 Alpha original. Después, usa Manager para obtener la actualización 4.",
-    "tr": "Hafif paket kurulum sırasında güncel dosyaları indirir. Tam çevrimdışı paket, 0.65 Alpha’nın ilk sürümünü kurar. Ardından 4. güncellemeyi Manager ile indir.",
-    "pt-BR": "O pacote leve baixa os arquivos atuais durante a instalação. O pacote offline completo instala a versão 0.65 Alpha original. Depois, use o Manager para obter a atualização 4.",
-    "ru": "Лёгкий пакет загружает свежие файлы при установке. Полный автономный пакет устанавливает исходную версию 0.65 Alpha. Затем скачайте обновление 4 через Manager.",
-    "vi": "Gói gọn nhẹ tải các tệp mới nhất trong quá trình cài đặt. Gói ngoại tuyến đầy đủ cài bản 0.65 Alpha gốc. Sau đó, dùng Manager để tải bản cập nhật 4."
+  "Lightweight downloads the latest files during setup. Full Offline installs the original 0.65 Alpha. Use Manager to get Update 5 afterwards.": {
+    "pl": "Lekki instalator pobiera aktualne pliki podczas instalacji. Pełny pakiet offline instaluje podstawową wersję 0.65 Alpha. Następnie pobierz Update 5 przez Managera.",
+    "de": "Das kleine Paket lädt bei der Installation die neuesten Dateien herunter. Das komplette Offline-Paket installiert die ursprüngliche Version 0.65 Alpha. Lade danach Update 5 über den Manager.",
+    "fr": "Le pack léger télécharge les fichiers à jour pendant l’installation. Le pack hors ligne complet installe la version 0.65 Alpha d’origine. Téléchargez ensuite la mise à jour 5 avec Manager.",
+    "es": "El paquete ligero descarga los archivos más recientes durante la instalación. El paquete completo sin conexión instala la versión 0.65 Alpha original. Después, usa Manager para obtener la actualización 5.",
+    "tr": "Hafif paket kurulum sırasında güncel dosyaları indirir. Tam çevrimdışı paket, 0.65 Alpha’nın ilk sürümünü kurar. Ardından 5. güncellemeyi Manager ile indir.",
+    "pt-BR": "O pacote leve baixa os arquivos atuais durante a instalação. O pacote offline completo instala a versão 0.65 Alpha original. Depois, use o Manager para obter a atualização 5.",
+    "ru": "Лёгкий пакет загружает свежие файлы при установке. Полный автономный пакет устанавливает исходную версию 0.65 Alpha. Затем скачайте обновление 5 через Manager.",
+    "vi": "Gói gọn nhẹ tải các tệp mới nhất trong quá trình cài đặt. Gói ngoại tuyến đầy đủ cài bản 0.65 Alpha gốc. Sau đó, dùng Manager để tải bản cập nhật 5."
   },
   "Offline updates": {
     "pl": "Aktualizacje offline",
@@ -1909,25 +1909,15 @@
     "ru": "Да. В Manager можно отдельно выбрать язык интерфейса и язык игры. В обоих случаях доступны русский и вьетнамский. Список языков игры зависит от установленных переводов и шрифтов.",
     "vi": "Có. Trong Manager, bạn có thể chọn riêng ngôn ngữ giao diện và ngôn ngữ game. Cả hai đều hỗ trợ tiếng Nga và tiếng Việt. Danh sách ngôn ngữ của game phụ thuộc vào các bản dịch và phông chữ đã cài đặt."
   },
-  "Get Manager 1.36.1.7": {
-    "pl": "Pobierz Manager 1.36.1.7",
-    "de": "Manager 1.36.1.7 herunterladen",
-    "fr": "Télécharger Manager 1.36.1.7",
-    "es": "Descargar Manager 1.36.1.7",
-    "tr": "Manager 1.36.1.7’yi indir",
-    "pt-BR": "Baixar o Manager 1.36.1.7",
-    "ru": "Скачать Manager 1.36.1.7",
-    "vi": "Tải Manager 1.36.1.7"
-  },
-  "A download with an empty cache uses about 804 MB, including Manager and its components.": {
-    "pl": "Przy pustej pamięci podręcznej pobierzesz około 804 MB wraz z Managerem i jego składnikami.",
-    "de": "Mit leerem Cache beträgt der Download inklusive Manager und Komponenten etwa 804 MB.",
-    "fr": "Si le cache est vide, comptez environ 804 Mo de téléchargement, Manager et composants compris.",
-    "es": "Con la caché vacía se descargan unos 804 MB, incluidos Manager y sus componentes.",
-    "tr": "Önbellek boşsa Manager ve bileşenleriyle birlikte yaklaşık 804 MB indirilir.",
-    "pt-BR": "Com o cache vazio, o download ocupa cerca de 804 MB, incluindo o Manager e seus componentes.",
-    "ru": "При пустом кэше потребуется загрузить около 804 МБ, включая Manager и его компоненты.",
-    "vi": "Nếu bộ nhớ đệm trống, tổng dung lượng tải xuống khoảng 804 MB, gồm Manager và các thành phần đi kèm."
+  "Get Manager 1.36.1.9": {
+    "pl": "Pobierz Manager 1.36.1.9",
+    "de": "Manager 1.36.1.9 herunterladen",
+    "fr": "Télécharger Manager 1.36.1.9",
+    "es": "Descargar Manager 1.36.1.9",
+    "tr": "Manager 1.36.1.9’yi indir",
+    "pt-BR": "Baixar o Manager 1.36.1.9",
+    "ru": "Скачать Manager 1.36.1.9",
+    "vi": "Tải Manager 1.36.1.9"
   },
   "If the Manager update does not appear, use": {
     "pl": "Jeśli Manager sam nie zaproponuje aktualizacji, wybierz",
@@ -2038,5 +2028,55 @@
     "pt-BR": "SHA-256 · Versões anteriores compatíveis → 9.4",
     "ru": "SHA-256 · Поддерживаемые старые версии → 9.4",
     "vi": "SHA-256 · Các phiên bản cũ được hỗ trợ → 9.4"
+  },
+  "Update 5 fixes a bump that could stop your car in Jive Drive, improves passenger shooting animations and keeps Russian text inside the pager.": {
+    "pl": "Update 5 usuwa uskok, który mógł zatrzymać samochód w Jive Drive, poprawia animacje strzelających pasażerów i wyświetlanie rosyjskiego tekstu na pagerze.",
+    "de": "Update 5 beseitigt eine Unebenheit, an der dein Auto in Jive Drive hängen bleiben konnte. Die Schussanimationen der Beifahrer sind flüssiger und russische Nachrichten passen jetzt auf das Pager-Display.",
+    "fr": "La mise à jour 5 corrige une bosse qui pouvait bloquer votre voiture dans Jive Drive. Les animations de tir des passagers sont plus fluides et les messages en russe tiennent sur l’écran du bipeur.",
+    "es": "La actualización 5 corrige un bache que podía detener el coche en Jive Drive y mejora las animaciones de disparo de los pasajeros. Los mensajes en ruso ya caben en la pantalla del busca.",
+    "tr": "5. güncelleme, Jive Drive görevinde aracı durdurabilen bir tümseği gideriyor ve yolcuların ateş etme animasyonlarını iyileştiriyor. Rusça mesajlar artık çağrı cihazının ekranına sığıyor.",
+    "pt-BR": "A atualização 5 corrige um desnível que podia parar o carro em Jive Drive e melhora as animações de tiro dos passageiros. As mensagens em russo agora cabem na tela do pager.",
+    "ru": "В обновлении 5 исправили неровность, из-за которой машина могла застрять в Jive Drive, и улучшили анимацию стрельбы пассажиров. Русский текст теперь помещается на экране пейджера.",
+    "vi": "Bản cập nhật 5 sửa lỗi xe có thể bị chặn bởi chỗ gồ trên đường trong nhiệm vụ Jive Drive và cải thiện hoạt ảnh hành khách bắn súng. Tin nhắn tiếng Nga giờ hiển thị vừa màn hình máy nhắn tin."
+  },
+  "From Update 4, Manager 1.36.1.9 downloads just 25.4 MiB for the game if Tools 1.36.1.8 is cached.": {
+    "pl": "Jeśli masz Update 4 i pakiet Tools 1.36.1.8 w pamięci podręcznej, Manager 1.36.1.9 pobierze tylko 25,4 MiB aktualizacji gry.",
+    "de": "Beim Wechsel von Update 4 lädt Manager 1.36.1.9 nur 25,4 MiB für das Spiel herunter, wenn Tools 1.36.1.8 im Cache liegt.",
+    "fr": "Depuis la mise à jour 4, Manager 1.36.1.9 ne télécharge que 25,4 Mio pour le jeu si le paquet Tools 1.36.1.8 est en cache.",
+    "es": "Si tienes la actualización 4 y Tools 1.36.1.8 en la caché, Manager 1.36.1.9 solo descarga 25,4 MiB para actualizar el juego.",
+    "tr": "4. güncelleme yüklüyse ve Tools 1.36.1.8 önbellekteyse Manager 1.36.1.9 oyunu güncellemek için yalnızca 25,4 MiB indirir.",
+    "pt-BR": "Se você tem a atualização 4 e o pacote Tools 1.36.1.8 está no cache, o Manager 1.36.1.9 baixa só 25,4 MiB para atualizar o jogo.",
+    "ru": "Если у вас установлено обновление 4 и в кэше есть пакет Tools 1.36.1.8, Manager 1.36.1.9 скачает для игры всего 25,4 МиБ.",
+    "vi": "Nếu bạn đang dùng bản cập nhật 4 và đã có Tools 1.36.1.8 trong bộ nhớ đệm, Manager 1.36.1.9 chỉ cần tải 25,4 MiB để cập nhật trò chơi."
+  },
+  "Manager checks which updates you already have and shows the download size before you confirm.": {
+    "pl": "Manager sprawdza, które aktualizacje już masz, i pokazuje rozmiar pobierania przed zatwierdzeniem.",
+    "de": "Der Manager prüft, welche Updates du schon hast, und zeigt dir vor der Bestätigung die Downloadgröße an.",
+    "fr": "Manager vérifie les mises à jour déjà installées et indique la taille du téléchargement avant confirmation.",
+    "es": "Manager comprueba qué actualizaciones tienes y muestra el tamaño de la descarga antes de que confirmes.",
+    "tr": "Manager, hangi güncellemelerin yüklü olduğunu denetler ve onaylamadan önce indirme boyutunu gösterir.",
+    "pt-BR": "O Manager verifica quais atualizações você já tem e mostra o tamanho do download antes da confirmação.",
+    "ru": "Manager проверяет, какие обновления уже установлены, и показывает объём загрузки до подтверждения.",
+    "vi": "Manager kiểm tra những bản cập nhật đã cài và hiển thị dung lượng cần tải trước khi bạn xác nhận."
+  },
+  "Fixed an error in Umberto Robina’s first mission and reduced repeated calculations for traffic and pedestrians.": {
+    "pl": "Naprawiliśmy błąd w pierwszej misji Umberto Robiny i ograniczyliśmy powtarzanie obliczeń dla ruchu ulicznego i pieszych.",
+    "de": "Ein Fehler in Umberto Robinas erster Mission wurde behoben. Für Verkehr und Fußgänger fallen weniger doppelte Berechnungen an.",
+    "fr": "Nous avons corrigé une erreur dans la première mission d’Umberto Robina et réduit les calculs redondants pour la circulation et les piétons.",
+    "es": "Se corrigió un error en la primera misión de Umberto Robina y se redujeron los cálculos repetidos del tráfico y los peatones.",
+    "tr": "Umberto Robina’nın ilk görevindeki bir hata giderildi. Trafik ve yayalar için tekrarlanan hesaplamalar azaltıldı.",
+    "pt-BR": "Corrigimos um erro na primeira missão de Umberto Robina e reduzimos os cálculos repetidos de trânsito e pedestres.",
+    "ru": "Исправили ошибку в первой миссии Умберто Робины и сократили число повторных вычислений для транспорта и пешеходов.",
+    "vi": "Đã sửa một lỗi trong nhiệm vụ đầu tiên của Umberto Robina và giảm các phép tính lặp lại cho xe cộ và người đi bộ."
+  },
+  "Choose your multiplayer nickname and character in the game or Manager before hosting or joining a session.": {
+    "pl": "Przed utworzeniem sesji lub dołączeniem do niej możesz wybrać pseudonim i postać w grze albo w Managerze.",
+    "de": "Wähle deinen Mehrspielernamen und deine Figur im Spiel oder im Manager, bevor du eine Sitzung eröffnest oder ihr beitrittst.",
+    "fr": "Choisissez votre pseudo et votre personnage dans le jeu ou dans Manager avant de créer ou de rejoindre une partie multijoueur.",
+    "es": "Elige tu apodo y personaje multijugador en el juego o en Manager antes de crear una partida o unirte a ella.",
+    "tr": "Çok oyunculu bir oturum kurmadan veya oturuma katılmadan önce takma adını ve karakterini oyunda ya da Manager’da seçebilirsin.",
+    "pt-BR": "Escolha seu apelido e personagem no jogo ou no Manager antes de criar ou entrar em uma sessão multijogador.",
+    "ru": "Выберите сетевой псевдоним и персонажа в игре или в Manager ещё до того, как создадите сетевую игру или присоединитесь к ней.",
+    "vi": "Chọn biệt danh và nhân vật trong trò chơi hoặc trong Manager trước khi tạo hay tham gia một phòng chơi mạng."
   }
 }
